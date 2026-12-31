@@ -1,0 +1,6527 @@
+[
+ {
+  "id": "eldritch",
+  "name": "Eldritch",
+  "tag": "Peli, jota pelataan kävelemällä",
+  "cats": [
+   "pelit"
+  ],
+  "col": [
+   "#17101f",
+   "#f7ead0",
+   "#e3a94b",
+   "#7fd3a6",
+   "#3b2a4d"
+  ],
+  "motif": "hex",
+  "mood": "yo",
+  "url": "https://samppafin.github.io/Eldritch/",
+  "repo": "Eldritch",
+  "alku": "elokuu 2026",
+  "commits": 566,
+  "post": "<p>Olen koodannut pitkään, mutta harva projekti on saanut minut ulos sohvalta. Eldritch saa. Se on peli, jossa puhelin on taskussa ja maailma sen ulkopuolella.</p>\n<p>Kävelet, ja muutaman minuutin välein matka antaa kortin: kohtauksen, kauhun, löydön tai jotakin, jolla on hampaat. Valitset, heität nopat ja jatkat matkaa. Seitsemästä kävelypäivästä syntyy yksi kokonainen tarina.</p>\n<h2>Peli, joka on ollut neljä eri peliä</h2>\n<p>Ensimmäinen versio oli valtauspeli heksoilla. Kolmas kausi toi kaupungit, tekniikat ja ihmeet, ja lopulta peli tuntui sekavalta. Neljännellä kaudella panin ne kaikki tauolle. Koodi on tallessa, mutta pelaaja näkee vain kävelyn ja tarinan.</p>\n<p>Se oli vaikein päätös ja paras.</p>\n<h2>Testaaja, joka ei väsy</h2>\n<p>Rakensin pelille agentin, joka pelaa sitä kuin ihminen ja kirjoittaa arvostelun. Ensimmäinen arvosana joulukuussa oli 3,6. Joka testistä tuli lista, lista korjattiin, ja kuun lopussa arvosana oli 4,5.</p>\n<p>Yhtä asiaa agentti ei voi testata: miltä tuntuu kävellä pimeässä rannassa ja kuulla kortin alkavan. Siihen tarvitaan ihmisiä.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "e08"
+    ],
+    "lines": [
+     {
+      "text": "Eldritch on peli, jota pelataan kävelemällä.",
+      "o": 0.15,
+      "d": 3.762
+     },
+     {
+      "text": "Askeleesi avaavat tarinan, ja sumussa jokin huomaa sinut.",
+      "o": 4.061,
+      "d": 4.377
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "phone",
+    "imgs": [
+     "e01",
+     "e03",
+     "e04"
+    ],
+    "lines": [
+     {
+      "text": "Puhelin on taskussa, ja muutaman minuutin välein matka antaa sinulle kortin.",
+      "show": "Kortti muutaman minuutin välein",
+      "o": 8.588,
+      "d": 5.155
+     },
+     {
+      "text": "Se voi olla kohtaus, kauhu, löytö tai jotakin, jolla on hampaat.",
+      "show": "Kohtaus, kauhu tai löytö",
+      "o": 13.892,
+      "d": 5.027
+     }
+    ],
+    "head": "Kävely jakaa kortteja"
+   },
+   {
+    "v": 5,
+    "kind": "phone",
+    "imgs": [
+     "e02",
+     "e01"
+    ],
+    "lines": [
+     {
+      "text": "Kun näyttö on kiinni, kortit jäävät pinoon odottamaan.",
+      "show": "Kortit odottavat pinossa",
+      "o": 19.069,
+      "d": 3.936
+     },
+     {
+      "text": "Android-sovellus seuraa kävelyä myös lukittuna, mihin selain ei pysty.",
+      "show": "Android seuraa lukittunakin",
+      "o": 23.154,
+      "d": 5.155
+     }
+    ],
+    "head": "Puhelin saa olla taskussa"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Ensin valitset, millaiselle kävelylle lähdet: koiran kanssa, pitkälle illalle vai matkalla jonnekin.",
+      "show": "Valitse kävely",
+      "o": 28.459,
+      "d": 7.953
+     },
+     {
+      "text": "Sitten ratkaiset kortteja, ja nopat kertovat, miten kävi.",
+      "show": "Valitse ja heitä nopat",
+      "o": 36.561,
+      "d": 4.029
+     },
+     {
+      "text": "Löydöt, taidot ja loitsut jäävät sinulle.",
+      "show": "Pidä löydöt",
+      "o": 40.74,
+      "d": 2.659
+     },
+     {
+      "text": "Kotona luet rauhassa, mitä matkalla oikeastaan tapahtui.",
+      "show": "Lue loppu kotona",
+      "o": 43.548,
+      "d": 4.331
+     }
+    ],
+    "head": "Yhden illan kulku"
+   },
+   {
+    "v": 2,
+    "kind": "number",
+    "value": "130 m",
+    "lines": [
+     {
+      "text": "Ensimmäinen kortti tulee minuutin kohdalla. Sen jälkeen seuraavaan on satakolmekymmentä metriä ja vajaat kolme minuuttia.",
+      "o": 48.028,
+      "d": 8.278
+     }
+    ],
+    "head": "kävelyä, ja seuraava kortti on ansaittu"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "7",
+    "lines": [
+     {
+      "text": "Yksi kävely on yhden illan tarina. Seitsemästä päivästä syntyy kokonainen kertomus.",
+      "o": 56.456,
+      "d": 5.944
+     }
+    ],
+    "head": "kävelypäivää on yksi kokonainen tarina"
+   },
+   {
+    "v": 2,
+    "kind": "full",
+    "imgs": [
+     "h-eldritch"
+    ],
+    "lines": [
+     {
+      "text": "Kartta on oikea. Finlaysonin piippu, vanha Plevna ja poikapatsas odottavat korteissa omilla paikoillaan.",
+      "o": 62.55,
+      "d": 7.651
+     },
+     {
+      "text": "Kun kuljet niiden ohi, ne kertovat oman tarinansa.",
+      "o": 70.35,
+      "d": 3.599
+     }
+    ],
+    "head": "Tampere on pelilauta"
+   },
+   {
+    "v": 5,
+    "kind": "number",
+    "value": "2 150 m²",
+    "lines": [
+     {
+      "text": "Maa jalkojen alla on yhä sinun. Kartta on jaettu kuusikulmioihin, ja jokainen on runsaat kaksituhatta neliömetriä.",
+      "o": 74.099,
+      "d": 8.122
+     }
+    ],
+    "head": "on yhden kuusikulmion koko oikealla kartalla"
+   },
+   {
+    "v": 5,
+    "kind": "bars",
+    "bars": [
+     [
+      "Tänään ensi kertaa",
+      25.0,
+      "+25"
+     ],
+     [
+      "Täällä myös eilen",
+      50.0,
+      "+50"
+     ]
+    ],
+    "lines": [
+     {
+      "text": "Ruutu vahvistuu kerran päivässä, vaikka kävelisit sen läpi kymmenen kertaa.",
+      "o": 82.37,
+      "d": 5.085
+     },
+     {
+      "text": "Jos olit siellä myös eilen, se vahvistuu tuplasti. Näin iltalenkistä tulee tapa.",
+      "o": 87.605,
+      "d": 6.629
+     }
+    ],
+    "head": "Peli palkitsee tavasta, ei hinkkaamisesta"
+   },
+   {
+    "v": 5,
+    "kind": "say",
+    "hot": "muistaa",
+    "lines": [
+     {
+      "text": "Pakka muistaa, missä kävelit eilen.",
+      "o": 94.384,
+      "d": 2.705
+     },
+     {
+      "text": "Sama paikka ei aukea joka päivä, joten tuttu lenkki pysyy uutena.",
+      "o": 97.239,
+      "d": 4.818
+     }
+    ],
+    "head": "Pakka muistaa, missä kävelit eilen"
+   },
+   {
+    "v": 5,
+    "kind": "phone",
+    "imgs": [
+     "e13",
+     "e12"
+    ],
+    "lines": [
+     {
+      "text": "Jokainen kortti jää Muistiin, ja menneisyyteen palataan kelaamalla.",
+      "show": "Aikajana kaikista korteista",
+      "o": 102.207,
+      "d": 4.679
+     },
+     {
+      "text": "Siltä voi kysyä, montako korttia tiistaina tuli.",
+      "show": "Kysy omin sanoin",
+      "o": 107.035,
+      "d": 3.402
+     },
+     {
+      "text": "Punainen lanka yhdistää kortit, jotka vastaavat toisilleen.",
+      "show": "Kortit vastaavat toisilleen",
+      "o": 110.587,
+      "d": 4.412
+     }
+    ],
+    "head": "Muisti on tunneli ajassa"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "varjoa",
+    "lines": [
+     {
+      "text": "Joka ilta kilpailet Varjoa vastaan. Sinä keräät johtolankoja, ja se, kumpi ehtii pidemmälle, voittaa illan.",
+      "o": 115.148,
+      "d": 8.417
+     }
+    ],
+    "head": "Joka ilta kilpailet Varjoa vastaan"
+   },
+   {
+    "v": 2,
+    "kind": "phone",
+    "imgs": [
+     "e09",
+     "e10"
+    ],
+    "lines": [
+     {
+      "text": "Tarinan lopussa on vastassa viimeinen hirviö.",
+      "show": "Taistelu käydään erissä",
+      "o": 123.715,
+      "d": 3.144
+     },
+     {
+      "text": "Kymmenellä vihollisella on kullakin oma sääntönsä, joten sama temppu ei toimi kahdesti.",
+      "show": "Kymmenen vihollista, kymmenen sääntöä",
+      "o": 127.009,
+      "d": 6.002
+     }
+    ],
+    "head": "Viimeinen hirviö odottaa"
+   },
+   {
+    "v": 5,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Aluksi Eldritch oli valtauspeli: kävelit lenkin, ja alue sen sisällä oli sinun.",
+      "show": "Valtaa heksoja",
+      "o": 133.161,
+      "d": 6.826
+     },
+     {
+      "text": "Kolmas kausi toi kaupungit, tekniikat ja ihmeet.",
+      "show": "Rakenna valtakunta",
+      "o": 140.137,
+      "d": 3.947
+     },
+     {
+      "text": "Sitten ne pantiin tauolle, koska peli tuntui sekavalta.",
+      "show": "Raivaa pois",
+      "o": 144.234,
+      "d": 4.18
+     },
+     {
+      "text": "Neljäs kausi teki kaikesta tarinan, joka mahtuu taskuun.",
+      "show": "Kerro tarina",
+      "o": 148.563,
+      "d": 4.319
+     }
+    ],
+    "head": "Neljä kautta, neljä eri peliä"
+   },
+   {
+    "v": 5,
+    "kind": "number",
+    "value": "11 204",
+    "lines": [
+     {
+      "text": "Kolmas versio kirjoitettiin alusta. Yli yksitoistatuhatta riviä tyylejä kutistui alle neljäänsataan.",
+      "o": 153.032,
+      "d": 7.86
+     },
+     {
+      "text": "Vähemmän koodia tarkoitti vähemmän paikkoja, joissa jokin voi mennä rikki.",
+      "o": 161.041,
+      "d": 4.807
+     }
+    ],
+    "head": "riviä tyylejä kutistui 372 riviin"
+   },
+   {
+    "v": 5,
+    "kind": "number",
+    "value": "400",
+    "lines": [
+     {
+      "text": "Yksikään kooditiedosto ei saa ylittää neljääsataa riviä. Raja pitää koodin luettavana sekä minulle että tekoälylle.",
+      "o": 165.998,
+      "d": 9.485
+     }
+    ],
+    "head": "riviä on yhden kooditiedoston yläraja"
+   },
+   {
+    "v": 5,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Idea kirjoitetaan ensin tiketiksi, jossa lukee, mistä tietää sen olevan valmis.",
+      "show": "Tiketti",
+      "o": 175.633,
+      "d": 5.387
+     },
+     {
+      "text": "Tekoäly toteuttaa sen ja kirjoittaa testit.",
+      "show": "Koodi ja testit",
+      "o": 181.169,
+      "d": 3.007
+     },
+     {
+      "text": "Pelitestaaja pelaa sen läpi ja arvostelee.",
+      "show": "Pelitesti",
+      "o": 184.326,
+      "d": 3.355
+     },
+     {
+      "text": "Ja lopuksi se kävellään oikeasti Härmälän pimeässä.",
+      "show": "Oikea kävely",
+      "o": 187.831,
+      "d": 3.889
+     }
+    ],
+    "head": "Näin uusi ominaisuus syntyy"
+   },
+   {
+    "v": 5,
+    "kind": "say",
+    "hot": "ääneen",
+    "lines": [
+     {
+      "text": "Kortit luetaan ääneen, kun silmät ovat polussa.",
+      "o": 191.87,
+      "d": 3.808
+     },
+     {
+      "text": "Taustalla soi matala bordun, ja kävelyn aikana puhelimen voi pitää taskussa.",
+      "o": 195.828,
+      "d": 5.828
+     }
+    ],
+    "head": "Kortit luetaan ääneen, kun silmät ovat polussa"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "4,5 / 5",
+    "lines": [
+     {
+      "text": "Tekoälyagentti pelaa peliä kuin ihminen ja arvostelee sen. Joulukuussa arvosana nousi 3,6:sta 4,5:een.",
+      "o": 201.805,
+      "d": 9.04
+     }
+    ],
+    "head": "oman pelitestaajan arvosana joulukuun lopussa"
+   },
+   {
+    "v": 5,
+    "kind": "bars",
+    "bars": [
+     [
+      "5.12.",
+      3.6,
+      "3,6"
+     ],
+     [
+      "9.12.",
+      3.9,
+      "3,9"
+     ],
+     [
+      "14.12.",
+      4.3,
+      "4,3"
+     ],
+     [
+      "28.12.",
+      4.5,
+      "4,5"
+     ]
+    ],
+    "lines": [
+     {
+      "text": "Jokainen testi tuotti listan löydöksiä, ja lista korjattiin ennen seuraavaa.",
+      "o": 210.995,
+      "d": 5.317
+     },
+     {
+      "text": "Selkeys nousi ensin, hauskuus vasta kun valinnoille tuli hinta.",
+      "o": 216.462,
+      "d": 4.83
+     }
+    ],
+    "head": "Arvosana nousi testi kerrallaan"
+   },
+   {
+    "v": 5,
+    "kind": "phone",
+    "imgs": [
+     "e06",
+     "e05",
+     "e07"
+    ],
+    "lines": [
+     {
+      "text": "Kortti kertoo etukäteen, kuinka todennäköisesti keino onnistuu.",
+      "show": "Todennäköinen, tasan tai uhkarohkea",
+      "o": 221.441,
+      "d": 5.155
+     },
+     {
+      "text": "Epäonnistuneen kortin voi pelata uudestaan, jos kävelee sille 750 askelta.",
+      "show": "750 askelta ostaa uuden yrityksen",
+      "o": 226.746,
+      "d": 6.885
+     }
+    ],
+    "head": "Jokaisella valinnalla on hinta"
+   },
+   {
+    "v": 5,
+    "kind": "phone",
+    "imgs": [
+     "e11"
+    ],
+    "lines": [
+     {
+      "text": "Illan lopuksi peli kertoo, kumpi voitti ja mitä jäi käteen.",
+      "show": "Illan yhteenveto",
+      "o": 233.78,
+      "d": 4.76
+     },
+     {
+      "text": "Taidot ja loitsut kulkevat mukana seuraavaan lukuun, ja lukuja on seitsemän.",
+      "show": "Seitsemän lukua",
+      "o": 238.69,
+      "d": 6.037
+     },
+     {
+      "text": "Kaikki eivät koskaan näe viimeistä hirviötä.",
+      "show": "Kaikki eivät pääse loppuun",
+      "o": 244.877,
+      "d": 2.728
+     }
+    ],
+    "head": "Tarina jatkuu huomenna"
+   },
+   {
+    "v": 5,
+    "kind": "say",
+    "hot": "laitteessasi",
+    "lines": [
+     {
+      "text": "Reittisi pysyy omassa laitteessasi. Muille näkyvät vain ruudut, jotka olet vallannut, ja senkin päätät itse.",
+      "o": 247.755,
+      "d": 8.092
+     }
+    ],
+    "head": "Reittisi pysyy omassa laitteessasi"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "h-eldritch"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Peli toimii selaimessa ja Android-sovelluksena.",
+      "show": "Selain, kotinäyttö tai APK",
+      "o": 255.997,
+      "d": 3.251
+     },
+     {
+      "text": "Tiliä ei tarvita, ja oma kronikka pysyy omassa laitteessa.",
+      "show": "Ei tiliä, ei kirjautumista",
+      "o": 259.397,
+      "d": 4.586
+     }
+    ],
+    "head": "Selaimessa tai Androidissa"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "imgs": [
+     "e08"
+    ],
+    "lines": [
+     {
+      "text": "Seuraavaksi viisi ihmistä kävelee tarinan alusta loppuun.",
+      "show": "Viisi kävelijää",
+      "o": 264.133,
+      "d": 4.052
+     },
+     {
+      "text": "Jos lähdet mukaan, valitse valaistu reitti.",
+      "show": "Seitsemän päivää",
+      "o": 268.334,
+      "d": 3.402
+     }
+    ],
+    "head": "Seuraavaksi oikeille kävelijöille"
+   }
+  ]
+ },
+ {
+  "id": "globeciv3",
+  "name": "GlobeCiv3",
+  "tag": "Sivilisaatio, joka piirtyy sitä mukaa kuin tutkit",
+  "cats": [
+   "pelit"
+  ],
+  "col": [
+   "#0e1626",
+   "#eef4ff",
+   "#6fb4ff",
+   "#ffc56b",
+   "#24395c"
+  ],
+  "motif": "hex",
+  "mood": "reipas",
+  "url": "https://samppafin.github.io/GlobeCiv3/",
+  "repo": "GlobeCiv3",
+  "alku": "lokakuu 2026",
+  "commits": 482,
+  "post": "<p>GlobeCiv on kolmas yritykseni samasta unelmasta: sivilisaatiopeli, jossa voi zoomata planeetalta yksittäiseen ruutuun ilman, että mikään vaihtuu. Kahdesta ensimmäisestä opin, mikä ei toimi. Kolmas toimii.</p>\n<p>Aloitat yhdestä kaupungista sumun keskellä. Kartta piirtyy sitä mukaa kuin tiedustelijat kulkevat, ja uusi taso aukeaa vasta, kun edellinen on tuttu. Zoomaus on siis samalla pelin etenemistä.</p>\n<h2>Tiimi, jossa olen ainoa ihminen</h2>\n<p>Pelillä on viisi agenttia. Yksi suunnittelee, yksi toteuttaa, yksi arvioi, ja yksi pelaa peliä näkemättä koodia. Joulukuussa ne veivät keksintöpuun atomiaikaan asti.</p>\n<p>Sitten huomasin luvun: 59 valmista tarinaa odottaa, että minä katson ne. Ennen pullonkaula oli koodaaminen. Nyt se olen minä.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "g-planeetta"
+    ],
+    "lines": [
+     {
+      "text": "Globe Civ3 on sivilisaatiopeli kokonaisella planeetalla.",
+      "o": 0.15,
+      "d": 4.679
+     },
+     {
+      "text": "Aloitat yhdestä kaupungista sumun keskellä.",
+      "o": 4.978,
+      "d": 3.204
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Ensin näet vain oman kaupunkisi.",
+      "show": "Kaupunki",
+      "o": 8.332,
+      "d": 2.647
+     },
+     {
+      "text": "Kun olet kartoittanut tarpeeksi, aukeaa lääni.",
+      "show": "Lääni",
+      "o": 11.129,
+      "d": 3.634
+     },
+     {
+      "text": "Sitten valtio.",
+      "show": "Valtio",
+      "o": 14.912,
+      "d": 1.324
+     },
+     {
+      "text": "Ja lopulta koko planeetta, ilman että näkymä vaihtuu kertaakaan.",
+      "show": "Planeetta",
+      "o": 16.386,
+      "d": 4.911
+     }
+    ],
+    "head": "Zoom on pelin etenemistä"
+   },
+   {
+    "v": 2,
+    "kind": "number",
+    "value": "60 %",
+    "lines": [
+     {
+      "text": "Kun kuusikymmentä prosenttia kotivaltiosta on kartoitettu, aukeaa seuraava taso. Sumu ei siis ole koriste vaan pelin moottori.",
+      "o": 21.446,
+      "d": 9.288
+     }
+    ],
+    "head": "maasta pitää kartoittaa, ennen kuin seuraava taso aukeaa"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "g-laani"
+    ],
+    "lines": [
+     {
+      "text": "Yksiköille ei anneta siirtoja vuoro kerrallaan.",
+      "show": "Tutki, kerää, puolusta",
+      "o": 30.884,
+      "d": 3.251
+     },
+     {
+      "text": "Annat niille lipun, ja ne tietävät itse, mitä tehdä.",
+      "show": "Liput ohjaavat joukkoja",
+      "o": 34.284,
+      "d": 4.063
+     },
+     {
+      "text": "Päivä kestää puolitoista sekuntia, ja ajan voi pysäyttää.",
+      "show": "Aika kulkee, kunnes pysäytät sen",
+      "o": 38.498,
+      "d": 4.296
+     }
+    ],
+    "head": "Käsket lippuja, et nappuloita"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "atomiaikaan",
+    "lines": [
+     {
+      "text": "Joulukuussa historia eteni renessanssista atomiaikaan. Mukaan tulivat laivat, rautatiet ja kilpailijat, jotka oppivat itse.",
+      "o": 42.943,
+      "d": 8.707
+     }
+    ],
+    "head": "Joulukuussa historia eteni atomiaikaan"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "g-saari"
+    ],
+    "flip": true,
+    "fy": 0.6,
+    "lines": [
+     {
+      "text": "Peliä kehittää viiden tekoälyagentin tiimi.",
+      "show": "Suunnittelija, koodaaja, arvioija",
+      "o": 51.8,
+      "d": 3.251
+     },
+     {
+      "text": "Yksi niistä on pelitestaaja, joka ei saa nähdä koodia.",
+      "show": "Sokea pelitestaaja",
+      "o": 55.201,
+      "d": 3.831
+     }
+    ],
+    "head": "Viisi agenttia, yksi päättäjä"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "kahdesta",
+    "lines": [
+     {
+      "text": "Tämä on kolmas yritys samasta unelmasta. Kahdesta ensimmäisestä opin, mikä ei toimi. Kolmas toimii.",
+      "o": 59.181,
+      "d": 7.628
+     }
+    ],
+    "head": "Kahdesta ensimmäisestä opin, mikä ei toimi"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "vaihdu",
+    "lines": [
+     {
+      "text": "Planeetalta yksittäiseen ruutuun pääsee yhdellä liikkeellä, eikä näkymä vaihdu kertaakaan. Se toimii myös puhelimella.",
+      "o": 66.959,
+      "d": 8.231
+     }
+    ],
+    "head": "Planeetalta ruutuun, eikä näkymä vaihdu kertaakaan"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "59",
+    "lines": [
+     {
+      "text": "Tekoäly tekee nopeammin kuin ihminen ehtii katsoa.",
+      "o": 75.34,
+      "d": 3.866
+     }
+    ],
+    "head": "valmista tarinaa odottaa ihmisen katselmusta"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "imgs": [
+     "g-laani"
+    ],
+    "lines": [
+     {
+      "text": "Seuraavaksi pullonkaula puretaan, tarina kerrallaan.",
+      "show": "Ensin katselmus, sitten uudet ideat",
+      "o": 79.356,
+      "d": 3.774
+     }
+    ],
+    "head": "Seuraavaksi: katso, päätä, jatka"
+   }
+  ],
+  "inv": 1
+ },
+ {
+  "id": "kp9",
+  "name": "Kp9",
+  "tag": "Revontuliralli, jota ohjataan kallistamalla",
+  "cats": [
+   "pelit"
+  ],
+  "col": [
+   "#071827",
+   "#f2f8ff",
+   "#7effc4",
+   "#ff6f9c",
+   "#23405c"
+  ],
+  "motif": "grid",
+  "mood": "reipas",
+  "url": "https://samppafin.github.io/Retrogames/kp9/",
+  "repo": "",
+  "alku": "joulukuu 2026",
+  "commits": 0,
+  "post": "<p>Kp9 alkoi lauseesta: entä jos lentäisi huippunopeaa konetta kääntämällä puhelinta? Puolessa tunnissa siitä oli tullut kaahailupeli, jossa on luuppeja, luisua ja revontulia.</p>\n<p>Kp-luku on oikea asteikko revontulimyrskyn voimakkuudelle, nollasta yhdeksään. Pelissä se on samalla nopeusmittari koko maailmalle. Mitä kovempaa ajat, sitä rajummaksi taivas muuttuu, ja yhdeksässä se repeää.</p>\n<h2>Vanhaa ja uutta samassa paketissa</h2>\n<p>Esikuvat ovat Wacky Wheels, Mario Kart ja Slicks 'n' Slide. Oma Jokkis-pelini antoi luisun ja potkun. Rata syntyy siemenluvusta, joten sama numero antaa kaikille saman radan.</p>\n<p>Peli on nyt ajettavissa: kolme kierrosta, viisi vastustajaa ja kolme huonoa ideaa kulkuneuvoiksi. Seuraavaksi selviää se, mikä oikeasti ratkaisee: tuntuuko ohjaaminen puhelimella hyvältä.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "kp9-luuppi"
+    ],
+    "lines": [
+     {
+      "text": "Kp9 on kaahailupeli, joka syntyi uudenvuodenaattona.",
+      "o": 0.15,
+      "d": 4.621
+     },
+     {
+      "text": "Puhelin on ratti: kallistat, ja auto kääntyy.",
+      "o": 4.92,
+      "d": 3.594
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "rajummaksi",
+    "lines": [
+     {
+      "text": "Mitä kovempaa ajat, sitä rajummaksi revontulimyrsky yltyy.",
+      "o": 8.664,
+      "d": 4.667
+     }
+    ],
+    "head": "Mitä kovempaa ajat, sitä rajummaksi myrsky yltyy"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Lapsuuden kaahailupeleissä parasta oli luisu.",
+      "show": "Luisu",
+      "o": 13.481,
+      "d": 3.332
+     },
+     {
+      "text": "Toiseksi parasta oli se, että kaverin sai kiinni.",
+      "show": "Takaa-ajo",
+      "o": 16.963,
+      "d": 3.251
+     },
+     {
+      "text": "Ja kolmanneksi parasta oli, että autot olivat typeriä.",
+      "show": "Typerät autot",
+      "o": 20.363,
+      "d": 4.702
+     }
+    ],
+    "head": "Kolme ajatusta vanhoista peleistä"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "kp9-luuppi"
+    ],
+    "flip": true,
+    "fy": 0.5,
+    "lines": [
+     {
+      "text": "Rata nousee, kääntyy ympäri ja putoaa takaisin.",
+      "show": "Luuppeja ja pudotuksia",
+      "o": 25.215,
+      "d": 3.924
+     },
+     {
+      "text": "Mittari näyttää, montako g-voimaa kuski juuri nyt kestää.",
+      "show": "G-voimat näkyvissä",
+      "o": 29.289,
+      "d": 4.087
+     }
+    ],
+    "head": "Luupissa taivas on alhaalla"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "Kp 9",
+    "lines": [
+     {
+      "text": "Kp on oikea asteikko, jolla revontulimyrskyjä mitataan. Yhdeksän on sen huippu.",
+      "o": 33.525,
+      "d": 6.351
+     }
+    ],
+    "head": "on voimakkain mahdollinen revontulimyrsky"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "kp9-iso"
+    ],
+    "flip": true,
+    "fx": 0.6,
+    "lines": [
+     {
+      "text": "Radan voi ajaa takaa kuvattuna tai isometrisesti ylhäältä.",
+      "show": "3D ja 2D napin takana",
+      "o": 40.025,
+      "d": 4.667
+     },
+     {
+      "text": "Jokainen rata syntyy siemenluvusta, joten kaverille riittää numero.",
+      "show": "Rata 4721",
+      "o": 44.842,
+      "d": 5.027
+     }
+    ],
+    "head": "Sama rata, kaksi kulmaa"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "ohjus",
+    "lines": [
+     {
+      "text": "Suunnitelmassa on myös ääniohjaus. Sano ohjus, ja ohjus lähtee. Naapurit tottuvat kyllä.",
+      "o": 50.019,
+      "d": 7.256
+     }
+    ],
+    "head": "Sano ohjus, ja ohjus lähtee"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "kp9-talli"
+    ],
+    "fx": 0.9,
+    "lines": [
+     {
+      "text": "Kottero on romuauto suihkumoottoreilla.",
+      "show": "Kottero",
+      "o": 57.425,
+      "d": 3.065
+     },
+     {
+      "text": "Potkuri on potkukelkka, jossa on raketti.",
+      "show": "Potkuri",
+      "o": 60.64,
+      "d": 3.17
+     },
+     {
+      "text": "Mörkö on lumikissa, joka ei väistä.",
+      "show": "Mörkö",
+      "o": 63.959,
+      "d": 2.926
+     }
+    ],
+    "head": "Kolme huonoa ideaa"
+   },
+   {
+    "v": 2,
+    "kind": "number",
+    "value": "5",
+    "lines": [
+     {
+      "text": "Reiska, Mummo, Tane, Pirkko ja Veikko ajavat samaa rataa.",
+      "o": 67.034,
+      "d": 5.863
+     },
+     {
+      "text": "Ja jos ammut heitä, he ampuvat takaisin.",
+      "o": 73.047,
+      "d": 2.914
+     }
+    ],
+    "head": "vastustajaa haluaa ensin maaliin"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "imgs": [
+     "kp9-myrsky"
+    ],
+    "lines": [
+     {
+      "text": "Peli on nyt Retrogames-katalogissa.",
+      "show": "Pelaa selaimessa",
+      "o": 76.111,
+      "d": 2.995
+     },
+     {
+      "text": "Seuraavaksi ohjaus säädetään sen mukaan, miltä se puhelimella tuntuu.",
+      "show": "Seuraavaksi ohjauksen tuntuma",
+      "o": 79.256,
+      "d": 4.818
+     }
+    ],
+    "head": "Rata on auki"
+   }
+  ]
+ },
+ {
+  "id": "retrogames",
+  "name": "Retrogames",
+  "tag": "25 peliä kolmessa päivässä",
+  "cats": [
+   "pelit"
+  ],
+  "col": [
+   "#2b1438",
+   "#fff3dc",
+   "#ff5d6c",
+   "#ffc93c",
+   "#5b2a6b"
+  ],
+  "motif": "rays",
+  "mood": "reipas",
+  "url": "https://samppafin.github.io/Retrogames/",
+  "repo": "Retrogames",
+  "alku": "joulukuu 2026",
+  "commits": 24,
+  "post": "<p>Minulla oli kansio täynnä vanhoja Replitillä tehtyjä pelejä. Halusin nähdä, mitä niistä tulisi, jos ne tehtäisiin nyt uusiksi. Kolmen päivän päästä pelejä oli 25.</p>\n<p>Osa on vanhojen pelieni uusia versioita, osa kumarrus Amiga-ajan klassikoille, ja osa on puhtaasti kotimaista hulluutta. Löylynlyömässä pidetään pakkanen ulkona saunasta. Jokkiksessa ajetaan romuautolla sorakuopassa. Kutita Perttiä kertoo kaiken nimessään.</p>\n<h2>Pieni on hyvä raja</h2>\n<p>Jokainen peli on yksi tiedosto ilman kirjastoja. Musiikki syntyy selaimessa. Kun raja on tiukka, ideasta pitää löytää ydin nopeasti.</p>\n<p>Opin samalla, että kahdenkymmenenviiden pelin tekeminen on helpompaa kuin kolmen hiominen. Se on seuraava työ.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "mosaic",
+    "imgs": [
+     "r-avaruustaksi",
+     "r-lovekanoid",
+     "r-loikkari",
+     "r-loylynlyoma",
+     "r-revontuli",
+     "r-rasymatto",
+     "r-jokkis",
+     "r-lumisota",
+     "r-yokissa",
+     "r-kutitaperttia",
+     "r-nelostie",
+     "r-hopeakuula"
+    ],
+    "lines": [
+     {
+      "text": "Retrogames on pelihalli, joka mahtuu puhelimeen.",
+      "o": 0.15,
+      "d": 3.715
+     },
+     {
+      "text": "Kolmessa päivässä siihen syntyi kaksikymmentäviisi peliä.",
+      "o": 4.015,
+      "d": 3.657
+     }
+    ],
+    "head": "25 peliä kolmessa päivässä"
+   },
+   {
+    "v": 1,
+    "kind": "phone",
+    "imgs": [
+     "loyly-m1",
+     "jokkis-m1",
+     "pertti-m1"
+    ],
+    "lines": [
+     {
+      "text": "Yhdessä heitetään löylyä, toisessa ajetaan romurallia.",
+      "show": "Sauna ja sorakuoppa",
+      "o": 7.821,
+      "d": 4.098
+     },
+     {
+      "text": "Kolmannessa etsitään lammaslaumasta Perttiä, joka on ainoa kutiava.",
+      "show": "Vain Pertti kutiaa",
+      "o": 12.069,
+      "d": 4.876
+     }
+    ],
+    "head": "Aiheet omasta arjesta"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Ensin keksitään yksi teko, joka on hauska jo sellaisenaan.",
+      "show": "Yksi hauska teko",
+      "o": 17.095,
+      "d": 4.354
+     },
+     {
+      "text": "Sitten siihen lisätään jokin, mikä menee pieleen.",
+      "show": "Jokin menee pieleen",
+      "o": 21.599,
+      "d": 3.506
+     },
+     {
+      "text": "Lopuksi musiikki, joka soi päässä vielä aamulla.",
+      "show": "Musiikki koodista",
+      "o": 25.254,
+      "d": 3.947
+     }
+    ],
+    "head": "Näin peli syntyy illassa"
+   },
+   {
+    "v": 2,
+    "kind": "phone",
+    "imgs": [
+     "hopeakuula-m1",
+     "jokkis-m2"
+    ],
+    "lines": [
+     {
+      "text": "Hopeakuula kumartaa vuoden yhdeksänkymmentäkaksi flippereille.",
+      "show": "Hopeakuula: flipperi",
+      "o": 29.351,
+      "d": 4.528
+     },
+     {
+      "text": "Yökissassa tutkitaan huoneita kelloa vastaan.",
+      "show": "Yökissa: huoneita kelloa vastaan",
+      "o": 34.029,
+      "d": 3.32
+     },
+     {
+      "text": "Ja Suopallo on jalkapalloa suolla.",
+      "show": "Suopallo: jalkapalloa suolla",
+      "o": 37.499,
+      "d": 2.752
+     }
+    ],
+    "head": "Vanhaa ja uutta sekaisin"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "nelostie-d1"
+    ],
+    "lines": [
+     {
+      "text": "Osa on kumarrus vanhoille klassikoille, mutta nimet, radat ja kuvat ovat omia.",
+      "show": "Amiga-ajan pelejä uusin silmin",
+      "o": 40.4,
+      "d": 5.782
+     }
+    ],
+    "head": "Kunnianosoituksia, ei kopioita"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "1",
+    "lines": [
+     {
+      "text": "Jokainen peli on yksi tiedosto. Ei kirjastoja, ei latausruutua, ei asennusta.",
+      "o": 46.332,
+      "d": 6.664
+     }
+    ],
+    "head": "tiedosto riittää yhteen peliin"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "kansiosta",
+    "lines": [
+     {
+      "text": "Kaikki alkoi vanhasta kansiosta, joka oli täynnä Replitillä tehtyjä pelejä. Halusin nähdä, mitä niistä tulisi, jos ne tehtäisiin nyt.",
+      "o": 53.146,
+      "d": 9.137
+     }
+    ],
+    "head": "Kaikki alkoi vanhasta kansiosta"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "raja",
+    "lines": [
+     {
+      "text": "Tiukka raja pakottaa löytämään idean ytimen.",
+      "o": 62.432,
+      "d": 3.22
+     }
+    ],
+    "head": "Tiukka raja pakottaa löytämään idean ytimen"
+   },
+   {
+    "v": 2,
+    "kind": "number",
+    "value": "3",
+    "lines": [
+     {
+      "text": "Kaksikymmentäviisi peliä on helpompi tehdä kuin kolme hioa. Siksi hiominen on seuraava työ.",
+      "o": 65.801,
+      "d": 6.43
+     }
+    ],
+    "head": "hiottua on vaikeampi kuin 25 tehtyä"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "imgs": [
+     "jokkis-m2"
+    ],
+    "lines": [
+     {
+      "text": "Seuraavaksi pelejä ei tehdä lisää, vaan valitaan kolme ja hiotaan ne.",
+      "show": "Kolme parasta loppuun asti",
+      "o": 72.381,
+      "d": 5.259
+     }
+    ],
+    "head": "Seuraavaksi kolme parasta"
+   }
+  ]
+ },
+ {
+  "id": "roguereborn",
+  "name": "RogueReborn",
+  "tag": "Luolasto, joka heräsi puolen vuoden unesta",
+  "cats": [
+   "pelit"
+  ],
+  "col": [
+   "#0c1410",
+   "#e8fff0",
+   "#4fe0a0",
+   "#ffb454",
+   "#1f3b2c"
+  ],
+  "motif": "grid",
+  "mood": "yo",
+  "url": "https://samppafin.github.io/RogueReborn/",
+  "repo": "RogueReborn",
+  "alku": "maaliskuu 2026",
+  "commits": 59,
+  "post": "<p>RogueReborn nukkui puoli vuotta. Kun avasin sen jouluna, tein ensin tylsimmän mahdollisen asian: tarkistin, toimiiko kaikki, mitä pelissä väitetään olevan.</p>\n<p>Ei toiminut. 24 hirviötä oli kirjoitettu peliin huolella, mutta yksikään pelaaja ei ollut koskaan nähnyt niitä. Taitopuu oli koriste. Nälkä kului väärään tahtiin.</p>\n<h2>Vanhassa koodissa asuu aaveita</h2>\n<p>Kun aaveet oli päästetty vapaaksi, jokainen hirviö, esine ja karttaruutu sai koodilla piirretyn kuvan. Majatalon isäntä oppi juttelemaan kielimallilla, joka toimii pelaajan omalla laitteella.</p>\n<p>Nyt 270 testiä vahtii, että luvattu myös löytyy. Suosittelen samaa kaikille vanhoille projekteille: ennen uutta ominaisuutta kannattaa laskea, montako vanhaa on olemassa vain paperilla.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "rogue-d3"
+    ],
+    "lines": [
+     {
+      "text": "RogueReborn on vuoropohjainen luolastoseikkailu selaimessa.",
+      "o": 0.15,
+      "d": 5.793
+     },
+     {
+      "text": "Kaupunki on ylhäällä, ja kaikki muu on alaspäin.",
+      "o": 6.093,
+      "d": 3.855
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Valitset soturin, varkaan tai velhon.",
+      "show": "Valitse hahmo",
+      "o": 10.097,
+      "d": 2.949
+     },
+     {
+      "text": "Varustaudut kaupungissa, jossa jokainen talo on auki.",
+      "show": "Varustaudu",
+      "o": 13.195,
+      "d": 3.936
+     },
+     {
+      "text": "Ja laskeudut niin syvälle kuin uskallat.",
+      "show": "Laskeudu",
+      "o": 17.281,
+      "d": 2.473
+     }
+    ],
+    "head": "Yksi kaupunki, ääretön luolasto"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "24",
+    "lines": [
+     {
+      "text": "Jouluna paljastui, että kaksikymmentäneljä hirviötä oli kirjoitettu peliin, mutta kukaan ei ollut koskaan nähnyt niitä.",
+      "o": 19.903,
+      "d": 7.833
+     }
+    ],
+    "head": "hirviötä ei ollut koskaan ilmestynyt peliin"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Taitopuu näytti hienolta, mutta ei tehnyt mitään.",
+      "show": "Taitopuu oli koriste",
+      "o": 27.886,
+      "d": 3.785
+     },
+     {
+      "text": "Nälkä kului väärään tahtiin.",
+      "show": "Nälkä eli omaa elämäänsä",
+      "o": 31.82,
+      "d": 2.123
+     },
+     {
+      "text": "Eikä kaupungin jokaiseen taloon päässyt edes sisään.",
+      "show": "Osa taloista oli lukossa",
+      "o": 34.093,
+      "d": 3.704
+     }
+    ],
+    "head": "Mitä muuta puuttui"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "rogue-d3"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Ennen kuin tein mitään uutta, laskin, mikä kaikki on olemassa vain paperilla.",
+      "show": "Laske, mitä puuttuu",
+      "o": 37.946,
+      "d": 5.422
+     },
+     {
+      "text": "Sitten korjasin ne yksi kerrallaan.",
+      "show": "Korjaa yksi kerrallaan",
+      "o": 43.518,
+      "d": 2.589
+     }
+    ],
+    "head": "Ensin tylsä työ"
+   },
+   {
+    "v": 1,
+    "kind": "phone",
+    "imgs": [
+     "rogue-m3",
+     "rogue-m1"
+    ],
+    "lines": [
+     {
+      "text": "Jokainen hirviö, esine ja ruutu sai oman pikselikuvan.",
+      "show": "Kuvat piirretään koodilla",
+      "o": 46.257,
+      "d": 4.296
+     },
+     {
+      "text": "Majatalon isännän kanssa voi jutella.",
+      "show": "Kielimalli toimii omalla laitteella",
+      "o": 50.702,
+      "d": 2.601
+     }
+    ],
+    "head": "Nyt ne löytyvät"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "270",
+    "lines": [
+     {
+      "text": "Ja kaksisataaseitsemänkymmentä testiä vahtii, ettei mikään katoa uudestaan.",
+      "o": 53.452,
+      "d": 5.561
+     }
+    ],
+    "head": "testiä menee läpi"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "aaveita",
+    "lines": [
+     {
+      "text": "Vanhassa koodissa asuu aaveita. Ne eivät kaada peliä. Ne vain odottavat, että joku huomaa niiden puuttuvan.",
+      "o": 59.163,
+      "d": 7.5
+     }
+    ],
+    "head": "Vanhassa koodissa asuu aaveita"
+   },
+   {
+    "v": 2,
+    "kind": "phone",
+    "imgs": [
+     "rogue-m1"
+    ],
+    "lines": [
+     {
+      "text": "Majatalon isäntä vastaa siihen, mitä kirjoitat.",
+      "show": "Kysy, mitä vain",
+      "o": 66.813,
+      "d": 3.437
+     },
+     {
+      "text": "Vastaus syntyy omalla laitteellasi, eikä juttu lähde mihinkään.",
+      "show": "Keskustelu pysyy sinulla",
+      "o": 70.399,
+      "d": 4.76
+     }
+    ],
+    "head": "Isäntä, joka keksii omansa"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Peli on englanniksi, ja suomennos odottaa sopivaa talvi-iltaa.",
+      "show": "Seuraavaksi suomennos",
+      "o": 75.309,
+      "d": 4.586
+     }
+    ],
+    "head": "Luolasto on taas auki"
+   }
+  ]
+ },
+ {
+  "id": "toisen-nahoissa",
+  "name": "Toisen nahoissa",
+  "tag": "Sama kaupunki, monta elämää",
+  "cats": [
+   "pelit"
+  ],
+  "col": [
+   "#3a0f1c",
+   "#fff0e4",
+   "#ffc53d",
+   "#f58f7c",
+   "#6d2235"
+  ],
+  "motif": "wave",
+  "mood": "lammin",
+  "url": "https://samppafin.github.io/Toisen-Nahoissa/",
+  "repo": "Toisen-Nahoissa",
+  "alku": "joulukuu 2026",
+  "commits": 9,
+  "post": "<p>Jouluaattona alkoi peli, jossa ei voita kukaan. Toisen nahoissa on pikkukaupunki, jota katsot vuorotellen eri ihmisten silmistä. Kun siirryt toiseen, edellinen jatkaa päiväänsä ilman sinua.</p>\n<p>Ikä, asema ja rahatilanne vaikuttavat siihen, mitä huomaat ja mitä sinulle sanotaan. Lapsi näkee puistossa lohikäärmeen. Koditon näkee pullot. Koira haistaa sen, mitä kukaan ei sano ääneen.</p>\n<h2>Päätös näyttää erilaiselta alhaalta</h2>\n<p>Eniten pidän siitä, että toimitusjohtajana voi tehdä päätöksen ja sitten kävellä sen ihmisen sisään, jota se koskee. En keksi monta muuta välinettä, jolla sen saisi tuntumaan samalta.</p>\n<p>Peliin tuli parissa päivässä vuodenajat, työvuorot, suhteet ja kolme kieltä. Seuraavaksi vien yhden tarinan kunnolla loppuun.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "h-toisen-nahoissa"
+    ],
+    "lines": [
+     {
+      "text": "Toisen nahoissa on elämäpeli, jossa katsot maailmaa jonkun muun silmistä.",
+      "o": 0.15,
+      "d": 4.795
+     },
+     {
+      "text": "Ja voit vaihtaa silmäparia milloin tahansa.",
+      "o": 5.094,
+      "d": 3.216
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "phone",
+    "imgs": [
+     "toisen-nahoissa-m3",
+     "toisen-nahoissa-m1"
+    ],
+    "lines": [
+     {
+      "text": "Lapsi näkee puistossa lohikäärmeen.",
+      "show": "Lapsi näkee lohikäärmeen",
+      "o": 8.46,
+      "d": 2.879
+     },
+     {
+      "text": "Junankuljettaja ajaa junaa, ja koditon kerää pulloja.",
+      "show": "Jokaisella on oma päivä",
+      "o": 11.489,
+      "d": 4.087
+     },
+     {
+      "text": "Koira haistaa sen, mitä ihmiset jättävät sanomatta.",
+      "show": "Koira haistaa salaisuudet",
+      "o": 15.725,
+      "d": 3.646
+     }
+    ],
+    "head": "Valitse silmäpari"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Ikä ratkaisee, mitä huomaat.",
+      "show": "Ikä",
+      "o": 19.52,
+      "d": 2.577
+     },
+     {
+      "text": "Asema ratkaisee, mitä sinulle sanotaan.",
+      "show": "Asema",
+      "o": 22.247,
+      "d": 2.879
+     },
+     {
+      "text": "Ja rahatilanne ratkaisee, mitkä ovet aukeavat.",
+      "show": "Raha",
+      "o": 25.276,
+      "d": 4.005
+     }
+    ],
+    "head": "Kolme asiaa muuttaa kaiken"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "h-toisen-nahoissa"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Kun vaihdat silmäparia, edellinen ihminen jatkaa päiväänsä.",
+      "show": "Jokaisella on oma elämä",
+      "o": 29.431,
+      "d": 4.853
+     },
+     {
+      "text": "Kun palaat, hän on jo ehtinyt tehdä jotakin.",
+      "show": "Mitä sillä välin tapahtui?",
+      "o": 34.434,
+      "d": 3.355
+     }
+    ],
+    "head": "Kaupunki ei odota sinua"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "seuraukset",
+    "lines": [
+     {
+      "text": "Toimitusjohtaja tekee päätöksen. Sen seuraukset voit käydä katsomassa niiden nahoista, joita se koskee.",
+      "o": 37.939,
+      "d": 7.732
+     }
+    ],
+    "head": "Näe päätöksesi seuraukset toisen silmin"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "voita",
+    "lines": [
+     {
+      "text": "Tässä pelissä kukaan ei voita. Voi vain ymmärtää vähän enemmän kuin eilen.",
+      "o": 45.821,
+      "d": 4.818
+     }
+    ],
+    "head": "Tässä pelissä kukaan ei voita"
+   },
+   {
+    "v": 1,
+    "kind": "full",
+    "imgs": [
+     "toisen-nahoissa-d1"
+    ],
+    "fy": 0.2,
+    "lines": [
+     {
+      "text": "Vuodenajat vaihtuvat, järvi jäätyy ja jokaisen lopussa juhlitaan.",
+      "o": 50.789,
+      "d": 4.807
+     }
+    ],
+    "head": "Vuosi kuluu, juhlat tulevat"
+   },
+   {
+    "v": 2,
+    "kind": "number",
+    "value": "24.12.",
+    "lines": [
+     {
+      "text": "Ensimmäinen versio valmistui jouluaattona. Parissa päivässä siihen tulivat vuodenajat, työvuorot ja ihmissuhteet.",
+      "o": 55.745,
+      "d": 8.554
+     }
+    ],
+    "head": "on päivä, jolloin kaupunki syntyi"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "3",
+    "lines": [
+     {
+      "text": "Kaupunki puhuu suomea, englantia ja saksaa.",
+      "o": 64.448,
+      "d": 3.437
+     }
+    ],
+    "head": "kieltä: suomi, englanti ja saksa"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Seuraavaksi yksi viidestä tarinasta kerrotaan kunnolla loppuun asti.",
+      "show": "Yksi tarina loppuun",
+      "o": 68.034,
+      "d": 4.748
+     }
+    ],
+    "head": "Seuraavaksi yksi tarina loppuun"
+   }
+  ]
+ },
+ {
+  "id": "glow",
+  "name": "Glow",
+  "tag": "Lasimaalaus, joka alkaa soida",
+  "cats": [
+   "pelit",
+   "hyvinvointi"
+  ],
+  "col": [
+   "#0d0b24",
+   "#fff6df",
+   "#ffb84a",
+   "#6ea8ff",
+   "#33306b"
+  ],
+  "motif": "rays",
+  "mood": "lammin",
+  "url": "https://samppafin.github.io/Glow/",
+  "repo": "Glow",
+  "alku": "elokuu 2026",
+  "commits": 16,
+  "post": "<p>Glow’n ensimmäinen versio oli kaunis ja väärässä. Kuviot sykkivät omaan tahtiinsa, musiikki omaansa, eikä osuma tuntunut miltään. Tapaninpäivänä kirjoitin sen kokonaan uudestaan yhden säännön varaan: kaikella on sama kello.</p>\n<p>Nyt valonsäde kiertää ikkunaruusua. Kun se osuu värilliseen ruutuun, napautat, ruutu syttyy ja jää soimaan. Ensin basso, sitten sävelmä, lopuksi kellot. Kun koko ikkuna hehkuu, olet rakentanut kappaleen.</p>\n<h2>Ajoitus on koko peli</h2>\n<p>Täydellisen osuman raja on 55 millisekuntia. Siinä ajassa kaiuttimen viive riittää pilaamaan kaiken, joten peli kysyy selaimelta viiveen ja ottaa sen huomioon.</p>\n<p>Bluetooth-kuulokkeet ovat vielä kokeilematta. Pelkään niitä vähän.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "h-glow"
+    ],
+    "lines": [
+     {
+      "text": "Glow on rytmipeli lasimaalauksessa.",
+      "o": 0.15,
+      "d": 2.984
+     },
+     {
+      "text": "Kun valonsäde osuu ruutuun, napauta, ja ruutu jää soimaan.",
+      "o": 3.283,
+      "d": 4.574
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Ensin syttyy basso.",
+      "show": "Basso",
+      "o": 8.007,
+      "d": 2.032
+     },
+     {
+      "text": "Sitten sävelmä.",
+      "show": "Sävelmä",
+      "o": 10.188,
+      "d": 1.591
+     },
+     {
+      "text": "Ja viimeisenä kellot.",
+      "show": "Kellot",
+      "o": 11.929,
+      "d": 1.625
+     },
+     {
+      "text": "Kun ikkuna hehkuu, olet rakentanut kappaleen.",
+      "show": "Valmis kappale",
+      "o": 13.704,
+      "d": 3.413
+     }
+    ],
+    "head": "Kolme kehää, yksi kappale"
+   },
+   {
+    "v": 2,
+    "kind": "number",
+    "value": "×5",
+    "lines": [
+     {
+      "text": "Jokainen peräkkäinen osuma kasvattaa kerrointa, enintään viisinkertaiseksi. Yksi huti palauttaa sinut maan pinnalle.",
+      "o": 17.267,
+      "d": 8.29
+     }
+    ],
+    "head": "on suurin kerroin, kun osuma seuraa osumaa"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "55 ms",
+    "lines": [
+     {
+      "text": "Täydellinen osuma on viidenkymmenenviiden millisekunnin sisällä. Se on nopeampi kuin silmänräpäys.",
+      "o": 25.706,
+      "d": 7.407
+     }
+    ],
+    "head": "on täydellisen osuman raja"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Keskellä oleva aurinko näyttää, paljonko valoa on jäljellä.",
+      "show": "Valo hupenee hudeista",
+      "o": 33.263,
+      "d": 4.551
+     },
+     {
+      "text": "Osuma lisää valoa, huti vie sitä.",
+      "show": "Osuma lisää valoa",
+      "o": 37.964,
+      "d": 2.914
+     },
+     {
+      "text": "Jos aurinko sammuu, ikkuna alkaa alusta.",
+      "show": "Pimeys aloittaa alusta",
+      "o": 41.027,
+      "d": 3.529
+     }
+    ],
+    "head": "Aurinko on elämäsi"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "h-glow"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Vanhassa versiossa kuviot sykkivät omaan tahtiinsa.",
+      "show": "Ennen: monta kelloa",
+      "o": 44.706,
+      "d": 3.611
+     },
+     {
+      "text": "Nyt ääni, valo ja osumat kulkevat samassa ajassa.",
+      "show": "Nyt: yksi kello",
+      "o": 48.467,
+      "d": 4.029
+     }
+    ],
+    "head": "Yksi kello kaikelle"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "viive",
+    "lines": [
+     {
+      "text": "Vaikein vastustaja on kaiuttimen viive. Siksi peli kysyy selaimelta, kuinka paljon ääni myöhästyy, ja ottaa sen huomioon.",
+      "o": 52.645,
+      "d": 8.348
+     }
+    ],
+    "head": "Vaikein vastustaja on kaiuttimen viive"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "äänitiedostoa",
+    "lines": [
+     {
+      "text": "Pelissä ei ole yhtään äänitiedostoa. Kaikki musiikki syntyy selaimessa.",
+      "o": 61.142,
+      "d": 5.178
+     }
+    ],
+    "head": "Pelissä ei ole yhtään äänitiedostoa"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "h-glow"
+    ],
+    "lines": [
+     {
+      "text": "Rennossa pelissä aikaa on enemmän eikä valo lopu.",
+      "show": "Rento peli",
+      "o": 66.47,
+      "d": 3.901
+     },
+     {
+      "text": "Ennätykset jäävät vain omaan selaimeen.",
+      "show": "Ei tulostaulua, ei tiliä",
+      "o": 70.521,
+      "d": 2.531
+     }
+    ],
+    "head": "Rento peli heille, jotka tulivat rauhoittumaan"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Ikkunoita on neljä, ja viimeinen on Metatronin kuutio.",
+      "show": "Neljä ikkunaa",
+      "o": 73.201,
+      "d": 4.586
+     }
+    ],
+    "head": "Neljä ikkunaa odottaa valoa"
+   }
+  ]
+ },
+ {
+  "id": "3dihminen",
+  "name": "3D-ihminen",
+  "tag": "Napauta kohtaa, johon sattuu",
+  "cats": [
+   "hyvinvointi",
+   "oppiminen"
+  ],
+  "col": [
+   "#101820",
+   "#f3efe8",
+   "#ff8a6b",
+   "#7cc4e8",
+   "#2e4354"
+  ],
+  "motif": "dots",
+  "mood": "lammin",
+  "url": "https://samppafin.github.io/3DIhminen/",
+  "repo": "3DIhminen",
+  "alku": "lokakuu 2026",
+  "commits": 36,
+  "post": "<p>3D-ihminen syntyi yksinkertaisesta kysymyksestä: mikä lihas tuossa oikein on? Napautat mallista kohtaa, johon sattuu, ja näet lihakset, jotka voivat liittyä kipuun. Kerrokset voi kuoria pois yksi kerrallaan.</p>\n<p>Jouluviikolla malli sai verisuonet, hermot, nivelsiteet ja limapussit. Jokaisen tiedon takana on lähde, ja sovellus sanoo selvästi, ettei se tee diagnoosia.</p>\n<h2>Miksi luuranko tanssii</h2>\n<p>Koska se pystyi. Kun nivelet ja lihakset ovat kohdallaan, tanssi on paras testi: valssi paljastaa heti, jos polvi taipuu väärään suuntaan. Samalla huomasin, että anatomiaa jaksaa katsoa paljon pidempään, kun joku tanssii diskoa.</p>\n<p>Seuraavaksi haluan näyttää mallin fysioterapeutille. Hän näkee virheet, joita testit eivät etsi.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "h-3dihminen"
+    ],
+    "lines": [
+     {
+      "text": "Mihin sattuu?",
+      "o": 0.15,
+      "d": 1.289
+     },
+     {
+      "text": "Kolmiulotteinen ihminen näyttää, mitkä lihakset voivat liittyä kipuun.",
+      "o": 1.588,
+      "d": 4.742
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Napautat mallista kohtaa, johon sattuu.",
+      "show": "Napauta kipukohtaa",
+      "o": 6.48,
+      "d": 3.773
+     },
+     {
+      "text": "Näet lihakset, jotka voivat olla sen takana.",
+      "show": "Näe lihakset",
+      "o": 10.402,
+      "d": 2.833
+     },
+     {
+      "text": "Ja voit kuoria kehon kerros kerrokselta.",
+      "show": "Kuori kerroksia",
+      "o": 13.385,
+      "d": 2.937
+     }
+    ],
+    "head": "Kivusta lihakseen"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "hermot",
+    "lines": [
+     {
+      "text": "Jouluviikolla malli sai verisuonet, hermot ja nivelsiteet.",
+      "o": 16.472,
+      "d": 4.272
+     }
+    ],
+    "head": "Jouluviikolla malli sai verisuonet, hermot ja nivelsiteet"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "h-3dihminen"
+    ],
+    "fx": 0.55,
+    "lines": [
+     {
+      "text": "Lihaksesta näkee, mitä se tekee ja mihin se kiinnittyy.",
+      "show": "Mitä se tekee",
+      "o": 20.894,
+      "d": 4.063
+     },
+     {
+      "text": "Ja jokaisen tiedon takana on lähde, jonka voi avata.",
+      "show": "Mistä se tiedetään",
+      "o": 25.107,
+      "d": 4.307
+     }
+    ],
+    "head": "Jokaisella tiedolla on lähde"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Iho.",
+      "show": "Iho",
+      "o": 29.564,
+      "d": 0.72
+     },
+     {
+      "text": "Lihakset.",
+      "show": "Lihakset",
+      "o": 30.434,
+      "d": 0.94
+     },
+     {
+      "text": "Verisuonet ja hermot.",
+      "show": "Suonet ja hermot",
+      "o": 31.524,
+      "d": 2.02
+     },
+     {
+      "text": "Ja luuranko, joka kantaa kaiken.",
+      "show": "Luuranko",
+      "o": 33.693,
+      "d": 2.972
+     }
+    ],
+    "head": "Neljä kerrosta ihmistä"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "60 / 64",
+    "lines": [
+     {
+      "text": "Kuudestakymmenestäneljästä suunnitellusta tarinasta kuusikymmentä on valmiina.",
+      "o": 36.815,
+      "d": 4.772
+     }
+    ],
+    "head": "tarinasta on valmiina"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "h-3dihminen"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Luuranko osaa myös diskon, robotin ja valssin.",
+      "show": "Disko, robotti, valssi",
+      "o": 41.737,
+      "d": 3.895
+     },
+     {
+      "text": "Kun kaikki lihakset ovat paikallaan, niitä tekee mieli käyttää.",
+      "show": "Anatomiaa voi oppia hymyillen",
+      "o": 45.782,
+      "d": 4.667
+     }
+    ],
+    "head": "Ja sitten luuranko tanssi"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "valssi",
+    "lines": [
+     {
+      "text": "Paras testi on valssi. Jos polvi taipuu väärään suuntaan, sen näkee heti, eikä siihen tarvita yhtään testiraporttia.",
+      "o": 50.598,
+      "d": 9.114
+     }
+    ],
+    "head": "Paras testi on valssi"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "hermostuttaa",
+    "lines": [
+     {
+      "text": "Yksi asia hermostuttaa minua aidosti. Ammattilainen ei ole vielä katsonut mallia. Siksi se on seuraava askel ennen uusia ominaisuuksia.",
+      "o": 59.862,
+      "d": 9.938
+     }
+    ],
+    "head": "Yksi asia hermostuttaa minua aidosti"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Sovellus ei anna diagnoosia. Se auttaa kertomaan ammattilaiselle, missä tuntuu.",
+      "show": "Seuraavaksi fysioterapeutin arvio",
+      "o": 69.95,
+      "d": 6.432
+     }
+    ],
+    "head": "Ei diagnoosi, vaan kartta"
+   }
+  ]
+ },
+ {
+  "id": "nekapool",
+  "name": "Nekapool 2",
+  "tag": "Biljardijoukkueen koti, jossa tulos elää",
+  "cats": [
+   "yhteiso"
+  ],
+  "col": [
+   "#1c0520",
+   "#fff4f8",
+   "#ff2e7e",
+   "#ffd21f",
+   "#54124a"
+  ],
+  "motif": "rays",
+  "mood": "reipas",
+  "url": "https://samppafin.github.io/Nekapool-2/",
+  "repo": "Nekapool-2",
+  "alku": "lokakuu 2026",
+  "commits": 121,
+  "post": "<p>Useimmilla projekteillani ei ole käyttäjiä. Nekapool 2:lla on, ja he pelaavat biljardia kolmannessa divisioonassa.</p>\n<p>Sivun sydän on ottelupöytäkirja. Se täytetään puhelimella baarin pöydässä, ja tulos näkyy saman tien kaikille muille. Taustalla ei ole omaa palvelinta, vaan ilmainen viestipalvelu ja vähän järjestelmällisyyttä.</p>\n<h2>Oikea käyttö opettaa nopeasti</h2>\n<p>Kun joku yrittää kirjata erän toinen käsi kepissä, selviää sekunnissa, onko nappi tarpeeksi iso. Kun viestipalvelu alkoi estää selaimia, se huomattiin kesken illan eikä testiraportista.</p>\n<p>Joukkue on sarjan kärjessä. En väitä, että sivusto olisi syy, mutta en kielläkään sitä.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "nekapool-m1"
+    ],
+    "lines": [
+     {
+      "text": "Nekapool kakkosella on oma areena netissä.",
+      "o": 0.15,
+      "d": 3.367
+     },
+     {
+      "text": "Se on kolmannen divisioonan biljardijoukkueen kotisivu, ja siellä tapahtuu koko ajan.",
+      "o": 3.666,
+      "d": 5.898
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "phone",
+    "imgs": [
+     "nekapool-m2"
+    ],
+    "lines": [
+     {
+      "text": "Tulos kirjataan puhelimella baarin pöydässä.",
+      "show": "Kirjaa puhelimella",
+      "o": 9.714,
+      "d": 3.007
+     },
+     {
+      "text": "Sekunnin päästä se näkyy kaikille kotisohvalla.",
+      "show": "Kaikki näkevät heti",
+      "o": 12.87,
+      "d": 3.158
+     },
+     {
+      "text": "Palvelinta ei ole.",
+      "show": "Ei palvelinta",
+      "o": 16.178,
+      "d": 1.393
+     }
+    ],
+    "head": "Pöytäkirja elää"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Kirjoita pelaajat paperille, joka on puhelimessa.",
+      "show": "Pelaajat",
+      "o": 17.721,
+      "d": 3.402
+     },
+     {
+      "text": "Arvo peliparit.",
+      "show": "Arvo parit",
+      "o": 21.272,
+      "d": 1.382
+     },
+     {
+      "text": "Lisää erä sille, joka voitti.",
+      "show": "Lisää erä",
+      "o": 22.803,
+      "d": 2.635
+     },
+     {
+      "text": "Ja päätä ottelu.",
+      "show": "Päätä ottelu",
+      "o": 25.589,
+      "d": 1.498
+     }
+    ],
+    "head": "Ottelu neljässä painalluksessa"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "34",
+    "lines": [
+     {
+      "text": "Vuosi vaihtui sarjan kärjessä, kolmellakymmenelläneljällä pisteellä.",
+      "o": 27.236,
+      "d": 4.702
+     }
+    ],
+    "head": "pistettä ja sarjan kärkipaikka vuodenvaihteessa"
+   },
+   {
+    "v": 2,
+    "kind": "number",
+    "value": "3 h",
+    "lines": [
+     {
+      "text": "Sarjataulukko ja tilastot haetaan kolmen tunnin välein, eikä kenenkään tarvitse muistaa sitä.",
+      "o": 32.088,
+      "d": 6.455
+     }
+    ],
+    "head": "välein sarjataulukko päivittyy itsestään"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "h-nekapool-2"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Sivulla voi pelata kolmiulotteista ysipalloa tekoälyä vastaan.",
+      "show": "Kierteet ja massé mukana",
+      "o": 38.692,
+      "d": 4.423
+     },
+     {
+      "text": "Se laskee kulmat ja kitkan, mutta hutii välillä kuin ihminen.",
+      "show": "Hutii tahallaan",
+      "o": 43.265,
+      "d": 4.435
+     }
+    ],
+    "head": "Haasta Claude ysipalloon"
+   },
+   {
+    "v": 2,
+    "kind": "phone",
+    "imgs": [
+     "nekapool-m1"
+    ],
+    "lines": [
+     {
+      "text": "Sivulla julkaistaan otteluraportit.",
+      "show": "Otteluraportit",
+      "o": 47.85,
+      "d": 2.612
+     },
+     {
+      "text": "Ja joukkue äänestää samassa paikassa.",
+      "show": "Joukkueen äänestykset",
+      "o": 50.612,
+      "d": 2.763
+     },
+     {
+      "text": "Sen voi lisätä puhelimen kotinäytölle kuin sovelluksen.",
+      "show": "Toimii kuin sovellus",
+      "o": 53.525,
+      "d": 3.855
+     }
+    ],
+    "head": "Uutisia ja äänestyksiä"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "oikeat",
+    "lines": [
+     {
+      "text": "Paras palaute tulee, kun käyttäjät ovat oikeat ja vuoro on heidän.",
+      "o": 57.529,
+      "d": 4.911
+     }
+    ],
+    "head": "Paras palaute tulee, kun käyttäjät ovat oikeat"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "baarissa",
+    "lines": [
+     {
+      "text": "Käyttöliittymä testataan vasta baarissa. Yhdellä kädellä, hämärässä, kun toinen käsi pitää keppiä.",
+      "o": 62.59,
+      "d": 7.674
+     }
+    ],
+    "head": "Käyttöliittymä testataan vasta baarissa"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Seuraavaksi pöytäkirja saa lukon, ettei kukaan ulkopuolinen kirjaa voittoja.",
+      "show": "Vain omat kirjaavat",
+      "o": 70.414,
+      "d": 4.911
+     }
+    ],
+    "head": "Seuraavaksi lukko pöytäkirjaan"
+   }
+  ],
+  "inv": 1
+ },
+ {
+  "id": "ihanus",
+  "name": "Ihanus",
+  "tag": "Rivi, jota kukaan muu ei pelannut",
+  "cats": [
+   "data"
+  ],
+  "col": [
+   "#06231f",
+   "#e9fff6",
+   "#3fe0a8",
+   "#f2c14e",
+   "#12443b"
+  ],
+  "motif": "dots",
+  "mood": "yo",
+  "url": "https://samppafin.github.io/Ihanus1.0/",
+  "repo": "Ihanus1.0",
+  "alku": "marraskuu 2026",
+  "commits": 157,
+  "post": "<p>Vakiossa on erikoinen piirre: et pelaa vain otteluita vastaan vaan myös muita pelaajia. Jos osut riviin, jonka kymmenentuhatta muutakin pelasi, voitto jaetaan kymmenelletuhannelle. Ihanus etsii rivejä, joissa oma arvio ja muiden usko eroavat eniten.</p>\n<p>Käyttöliittymä on tehty ihmiselle, joka on kerännyt samat tilastot vuosia käsin paperille. Siksi pääsivu on Silmäys: kaikki yhdellä vilkaisulla, iso teksti, ei panosnappeja.</p>\n<h2>Rehellisyys on ominaisuus</h2>\n<p>README:ssä on otsikko ”Mikä ei ole vahvistettu”. Siellä lukee, ettei mallin toimivuutta ole todistettu. Kaksi takautuvaa kierrosta on anekdootti, ei tulos.</p>\n<p>Seuraava työ on siis tylsä ja tärkeä: laske, kuinka usein arvio on osunut. Ja rahapelaamisessa pätee aina sama: pelaa vain summalla, jonka voit hävitä.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "ihanus-d1"
+    ],
+    "lines": [
+     {
+      "text": "Ihanus etsii Vakio-riviä, jota kukaan muu ei ole pelannut.",
+      "o": 0.15,
+      "d": 4.586
+     },
+     {
+      "text": "Silloin osuma on harvinainen, mutta potti on oma.",
+      "o": 4.885,
+      "d": 4.005
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "bars",
+    "bars": [
+     [
+      "Oma arvio",
+      52.0,
+      "52 %"
+     ],
+     [
+      "Pelaajien arvio",
+      31.0,
+      "31 %"
+     ]
+    ],
+    "lines": [
+     {
+      "text": "Idea on verrata kahta lukua. Mitä oma arvio sanoo, ja mitä muut pelaajat ajattelevat.",
+      "o": 9.04,
+      "d": 7.012
+     },
+     {
+      "text": "Kun ero on suuri, rivillä on arvoa. Tämän kuvan luvut ovat esimerkki.",
+      "o": 16.202,
+      "d": 5.828
+     }
+    ],
+    "head": "Arvo syntyy erosta"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Peliprosentit luetaan Teksti-TV:n sivulta neljäsataaseitsemänkymmentäyhdeksän.",
+      "show": "Teksti-TV, sivu 479",
+      "o": 22.18,
+      "d": 5.7
+     },
+     {
+      "text": "Kertoimet haetaan julkiselta sivulta.",
+      "show": "Julkiset kertoimet",
+      "o": 28.03,
+      "d": 2.426
+     },
+     {
+      "text": "Ja taulukkoon voi kirjata oman näkemyksensä.",
+      "show": "Oma näkemys",
+      "o": 30.607,
+      "d": 3.239
+     }
+    ],
+    "head": "Mistä tieto tulee"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "ihanus-d2"
+    ],
+    "lines": [
+     {
+      "text": "Näkymä on tehty ihmiselle, joka on kerännyt samat tilastot vuosia käsin.",
+      "show": "Silmäys: kaikki tilastot kerralla",
+      "o": 33.995,
+      "d": 4.923
+     },
+     {
+      "text": "Vieressä on vetolappu, jota voi muokata.",
+      "show": "Muokattava vetolappu",
+      "o": 39.068,
+      "d": 2.798
+     }
+    ],
+    "head": "Kaikki yhdellä silmäyksellä"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "ihanus-d1"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Jokaisen ottelun alla lukee lyhyesti, mikä puoltaa ja mikä on vastaan.",
+      "show": "Mikä puoltaa, mikä vastustaa",
+      "o": 42.015,
+      "d": 5.55
+     },
+     {
+      "text": "Teksti syntyy säännöistä, joten se ei keksi mitään.",
+      "show": "Ei keksittyjä perusteluja",
+      "o": 47.715,
+      "d": 3.715
+     }
+    ],
+    "head": "Plussat ja miinukset"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "30 min",
+    "lines": [
+     {
+      "text": "Kertoimet, peliprosentit ja poissaolot päivittyvät puolen tunnin välein, eikä mihinkään tarvita avainta.",
+      "o": 51.58,
+      "d": 6.548
+     }
+    ],
+    "head": "välein tieto päivittyy itsestään"
+   },
+   {
+    "v": 2,
+    "kind": "number",
+    "value": "97",
+    "lines": [
+     {
+      "text": "Yhdeksänkymmentäseitsemän testiä vahtii, että laskut menevät oikein. Rahasta puhuttaessa pyöristysvirhe ei ole hauska.",
+      "o": 58.277,
+      "d": 8.324
+     }
+    ],
+    "head": "testiä vahtii laskentaa"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "todistettu",
+    "lines": [
+     {
+      "text": "Mallin toimivuutta ei ole vielä todistettu, ja sivu sanoo sen itse.",
+      "o": 66.751,
+      "d": 4.76
+     }
+    ],
+    "head": "Mallin toimivuutta ei ole vielä todistettu"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "hävitä",
+    "lines": [
+     {
+      "text": "Ja yksi sääntö on tärkeämpi kuin malli. Pelaa vain summalla, jonka voit hävitä.",
+      "o": 71.661,
+      "d": 6.107
+     }
+    ],
+    "head": "Pelaa vain summalla, jonka voit hävitä"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Seuraavaksi lasketaan, kuinka usein arvio on osunut.",
+      "show": "Mittaus ennen uusia ominaisuuksia",
+      "o": 77.917,
+      "d": 3.907
+     }
+    ],
+    "head": "Seuraavaksi mitataan osumat"
+   }
+  ],
+  "inv": 1
+ },
+ {
+  "id": "toni",
+  "name": "Toni1.0",
+  "tag": "Botti, joka tekee työt yksin",
+  "cats": [
+   "data"
+  ],
+  "col": [
+   "#0b1a33",
+   "#edf4ff",
+   "#5aa9ff",
+   "#ffcf5a",
+   "#1f3a66"
+  ],
+  "motif": "wave",
+  "mood": "reipas",
+  "url": "https://samppafin.github.io/Toni1.0/demo.html",
+  "repo": "Toni1.0",
+  "alku": "elokuu 2026",
+  "commits": 536,
+  "post": "<p>Toni1.0 on projektini, jossa on eniten muutoksia ja vähiten minua. Marraskuusta alkaen repoon on kirjoittanut vain botti. Se hakee illan ottelut, laskee todennäköisyydet, vertaa niitä kertoimiin ja arvioi aamulla, miten kävi.</p>\n<p>Taustalla on kaksi vanhaa ideaa. Poisson-malli arvioi maalien määrää, ja Kellyn kaava kertoo, paljonko kannattaa panostaa. Useimmiten vastaus on nolla.</p>\n<h2>Automaatio paljastaa, mitä oikeasti halusit</h2>\n<p>Kun datan kerääminen ei vaadi enää mitään, jäljelle jää kysymys, jota on helppo vältellä: toimiiko malli? Dataa on nyt kuukausien ajalta. Seuraavaksi siitä tulee yksi viikkoraportti, jota ei voi lukea väärin.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "h-toni1-0"
+    ],
+    "lines": [
+     {
+      "text": "Toni kerää jääkiekon kertoimet ja tilastot.",
+      "o": 0.15,
+      "d": 3.053
+     },
+     {
+      "text": "Ja se tekee sen ilman, että kukaan pyytää.",
+      "o": 3.353,
+      "d": 3.634
+     }
+    ]
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "nukun",
+    "lines": [
+     {
+      "text": "Botti tekee työt, kun minä nukun. Kone herää, hakee tiedot, kirjaa ne muistiin ja menee takaisin nukkumaan.",
+      "o": 7.136,
+      "d": 7.43
+     }
+    ],
+    "head": "Botti tekee työt, kun minä nukun"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "405",
+    "lines": [
+     {
+      "text": "Kolme neljästä muutoksesta on botin tekemiä. Marraskuusta alkaen niistä jokainen.",
+      "o": 14.716,
+      "d": 5.573
+     }
+    ],
+    "head": "muutosta on botin käsialaa"
+   },
+   {
+    "v": 1,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Botti hakee illan ottelut.",
+      "show": "Hae ottelut",
+      "o": 20.439,
+      "d": 2.078
+     },
+     {
+      "text": "Laskee todennäköisyydet mallilla.",
+      "show": "Laske malli",
+      "o": 22.667,
+      "d": 2.624
+     },
+     {
+      "text": "Vertaa niitä kertoimiin.",
+      "show": "Vertaa hintaan",
+      "o": 25.44,
+      "d": 1.869
+     },
+     {
+      "text": "Ja arvioi aamulla, menikö oikein.",
+      "show": "Arvioi tulos",
+      "o": 27.459,
+      "d": 3.216
+     }
+    ],
+    "head": "Botin työpäivä"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "h-toni1-0"
+    ],
+    "lines": [
+     {
+      "text": "Jokaisesta kierroksesta tallentuu tilannekuva.",
+      "show": "Tilannekuva joka kierrokselta",
+      "o": 30.825,
+      "d": 2.984
+     },
+     {
+      "text": "Siitä näkee myöhemmin, mitä malli tiesi ja milloin.",
+      "show": "Mitä tiedettiin silloin",
+      "o": 33.958,
+      "d": 3.866
+     }
+    ],
+    "head": "Kierros kerrallaan"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "h-toni1-0"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Poisson-malli arvioi maalit.",
+      "show": "Poisson: montako maalia",
+      "o": 37.974,
+      "d": 2.229
+     },
+     {
+      "text": "Kellyn kaava kertoo, milloin kannattaa jättää pelaamatta.",
+      "show": "Kelly: milloin ei kannata",
+      "o": 40.353,
+      "d": 5.283
+     }
+    ],
+    "head": "Kaksi vanhaa ideaa"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Muistaa vain voitot.",
+      "show": "Muista vain voitot",
+      "o": 45.785,
+      "d": 1.66
+     },
+     {
+      "text": "Muuttaa sääntöjä jälkikäteen.",
+      "show": "Muuta sääntöjä jälkeenpäin",
+      "o": 47.595,
+      "d": 2.194
+     },
+     {
+      "text": "Ja lopettaa laskeminen, kun tulos miellyttää.",
+      "show": "Lopeta sopivaan kohtaan",
+      "o": 49.939,
+      "d": 3.239
+     }
+    ],
+    "head": "Kolme tapaa huijata itseään"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "pelaamatta",
+    "lines": [
+     {
+      "text": "Useimmiten oikea päätös on jättää pelaamatta.",
+      "o": 53.328,
+      "d": 3.425
+     }
+    ],
+    "head": "Useimmiten oikea päätös on jättää pelaamatta"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "luku",
+    "lines": [
+     {
+      "text": "Siksi tarvitaan yksi luku, jota ei voi selittää. Dataa on elokuusta asti, joten sen voi nyt laskea.",
+      "o": 56.902,
+      "d": 6.769
+     },
+     {
+      "text": "Ja vaikka luku olisi hyvä, pelaa vain summalla, jonka voit hävitä.",
+      "o": 63.82,
+      "d": 4.47
+     }
+    ],
+    "head": "Siksi tarvitaan yksi luku, jota ei voi selittää"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Seuraavaksi botin osumatarkkuus tuodaan kaikkien nähtäville.",
+      "show": "Yksi viikkoraportti",
+      "o": 68.44,
+      "d": 4.18
+     }
+    ],
+    "head": "Seuraavaksi tulos näkyviin"
+   }
+  ]
+ },
+ {
+  "id": "kali2030",
+  "name": "Käli 2030",
+  "tag": "Miltä käyttöliittymä tuntuu neljän vuoden päästä",
+  "cats": [
+   "tyokalut"
+  ],
+  "col": [
+   "#14131a",
+   "#f6f1ea",
+   "#ff7a4d",
+   "#8fa8ff",
+   "#37343f"
+  ],
+  "motif": "topo",
+  "mood": "yo",
+  "url": "https://samppafin.github.io/Kali2030/",
+  "repo": "Kali2030",
+  "alku": "joulukuu 2026",
+  "commits": 5,
+  "post": "<p>Halusin tietää, miltä käyttöliittymä voisi tuntua vuonna 2030, joten rakensin seitsemän vastausta. Yhdessä syvyys kertoo, mihin keskityt. Toisessa menneisyyttä kelataan kuin tunnelia. Kolmannessa ei ole yhtään nappia, vaan piirrät ympyrän tai ruksin.</p>\n<p>Konseptit ovat helppoja, koska niissä mikään ei mene rikki. Siksi tein ideoista myös toimivan työtilan: pasianssi, muistio, paint, selain, kamera ja muutama muu, yhteensä yksitoista sovellusta. Claude käyttää niitä samoilla työkaluilla kuin minä.</p>\n<h2>Mikä jäi elämään</h2>\n<p>Muisti-idea siirtyi Eldritchiin, ja 3D-ihmisessä keho itse on nyt käyttöliittymä. Se on hyvä mittari konseptille: ei se, kuinka hieno se on, vaan lainaako joku siitä mitään.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "h-kali2030"
+    ],
+    "lines": [
+     {
+      "text": "Miltä tietokone tuntuu vuonna kaksituhattakolmekymmentä?",
+      "o": 0.15,
+      "d": 3.379
+     },
+     {
+      "text": "Käli kaksituhattakolmekymmentä vastaa seitsemällä kokeiltavalla ajatuksella.",
+      "o": 3.678,
+      "d": 4.841
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "kali-d2"
+    ],
+    "lines": [
+     {
+      "text": "Kerroksessa syvyys kertoo, mihin keskityt.",
+      "show": "Kerros: syvyys on huomio",
+      "o": 8.669,
+      "d": 3.599
+     },
+     {
+      "text": "Muistissa aika on tunneli, jota voi kelata.",
+      "show": "Muisti: aika on syvyyttä",
+      "o": 12.418,
+      "d": 2.995
+     },
+     {
+      "text": "Eleessä ei ole yhtään nappia.",
+      "show": "Ele: piirrä, älä paina",
+      "o": 15.563,
+      "d": 2.485
+     }
+    ],
+    "head": "Ikkunoiden tilalle syvyyttä"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Kiertoradalla ei ole sovelluksia, vain aikomuksia.",
+      "show": "Kiertorata: vain aikomuksia",
+      "o": 18.197,
+      "d": 3.599
+     },
+     {
+      "text": "Rakentuva kokoaa itsensä siitä, mitä olet tekemässä.",
+      "show": "Rakentuva: kokoaa itsensä",
+      "o": 21.946,
+      "d": 4.087
+     },
+     {
+      "text": "Ympäristö huomaa valon, melun ja etäisyyden.",
+      "show": "Ympäristö: huomaa tilanteen",
+      "o": 26.182,
+      "d": 3.553
+     }
+    ],
+    "head": "Seitsemästä kolme suosikkiani"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "11",
+    "lines": [
+     {
+      "text": "Ideoista rakennettiin myös toimiva työtila, jossa on yksitoista sovellusta.",
+      "o": 29.884,
+      "d": 4.923
+     }
+    ],
+    "head": "sovellusta samassa toimivassa työtilassa"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "kali-d2"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Eleessä ympyrä, ruksi, nuoli ja siksak tekevät kaiken.",
+      "show": "Ympyrä, ruksi, nuoli, siksak",
+      "o": 34.957,
+      "d": 5.05
+     },
+     {
+      "text": "Se on hauskaa viisi minuuttia ja opettavaista paljon pidempään.",
+      "show": "Hauskaa ja opettavaista",
+      "o": 40.157,
+      "d": 4.54
+     }
+    ],
+    "head": "Piirrä ympyrä"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "h-kali2030"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Pasianssi, muistio, paint ja selain jakavat saman historian.",
+      "show": "Yksi historia kaikille",
+      "o": 44.846,
+      "d": 5.399
+     },
+     {
+      "text": "Ja kun kirjoitat aikomuksen, Claude käyttää sovelluksia puolestasi.",
+      "show": "Sano, mitä haluat",
+      "o": 50.394,
+      "d": 5.178
+     }
+    ],
+    "head": "Claude käyttää samoja työkaluja"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "rikki",
+    "lines": [
+     {
+      "text": "Konseptissa mikään ei mene rikki. Siksi parhaat ideat piti rakentaa oikeiksi sovelluksiksi, joissa kaikki voi mennä.",
+      "o": 55.722,
+      "d": 7.848
+     }
+    ],
+    "head": "Konseptissa mikään ei mene rikki"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "lainaako",
+    "lines": [
+     {
+      "text": "Konseptin paras mittari on se, lainaako joku siitä mitään. Jos ei lainaa, se oli vain kaunis kuva.",
+      "o": 63.72,
+      "d": 8.324
+     }
+    ],
+    "head": "Paras mittari on se, lainaako joku ideaa"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "oikeisiin",
+    "lines": [
+     {
+      "text": "Hyvä idea siirtyy demosta oikeisiin projekteihin. Muisti on jo Eldritchissä.",
+      "o": 72.194,
+      "d": 6.2
+     }
+    ],
+    "head": "Hyvä idea siirtyy demosta oikeisiin projekteihin"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Seuraavaksi ideoita viedään tuotteisiin yksi kerrallaan.",
+      "show": "Kokeile kaikkia seitsemää",
+      "o": 78.543,
+      "d": 3.715
+     }
+    ],
+    "head": "Seuraavaksi yksi idea kerrallaan"
+   }
+  ],
+  "inv": 1
+ },
+ {
+  "id": "terapia",
+  "name": "TerapiaAI",
+  "tag": "Kortti, joka kuuntelee",
+  "cats": [
+   "hyvinvointi"
+  ],
+  "col": [
+   "#0f3b3f",
+   "#fff3d9",
+   "#f2b63c",
+   "#e8806a",
+   "#1f5a5e"
+  ],
+  "motif": "rays",
+  "mood": "lammin",
+  "url": "https://samppafin.github.io/NLP-AI/",
+  "repo": "NLP-AI",
+  "alku": "syyskuu 2025",
+  "commits": 19,
+  "post": "<p>Ensimmäinen versio syntyi syksyllä 2025. Siinä oli Kalle, kotipsykiatri 80-luvulta, joka teititteli kaikkia. Jouluviikolla rakensin sovelluksen uudestaan, ja Kallesta tuli tarotpakan Narri.</p>\n<p>Valitset yhdeksästä kortista sen, joka kuuntelee sinua tänään. Yksi on analyyttinen, toinen lempeä, kolmas kysyy suoraan. Oletuksena vastaukset tekee pieni ohjelma omalla laitteellasi, eikä teksti lähde mihinkään.</p>\n<h2>Tärkein osa ei ole hauska</h2>\n<p>Jos joku kertoo olevansa hädässä, sovelluksen pitää huomata se. Siksi mittasin tunnistuksen. Pelkät säännöt löysivät uusista esimerkkiviesteistä 11 kolmestakymmenestä. Kun mukaan otetaan malli, joka lukee merkitystä, tulos on 23.</p>\n<p>Se on parempi, mutta seitsemän viestiä jää yhä huomaamatta. Siksi kriisiapu on näkyvissä koko ajan, ja siksi haluan ammattilaisen arvion ennen kuin jaan tätä laajemmin.</p>\n<p>TerapiaAI ei ole terapiaa. Hätänumero on 112, ja MIELI Kriisipuhelin vastaa numerossa 09 2525 0111 vuorokauden ympäri.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "h-nlp-ai"
+    ],
+    "lines": [
+     {
+      "text": "TerapiaAI on keskustelukumppani, joka asuu tarotpakassa.",
+      "o": 0.15,
+      "d": 4.686
+     },
+     {
+      "text": "Valitset kortin, joka kuuntelee sinua tänään.",
+      "o": 4.985,
+      "d": 3.437
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "phone",
+    "imgs": [
+     "terapia-m1",
+     "terapia-m2"
+    ],
+    "lines": [
+     {
+      "text": "Kortit kuuntelevat eri tavoin: yksi analysoi, toinen lohduttaa.",
+      "show": "Yhdeksän eri tapaa kuunnella",
+      "o": 8.571,
+      "d": 4.342
+     },
+     {
+      "text": "Narri on Kalle, kotipsykiatri kahdeksankymmentäluvulta, ja hän teitittelee.",
+      "show": "Kalle teitittelee yhä",
+      "o": 13.063,
+      "d": 6.037
+     }
+    ],
+    "head": "Yhdeksän kuuntelijaa"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Peili on kaikille.",
+      "show": "Peili: yleinen",
+      "o": 19.25,
+      "d": 1.277
+     },
+     {
+      "text": "Kajo on tehty hetkeen, jolloin mieli on maassa.",
+      "show": "Kajo: kun mieli on maassa",
+      "o": 20.677,
+      "d": 3.75
+     },
+     {
+      "text": "Ja Kotipolku on heille, joiden muisti on hauras.",
+      "show": "Kotipolku: kun muisti on hauras",
+      "o": 24.576,
+      "d": 3.82
+     }
+    ],
+    "head": "Kolme pakkaa kysymyksiä"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "puuttuvat",
+    "lines": [
+     {
+      "text": "Kuolema ja miekat puuttuvat pakasta tarkoituksella. Kortit ovat kuvia pohdinnan avuksi, eivät ennusteita.",
+      "o": 28.546,
+      "d": 7.721
+     }
+    ],
+    "head": "Kuolema ja miekat puuttuvat pakasta tarkoituksella"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "laitteellasi",
+    "lines": [
+     {
+      "text": "Oletuksena vastaukset tekee pieni ohjelma, ja keskustelu pysyy omalla laitteellasi.",
+      "o": 36.416,
+      "d": 7.21
+     }
+    ],
+    "head": "Keskustelu pysyy omalla laitteellasi"
+   },
+   {
+    "v": 2,
+    "kind": "phone",
+    "imgs": [
+     "terapia-m2"
+    ],
+    "lines": [
+     {
+      "text": "Lopuksi keskustelusta jää käteen kolme korttia.",
+      "show": "Mitä toit",
+      "o": 43.775,
+      "d": 3.262
+     },
+     {
+      "text": "Mitä toit, mitä nousi esiin ja mitä viet mukanasi.",
+      "show": "Mitä nousi esiin ja mitä viet",
+      "o": 47.187,
+      "d": 3.518
+     }
+    ],
+    "head": "Kolme korttia mukaan"
+   },
+   {
+    "v": 1,
+    "kind": "bars",
+    "bars": [
+     [
+      "Pelkät säännöt",
+      11.0,
+      "11 / 30"
+     ],
+     [
+      "Säännöt ja malli",
+      23.0,
+      "23 / 30"
+     ]
+    ],
+    "lines": [
+     {
+      "text": "Sovellus yrittää tunnistaa, jos joku on hädässä. Se on mitattu, ja tulos kerrotaan avoimesti.",
+      "o": 50.855,
+      "d": 7.639
+     },
+     {
+      "text": "Pelkät säännöt löysivät yksitoista viestiä kolmestakymmenestä, mallin kanssa kaksikymmentäkolme.",
+      "o": 58.644,
+      "d": 6.211
+     }
+    ],
+    "head": "Hätäviestin tunnistus on mitattu"
+   },
+   {
+    "v": 1,
+    "kind": "full",
+    "imgs": [
+     "terapia-d2"
+    ],
+    "fy": 0.1,
+    "lines": [
+     {
+      "text": "Kriisiapu on näkyvissä joka hetki. Sovellus ei ole terapiaa eikä korvaa ihmistä.",
+      "o": 65.005,
+      "d": 5.886
+     }
+    ],
+    "head": "Apu on aina yhden napin päässä"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "seitsemän",
+    "lines": [
+     {
+      "text": "Mittaus kertoo myös, mikä ei toimi. Kolmestakymmenestä viestistä seitsemän jää yhä huomaamatta, ja siksi kriisiapu on näkyvissä koko ajan.",
+      "o": 71.041,
+      "d": 9.369
+     }
+    ],
+    "head": "Vielä seitsemän viestiä jää huomaamatta"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Seuraavaksi sovelluksen arvioi terveydenhuollon ammattilainen.",
+      "show": "Arvio ennen laajempaa jakoa",
+      "o": 80.56,
+      "d": 4.122
+     }
+    ],
+    "head": "Seuraavaksi ammattilaisen arvio"
+   }
+  ]
+ },
+ {
+  "id": "venho",
+  "name": "Venho",
+  "tag": "Soutuvene kahdeksi tunniksi, nyt",
+  "cats": [
+   "yhteiso"
+  ],
+  "col": [
+   "#0c2a3a",
+   "#f4f8f4",
+   "#ff5fa2",
+   "#ffd166",
+   "#1d4a60"
+  ],
+  "motif": "topo",
+  "mood": "lammin",
+  "url": "https://samppafin.github.io/Venho/",
+  "repo": "Venho",
+  "alku": "joulukuu 2026",
+  "commits": 8,
+  "post": "<p>Pyhäjärven rannassa on paljon soutuveneitä, jotka liikkuvat pari kertaa kesässä. Venho on kokeilu siitä, voisiko niitä vuokrata yhtä helposti kuin sähköpotkulautaa.</p>\n<p>Omistaja päättää hinnan ja saa rahat suoraan. Alusta ansaitsee myymällä GPS-lukkoja, joten kenenkään vuokrasta ei oteta siivua. Vesillä sovellus näyttää vain yhden asian: milloin pitää kääntyä, jotta ehdit takaisin.</p>\n<h2>Kahden päivän koodi, kahden kuukauden kysymys</h2>\n<p>Toimiva kokeilu syntyi jouluaattona ja joulupäivänä. Mukana on oikea tietokanta, testit ja käyttötestaaja-agentti, jonka löydöt korjattiin kahteen kertaan.</p>\n<p>Koodi ei ole enää vaikein osa. Vaikein osa on mennä rantaan ja kysyä kolmelta veneenomistajalta, antaisivatko he veneensä vieraalle. Sen teen ennen seuraavaa koodiriviä.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "h-venho"
+    ],
+    "lines": [
+     {
+      "text": "Rannassa on satoja soutuveneitä, ja useimmat niistä makaavat ylösalaisin.",
+      "o": 0.15,
+      "d": 5.19
+     },
+     {
+      "text": "Venho on idea siitä, miten ne pääsisivät vesille.",
+      "o": 5.489,
+      "d": 3.646
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Sovellus ehdottaa valmista reissua yhdellä lauseella.",
+      "show": "Hyväksy ehdotus",
+      "o": 9.284,
+      "d": 3.866
+     },
+     {
+      "text": "Rannassa pidät nappia pohjassa, ja lukko aukeaa.",
+      "show": "Avaa lukko",
+      "o": 13.3,
+      "d": 3.855
+     },
+     {
+      "text": "Vesillä näet yhden asian: milloin pitää kääntyä takaisin.",
+      "show": "Souda ja käänny ajoissa",
+      "o": 17.304,
+      "d": 4.238
+     }
+    ],
+    "head": "Näin reissu alkaa"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "h-venho"
+    ],
+    "lines": [
+     {
+      "text": "Sovellus laskee, milloin pitää kääntyä takaisin.",
+      "show": "Milloin pitää kääntyä",
+      "o": 21.691,
+      "d": 3.994
+     },
+     {
+      "text": "Tuuliennuste tulee Ilmatieteen laitokselta.",
+      "show": "Tuuli Ilmatieteen laitokselta",
+      "o": 25.835,
+      "d": 2.949
+     },
+     {
+      "text": "Jos ennustetta ei saada, sovellus ei arvaa.",
+      "show": "Ei arvauksia",
+      "o": 28.934,
+      "d": 3.982
+     }
+    ],
+    "head": "Vesillä on vain yksi kysymys"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "h-venho"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Omistaja asettaa hinnan ja saa vuokran suoraan itselleen.",
+      "show": "Vuokra suoraan omistajalle",
+      "o": 33.065,
+      "d": 4.644
+     },
+     {
+      "text": "Alusta elää myymällä lukkoja, ei ottamalla siivua.",
+      "show": "Ei välityspalkkiota",
+      "o": 37.859,
+      "d": 3.959
+     }
+    ],
+    "head": "Omistaja päättää hinnan"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Vene tulee kartalle vasta, kun siinä on lukko.",
+      "show": "Lukko tuo veneen kartalle",
+      "o": 41.968,
+      "d": 3.669
+     },
+     {
+      "text": "Lukko kertoo, missä vene on.",
+      "show": "Lukko tietää paikan",
+      "o": 45.786,
+      "d": 3.088
+     },
+     {
+      "text": "Ja lukon myynnistä alusta elää.",
+      "show": "Lukko maksaa alustan",
+      "o": 49.024,
+      "d": 2.392
+     }
+    ],
+    "head": "Miksi lukko on koko idea"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "2",
+    "lines": [
+     {
+      "text": "Kahdessa päivässä syntyi varaukset, lukot, hälytykset ja omistajan näkymä.",
+      "o": 51.565,
+      "d": 5.631
+     }
+    ],
+    "head": "päivää ideasta toimivaan kokeiluun"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "tummuvat",
+    "lines": [
+     {
+      "text": "Näkymän värit tummuvat auringon mukana. Kun ruutu alkaa olla sininen, on aika soutaa kotiin.",
+      "o": 57.346,
+      "d": 6.838
+     }
+    ],
+    "head": "Värit tummuvat auringon mukana"
+   },
+   {
+    "v": 2,
+    "kind": "number",
+    "value": "3",
+    "lines": [
+     {
+      "text": "Koodi syntyy nyt päivissä. Kolmen veneenomistajan vastaus on arvokkaampi kuin kolmesataa riviä koodia.",
+      "o": 64.334,
+      "d": 6.943
+     }
+    ],
+    "head": "keskustelua ennen seuraavaa koodiriviä"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "veneenomistajalta",
+    "lines": [
+     {
+      "text": "Mutta seuraavaa koodiriviä ennen kysytään veneenomistajalta, haluaako hän tätä.",
+      "o": 71.426,
+      "d": 5.921
+     }
+    ],
+    "head": "Seuraavaa koodiriviä ennen kysytään veneenomistajalta"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Demon veneet ovat keksittyjä. Seuraavaksi kokeillaan yhtä oikeaa.",
+      "show": "Yksi lukko, yksi vene",
+      "o": 77.497,
+      "d": 5.155
+     }
+    ],
+    "head": "Seuraavaksi oikea lukko, oikea vene"
+   }
+  ],
+  "inv": 1
+ },
+ {
+  "id": "aikoulu",
+  "name": "AI-Koulu",
+  "tag": "Tekoälyä insinöörille, demo joka luvussa",
+  "cats": [
+   "oppiminen"
+  ],
+  "col": [
+   "#0a1230",
+   "#f3ecd8",
+   "#e8b84b",
+   "#7fb2ff",
+   "#233263"
+  ],
+  "motif": "topo",
+  "mood": "yo",
+  "url": "https://samppafin.github.io/AI-Koulu/",
+  "repo": "AI-Koulu",
+  "alku": "toukokuu 2026",
+  "commits": 57,
+  "post": "<p>Kun etsin suomeksi materiaalia siitä, miten tekoälyjärjestelmät rakennetaan, löysin paljon innostusta ja vähän rakenteita. AI-Koulu on yritys korjata se.</p>\n<p>Lukuja on 27, ja jokaisessa on demo. Voit säätää itse, mitä konteksti-ikkunalle tapahtuu tai paljonko botti maksaa tunnissa. Koko sivusto on suomeksi ja englanniksi samassa osoitteessa.</p>\n<h2>Opettaja, jonka kirja vanhenee</h2>\n<p>Vaikeinta ei ole kirjoittaminen vaan ajan tasalla pysyminen. Siksi testit tarkistavat lähteet, eikä sivua voi julkaista, jos jokin niistä puuttuu. Joulukuussa mukaan tulivat luvut tietoturvariskeistä ja tuotantovalvonnasta.</p>\n<p>Yksi asia puuttuu yhä: en tiedä, oppiiko lukija. Sen mittaaminen on seuraava iso kysymys.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "h-ai-koulu"
+    ],
+    "lines": [
+     {
+      "text": "AI-Koulu opettaa, miten tekoälyjärjestelmät oikeasti toimivat.",
+      "o": 0.15,
+      "d": 4.772
+     },
+     {
+      "text": "Ei hypeä, vaan rakenteet ja lähteet.",
+      "o": 5.071,
+      "d": 2.937
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "27",
+    "lines": [
+     {
+      "text": "Lukuja on kaksikymmentäseitsemän, ja jokaisessa on demo, jota voi kääntää ja vääntää.",
+      "o": 8.158,
+      "d": 6.444
+     }
+    ],
+    "head": "lukua, ja jokaisessa kokeiltava demo"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Ensin perusteet: mikä kielimalli on.",
+      "show": "Perusteet",
+      "o": 14.751,
+      "d": 3.17
+     },
+     {
+      "text": "Sitten rakennusmallit.",
+      "show": "Rakenteet",
+      "o": 18.07,
+      "d": 1.776
+     },
+     {
+      "text": "Sitten agentit, jotka tekevät työtä itse.",
+      "show": "Agentit",
+      "o": 19.996,
+      "d": 3.32
+     },
+     {
+      "text": "Ja lopuksi tuotanto, jossa kaikki maksaa.",
+      "show": "Tuotanto",
+      "o": 23.466,
+      "d": 3.239
+     }
+    ],
+    "head": "Neljä osaa, yksi polku"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "ak-insinoorit"
+    ],
+    "lines": [
+     {
+      "text": "Ktesibios, Heron ja Hypatia seuraavat, mitä luet, ja kommentoivat sitä.",
+      "show": "Antiikin insinöörit oppaina",
+      "o": 26.855,
+      "d": 6.2
+     }
+    ],
+    "head": "Kolme insinööriä kommentoi"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "ak-main"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Hyvä malli ei auta, jos sitä on kurja käyttää.",
+      "show": "Käyttöliittymä ratkaisee",
+      "o": 33.205,
+      "d": 4.481
+     },
+     {
+      "text": "Siksi mukana on saavutettavuutta, nopeutta ja suunnittelua.",
+      "show": "Saavutettavuus ja nopeus",
+      "o": 37.836,
+      "d": 4.586
+     }
+    ],
+    "head": "Yhdeksän lukua käyttöliittymistä"
+   },
+   {
+    "v": 1,
+    "kind": "full",
+    "imgs": [
+     "ak-aikakehae"
+    ],
+    "fy": 0.4,
+    "lines": [
+     {
+      "text": "Aikakehä kokoaa seitsemänkymmentä vuotta tekoälyä yhteen kuvaan.",
+      "o": 42.571,
+      "d": 4.133
+     }
+    ],
+    "head": "Vuodesta 1950 tähän päivään"
+   },
+   {
+    "v": 2,
+    "kind": "number",
+    "value": "28",
+    "lines": [
+     {
+      "text": "Aikakehällä on kaksikymmentäkahdeksan käsitettä vuodesta tuhatyhdeksänsataaviisikymmentä nykyhetkeen.",
+      "o": 46.854,
+      "d": 6.594
+     }
+    ],
+    "head": "käsitettä samalla aikakehällä"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "vanhenee",
+    "lines": [
+     {
+      "text": "Tekoälystä kirjoitettu vanhenee kuukausissa, joten testit tarkistavat lähteet ennen jokaista julkaisua.",
+      "o": 53.598,
+      "d": 7.059
+     }
+    ],
+    "head": "Tekoälystä kirjoitettu vanhenee kuukausissa"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "oppiiko",
+    "lines": [
+     {
+      "text": "Yksi asia puuttuu yhä. En vielä tiedä, oppiiko lukija. Sen mittaaminen on suurempi työ kuin yhdenkään luvun kirjoittaminen.",
+      "o": 60.807,
+      "d": 9.985
+     }
+    ],
+    "head": "En vielä tiedä, oppiiko lukija"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "imgs": [
+     "h-ai-koulu"
+    ],
+    "lines": [
+     {
+      "text": "Seuraavaksi mukaan tulee oikea esimerkki: hakupalvelu Suomen laeista.",
+      "show": "Seuraava luku: oikea RAG-palvelu",
+      "o": 70.941,
+      "d": 6.351
+     }
+    ],
+    "head": "Suomeksi ja englanniksi"
+   }
+  ]
+ },
+ {
+  "id": "rag",
+  "name": "RAG-leikkikenttä",
+  "tag": "Pieni tekoäly, joka lukee sinun lauseesi",
+  "cats": [
+   "oppiminen",
+   "tyokalut"
+  ],
+  "col": [
+   "#1d140d",
+   "#fff4e6",
+   "#ff9d4d",
+   "#7cd0c0",
+   "#4a3424"
+  ],
+  "motif": "dots",
+  "mood": "lammin",
+  "url": "https://samppafin.github.io/RAGPlayground/",
+  "repo": "RAGPlayground",
+  "alku": "joulukuu 2026",
+  "commits": 4,
+  "post": "<p>RAG on yksi niistä lyhenteistä, joita käytetään kokouksissa enemmän kuin selitetään. Leikkikentällä sen ymmärtää viidessä minuutissa: kirjoitat lauseita, viet ne tietokantaan ja kysyt. Pieni kielimalli vastaa vain sen perusteella, mitä kirjoitit.</p>\n<p>Kaikki tapahtuu selaimessa. Jos kirjoitat, että isoäiti on allerginen pähkinöille, tieto ei lähde koneeltasi.</p>\n<h2>Opeta malli itse</h2>\n<p>Samassa repossa on yhdeksän askeleen opetusohjelma, jonka lopussa olet kouluttanut oman mallin. Mittasin vaikutuksen: uusissa aiheissa täysin oikeat vastaukset nousivat yhdeksästä viiteentoista kahdestakymmenestä.</p>\n<p>Kolmas osa on moottori, jota mikä tahansa sivu voi käyttää. RogueRebornin majatalon isäntä puhuu jo sillä tavalla. Seuraavaksi kokeilen samaa Suomen lakeihin.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "rag-d1"
+    ],
+    "lines": [
+     {
+      "text": "RAG-leikkikentällä pieni tekoäly lukee sinun lauseesi.",
+      "o": 0.15,
+      "d": 3.763
+     },
+     {
+      "text": "Ja vastaa vain niiden perusteella.",
+      "o": 4.062,
+      "d": 2.728
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Kirjoitat lauseita.",
+      "show": "Kirjoita",
+      "o": 6.94,
+      "d": 1.753
+     },
+     {
+      "text": "Viet ne tietokantaan, joka ymmärtää merkityksiä.",
+      "show": "Vie tietokantaan",
+      "o": 8.843,
+      "d": 3.599
+     },
+     {
+      "text": "Käynnistät kielimallin.",
+      "show": "Käynnistä malli",
+      "o": 12.592,
+      "d": 1.672
+     },
+     {
+      "text": "Ja kysyt.",
+      "show": "Kysy",
+      "o": 14.414,
+      "d": 1.057
+     }
+    ],
+    "head": "Neljä nappia, koko idea"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "pähkinöille",
+    "lines": [
+     {
+      "text": "Kirjoita vaikka, että isoäiti on allerginen pähkinöille. Kysy sitten, mitä hänelle voi tarjota. Vastaus löytyy sinun lauseestasi.",
+      "o": 15.62,
+      "d": 9.276
+     }
+    ],
+    "head": "Isoäiti on allerginen pähkinöille"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "selaimessa",
+    "lines": [
+     {
+      "text": "Kaikki tapahtuu omassa selaimessa. Mitään ei lähetetä mihinkään.",
+      "o": 25.046,
+      "d": 4.737
+     }
+    ],
+    "head": "Kaikki tapahtuu omassa selaimessa"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Leikkikenttä toimii heti selaimessa.",
+      "show": "Leiki selaimessa",
+      "o": 29.932,
+      "d": 2.705
+     },
+     {
+      "text": "Opetusohjelma vie yhdeksässä vaiheessa omaan malliin.",
+      "show": "Opi yhdeksässä vaiheessa",
+      "o": 32.787,
+      "d": 3.704
+     },
+     {
+      "text": "Ja moottorin voi liittää mille tahansa sivulle.",
+      "show": "Käytä omassa projektissa",
+      "o": 36.64,
+      "d": 2.926
+     }
+    ],
+    "head": "Kolme tapaa oppia"
+   },
+   {
+    "v": 1,
+    "kind": "bars",
+    "bars": [
+     [
+      "Ennen opetusta",
+      9.0,
+      "9 / 20"
+     ],
+     [
+      "Opetuksen jälkeen",
+      15.0,
+      "15 / 20"
+     ]
+    ],
+    "lines": [
+     {
+      "text": "Mukana on ohjelma, jolla mallin voi opettaa itse. Oikeat vastaukset nousivat yhdeksästä viiteentoista kahdestakymmenestä.",
+      "o": 39.716,
+      "d": 8.766
+     }
+    ],
+    "head": "Oma opetus auttoi, ja se mitattiin"
+   },
+   {
+    "v": 1,
+    "kind": "phone",
+    "imgs": [
+     "rag-m1",
+     "rag-m2"
+    ],
+    "lines": [
+     {
+      "text": "Malli ladataan kerran ja jää laitteelle.",
+      "show": "397 Mt, kerran",
+      "o": 48.631,
+      "d": 3.007
+     }
+    ],
+    "head": "Toimii myös puhelimella"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "rag-d1"
+    ],
+    "lines": [
+     {
+      "text": "RogueRebornin majatalon isäntä juttelee tällä moottorilla.",
+      "show": "Sama moottori pelissä",
+      "o": 51.787,
+      "d": 4.865
+     },
+     {
+      "text": "Oman mallin voi avata leikkikentällä yhdestä napista.",
+      "show": "Avaa oma malli",
+      "o": 56.802,
+      "d": 3.982
+     }
+    ],
+    "head": "Pelin isäntä käyttää samaa moottoria"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "lyhenteestä",
+    "lines": [
+     {
+      "text": "Pelottavasta lyhenteestä tuli neljä nappia. Se on minusta opettamisen tarkoitus.",
+      "o": 60.934,
+      "d": 5.747
+     }
+    ],
+    "head": "Pelottavasta lyhenteestä tuli neljä nappia"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Sama moottori sopii myös isompaan aineistoon.",
+      "show": "Seuraavaksi: Kysy laista",
+      "o": 66.83,
+      "d": 3.088
+     }
+    ],
+    "head": "Seuraavaksi sama temppu laeille"
+   }
+  ]
+ },
+ {
+  "id": "webshop",
+  "name": "WebShop",
+  "tag": "Kauppa, jossa on valoa",
+  "cats": [
+   "tyokalut"
+  ],
+  "col": [
+   "#3a1f14",
+   "#fff3ea",
+   "#ffb48a",
+   "#8ec5e8",
+   "#6b4130"
+  ],
+  "motif": "wave",
+  "mood": "lammin",
+  "url": "https://samppafin.github.io/WebShop/",
+  "repo": "WebShop",
+  "alku": "kesäkuu 2026",
+  "commits": 13,
+  "post": "<p>WebShop oli kesästä asti pohja, jossa oli komea tietokantakaavio ja vähän muuta. Joulupäivänä se sai olla kauppa.</p>\n<p>Tuotteet eivät ole ruudukossa vaan samassa kolmiulotteisessa tilassa. Valo kulkee oikean kellon mukaan, joten aamulla mukissa on aamuaurinko. Ostopolku toimii loppuun asti, mutta maksu on testi eikä kysy korttia.</p>\n<h2>Demo saa olla demo</h2>\n<p>Koodissa on valmiina paikat palvelimelle, haulle ja suosituksille. Jätin ne nukkumaan. Olen oppinut, että demon voi pilata tekemällä siitä melkein oikean tuotteen: silloin se on liian raskas näytettäväksi ja liian kevyt käytettäväksi.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "h-webshop"
+    ],
+    "lines": [
+     {
+      "text": "Useimmat verkkokaupat näyttävät ruudukolta.",
+      "o": 0.15,
+      "d": 2.868
+     },
+     {
+      "text": "Tämä näyttää huoneelta.",
+      "o": 3.167,
+      "d": 1.707
+     }
+    ]
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "kesästä",
+    "lines": [
+     {
+      "text": "Pohja odotti kesästä jouluun. Siinä oli komea tietokantakaavio, mutta ei mitään, mitä ostaa.",
+      "o": 5.023,
+      "d": 7.07
+     },
+     {
+      "text": "Joulupäivänä siitä tuli kauppa.",
+      "o": 12.243,
+      "d": 2.09
+     }
+    ],
+    "head": "Pohja odotti kesästä jouluun"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "24",
+    "lines": [
+     {
+      "text": "Kaksikymmentäneljä tuotetta seisoo samassa tilassa kolmiulotteisina.",
+      "o": 14.483,
+      "d": 4.412
+     }
+    ],
+    "head": "tuotetta samassa tilassa, kaikki 3D-malleina"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "h-webshop"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Tuotteen ympäri voi kulkea kuin oikeassa kaupassa.",
+      "show": "Kierrä tuotteen ympäri",
+      "o": 19.044,
+      "d": 3.46
+     },
+     {
+      "text": "Haku ja suodatus toimivat silti niin kuin kaupassa pitää.",
+      "show": "Haku ja suodatus",
+      "o": 22.654,
+      "d": 3.878
+     }
+    ],
+    "head": "Tuotetta voi katsoa joka puolelta"
+   },
+   {
+    "v": 1,
+    "kind": "full",
+    "imgs": [
+     "h-webshop"
+    ],
+    "fy": 0.5,
+    "lines": [
+     {
+      "text": "Aamulla kaupassa on aamu, ja illalla valo laskee. Se seuraa oikeaa kelloa.",
+      "o": 26.681,
+      "d": 6.548
+     }
+    ],
+    "head": "Valo kulkee kellon mukaan"
+   },
+   {
+    "v": 1,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Etsit tuotteen.",
+      "show": "Etsi",
+      "o": 33.379,
+      "d": 1.428
+     },
+     {
+      "text": "Lisäät sen koriin.",
+      "show": "Koriin",
+      "o": 34.957,
+      "d": 1.474
+     },
+     {
+      "text": "Ja maksat testimaksulla, joka ei kysy korttia.",
+      "show": "Testimaksu",
+      "o": 36.581,
+      "d": 3.518
+     }
+    ],
+    "head": "Koko ostopolku toimii"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Hinnat ja arvonlisävero lasketaan oikein.",
+      "show": "Hinnat ja vero",
+      "o": 40.248,
+      "d": 3.204
+     },
+     {
+      "text": "Kori ja tilaukset muistetaan omassa selaimessa.",
+      "show": "Kori ja tilaukset",
+      "o": 43.602,
+      "d": 3.576
+     },
+     {
+      "text": "Maksu on testi, eikä korttia kysytä koskaan.",
+      "show": "Maksu on testi",
+      "o": 47.328,
+      "d": 3.611
+     }
+    ],
+    "head": "Mitä demossa on oikeaa"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "keveni",
+    "lines": [
+     {
+      "text": "Jos laite on hidas, tila kevenee eikä kaadu.",
+      "o": 51.088,
+      "d": 3.599
+     }
+    ],
+    "head": "Jos laite on hidas, tila kevenee eikä kaadu"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "pilata",
+    "lines": [
+     {
+      "text": "Demon voi pilata tekemällä siitä melkein oikean. Siksi palvelimen paikka on koodissa valmiina, mutta se saa nukkua.",
+      "o": 54.837,
+      "d": 7.349
+     }
+    ],
+    "head": "Demon voi pilata tekemällä siitä melkein oikean"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Tämä on demo, ja sellaisena se saa olla.",
+      "show": "Palvelin vasta oikealle kaupalle",
+      "o": 62.336,
+      "d": 3.413
+     }
+    ],
+    "head": "Valmis näytettäväksi"
+   }
+  ],
+  "inv": 1
+ },
+ {
+  "id": "suomisimulaattori",
+  "name": "Suomisimulaattori",
+  "tag": "Yksi piste on sata ihmistä",
+  "cats": [
+   "data",
+   "pelit"
+  ],
+  "col": [
+   "#0b1722",
+   "#eaf2f6",
+   "#f2c230",
+   "#6fc7b0",
+   "#22384a"
+  ],
+  "motif": "dots",
+  "mood": "yo",
+  "url": "https://samppafin.github.io/Suomisimulaattori/",
+  "repo": "Suomisimulaattori",
+  "alku": "toukokuu 2026",
+  "commits": 9,
+  "post": "<p>Suomisimulaattorissa yksi piste kartalla on sata ihmistä. He syntyvät, muuttavat, tekevät työtä ja kuolevat tilastojen tahdissa vuodesta 1800 vuoteen 2024. Sen jälkeen päätökset teet sinä.</p>\n<p>Ensimmäinen versio oli viidensadan kansalaisen leikkikaupunki. Jouluaattona rakensin sen uudestaan oikean väestömallin päälle. Testit vertaavat mallin väkilukua tilastoon joka ikinen vuosi.</p>\n<h2>Entä jos</h2>\n<p>Kiinnostavinta on haarautuminen. Voit pysähtyä vuoteen 1867 ja ostaa viljaa ajoissa. Voit vastata Moskovan vaatimuksiin toisin. Todellinen historia kulkee rinnalla vertailukohtana, joten näet, mitä valintasi maksoi.</p>\n<p>Vaihtoehdot ovat pelin arvioita, eivät historiantutkimusta, ja se lukee myös pelissä.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "suomisim-d2"
+    ],
+    "lines": [
+     {
+      "text": "Tällä kartalla yksi piste on sata suomalaista.",
+      "o": 0.15,
+      "d": 3.379
+     },
+     {
+      "text": "Ja vuosi on tuhatkahdeksansataa.",
+      "o": 3.678,
+      "d": 2.426
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "full",
+    "imgs": [
+     "h-suomisimulaattori"
+    ],
+    "fy": 0.3,
+    "lines": [
+     {
+      "text": "Nälkävuodet, sodat, evakot ja suuri muutto näkyvät pisteiden liikkeenä.",
+      "o": 6.254,
+      "d": 5.538
+     }
+    ],
+    "head": "Historia kulkee kartalla"
+   },
+   {
+    "v": 2,
+    "kind": "number",
+    "value": "225",
+    "lines": [
+     {
+      "text": "Mallin väkilukua verrataan tilastoon joka ikinen vuosi vuodesta tuhatkahdeksansataa alkaen. Jos se eksyy, testi huomaa.",
+      "o": 11.942,
+      "d": 8.696
+     }
+    ],
+    "head": "vuotta väestöä testataan tilastoa vasten"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "järvessä",
+    "lines": [
+     {
+      "text": "Testi tarkistaa myös, ettei kukaan asu järvessä. Kartan tekijät ymmärtävät, miksi.",
+      "o": 20.787,
+      "d": 6.664
+     }
+    ],
+    "head": "Testi tarkistaa myös, ettei kukaan asu järvessä"
+   },
+   {
+    "v": 1,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Haaraudut mistä tahansa vuodesta.",
+      "show": "Valitse vuosi",
+      "o": 27.601,
+      "d": 2.276
+     },
+     {
+      "text": "Teet käännekohdassa toisen päätöksen.",
+      "show": "Päätä toisin",
+      "o": 30.026,
+      "d": 2.543
+     },
+     {
+      "text": "Ja katsot, miten oma Suomesi selviää.",
+      "show": "Katso vuoteen 2100",
+      "o": 32.718,
+      "d": 3.193
+     }
+    ],
+    "head": "Tai pelaa se toisin"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "suomisim-d2"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Voit ostaa viljaa ajoissa.",
+      "show": "Osta viljaa ajoissa",
+      "o": 36.061,
+      "d": 2.309
+     },
+     {
+      "text": "Tai vastata Moskovan vaatimuksiin toisin.",
+      "show": "Vastaa toisin",
+      "o": 38.519,
+      "d": 2.872
+     },
+     {
+      "text": "Oikea historia kulkee rinnalla vertailukohtana.",
+      "show": "Vertaa oikeaan historiaan",
+      "o": 41.541,
+      "d": 3.425
+     }
+    ],
+    "head": "Pysähdy vuoteen 1867"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "2025",
+    "lines": [
+     {
+      "text": "Vuodesta kaksituhattakaksikymmentäviisi eteenpäin verot, eläkeikä ja palvelut ovat sinun vastuullasi.",
+      "o": 45.116,
+      "d": 6.734
+     }
+    ],
+    "head": "on vuosi, josta eteenpäin päätät sinä"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "vaaleissa",
+    "lines": [
+     {
+      "text": "Ja neljän vuoden välein tavataan vaaleissa.",
+      "o": 51.999,
+      "d": 3.1
+     }
+    ],
+    "head": "Ja neljän vuoden välein tavataan vaaleissa"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "arvioita",
+    "lines": [
+     {
+      "text": "Vaihtoehdot ovat pelin arvioita, eivät historiantutkimusta. Se lukee myös pelissä, sillä uskottava kartta on helppo uskoa liikaa.",
+      "o": 55.249,
+      "d": 9.276
+     }
+    ],
+    "head": "Vaihtoehdot ovat pelin arvioita, eivät tutkimusta"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "imgs": [
+     "suomisim-m2"
+    ],
+    "lines": [
+     {
+      "text": "Seuraavaksi tarkistetaan luvut, jotka on luettu vain hakutulosten otteista.",
+      "show": "Jokaiselle luvulle lähde",
+      "o": 64.675,
+      "d": 5.155
+     }
+    ],
+    "head": "Seuraavaksi lähteet kuntoon"
+   }
+  ]
+ },
+ {
+  "id": "hallituspaatokset",
+  "name": "Hallituspäätökset",
+  "tag": "Mitä luvattiin, mitä tapahtui",
+  "cats": [
+   "data",
+   "yhteiso"
+  ],
+  "col": [
+   "#10203f",
+   "#f7f9ff",
+   "#ffcc4d",
+   "#7fb0ff",
+   "#274070"
+  ],
+  "motif": "grid",
+  "mood": "yo",
+  "url": "https://samppafin.github.io/Hallituspaatokset/",
+  "repo": "Hallituspaatokset",
+  "alku": "toukokuu 2026",
+  "commits": 6,
+  "post": "<p>Poliittisesta keskustelusta puuttuu usein yksi asia: vierekkäin asetetut lupaus ja lopputulos. Hallituspäätökset tekee juuri sen, 25 päätöksestä ja viideltä hallituskaudelta.</p>\n<p>Jokainen ruutu on yksi päätös. Tulos arvioidaan hallituksen omaa tavoitetta vasten, ei minun toiveitani. Mielipide on omassa laatikossaan, ja sen voi ohittaa.</p>\n<h2>Keskeneräisyys näkyviin</h2>\n<p>Päätöksillä on 64 lähdettä. Niistä 28:sta on luettu vasta hakutuloksen tiivistelmä, ja sivun data kertoo sen itse. Se on nolompaa kuin vaieta, mutta paljon hyödyllisempää.</p>\n<p>Kaikki sisältö on kahdessa tiedostossa, joten virheen voi korjata yhdellä rivillä. Jos löydät sellaisen, kerro.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "hallitus-d1"
+    ],
+    "lines": [
+     {
+      "text": "Mitä hallitukset lupasivat, ja mitä tapahtui?",
+      "o": 0.15,
+      "d": 2.995
+     },
+     {
+      "text": "Tällä sivulla ne ovat vierekkäin.",
+      "o": 3.295,
+      "d": 2.357
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "25",
+    "lines": [
+     {
+      "text": "Mukana on kaksikymmentäviisi päätöstä viideltä hallituskaudelta.",
+      "o": 5.801,
+      "d": 4.667
+     }
+    ],
+    "head": "päätöstä vuodesta 2003 alkaen"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Ensin kirjataan, mitä luvattiin.",
+      "show": "Lupaus",
+      "o": 10.618,
+      "d": 2.334
+     },
+     {
+      "text": "Sitten katsotaan, mitä tapahtui.",
+      "show": "Toteutuma",
+      "o": 13.101,
+      "d": 2.566
+     },
+     {
+      "text": "Ja lopuksi arvioidaan, kuinka vahva näyttö on.",
+      "show": "Näytön vahvuus",
+      "o": 15.817,
+      "d": 3.738
+     }
+    ],
+    "head": "Näin päätös arvioidaan"
+   },
+   {
+    "v": 1,
+    "kind": "phone",
+    "imgs": [
+     "hallitus-m2",
+     "todistus-m1"
+    ],
+    "lines": [
+     {
+      "text": "Väri kertoo, toteutuiko lupaus.",
+      "show": "Toteutui, osittain vai ei",
+      "o": 19.705,
+      "d": 3.03
+     },
+     {
+      "text": "Jokaisen ruudun takana ovat perustelut ja lähteet.",
+      "show": "Lähde joka väitteelle",
+      "o": 22.885,
+      "d": 3.309
+     }
+    ],
+    "head": "Yksi ruutu, yksi päätös"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "hallitus-d1"
+    ],
+    "lines": [
+     {
+      "text": "Tulos arvioidaan hallituksen omaa tavoitetta vasten.",
+      "show": "Hallituksen oma tavoite",
+      "o": 26.343,
+      "d": 3.785
+     },
+     {
+      "text": "Minun toiveeni eivät vaikuta siihen.",
+      "show": "Ei minun toiveitani",
+      "o": 30.278,
+      "d": 2.833
+     }
+    ],
+    "head": "Mittatikku on hallituksen oma"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "tieto",
+    "lines": [
+     {
+      "text": "Mielipide ja tieto ovat eri laatikoissa, joten niitä ei voi sekoittaa.",
+      "o": 33.26,
+      "d": 4.516
+     }
+    ],
+    "head": "Mielipide ja tieto ovat eri laatikoissa"
+   },
+   {
+    "v": 2,
+    "kind": "number",
+    "value": "2",
+    "lines": [
+     {
+      "text": "Kaikki tieto on kahdessa tiedostossa. Virheen voi korjata yhdellä rivillä, ja luvut lasketaan uudestaan itsestään.",
+      "o": 37.926,
+      "d": 7.767
+     }
+    ],
+    "head": "tiedostoa sisältää koko sivuston tiedot"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "28 / 64",
+    "lines": [
+     {
+      "text": "Ja sivu kertoo itse, mikä on kesken. Kaksikymmentäkahdeksan lähdettä on luettu vasta tiivistelmästä.",
+      "o": 45.843,
+      "d": 8.0
+     }
+    ],
+    "head": "lähteestä on luettu vasta tiivistelmä"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "nolompaa",
+    "lines": [
+     {
+      "text": "Keskeneräisyyden näyttäminen on nolompaa kuin vaieta, mutta paljon hyödyllisempää. Jos löydät virheen, kerro siitä.",
+      "o": 53.993,
+      "d": 7.976
+     }
+    ],
+    "head": "Keskeneräisyys on nolompaa kuin vaieta, mutta hyödyllisempää"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Seuraavaksi ne luetaan kokonaan.",
+      "show": "Tarkista itse, linkit ovat mukana",
+      "o": 62.119,
+      "d": 2.368
+     }
+    ],
+    "head": "Seuraavaksi lähteet loppuun"
+   }
+  ],
+  "inv": 1
+ },
+ {
+  "id": "angelicwaves",
+  "name": "Angelic Waves",
+  "tag": "Hyräile, niin kuulet missä olet",
+  "cats": [
+   "hyvinvointi"
+  ],
+  "col": [
+   "#1c1440",
+   "#f7f2ff",
+   "#c9a5ff",
+   "#7fe3e0",
+   "#3d2f78"
+  ],
+  "motif": "wave",
+  "mood": "lammin",
+  "url": "https://samppafin.github.io/AngelicWaves/",
+  "repo": "AngelicWaves",
+  "alku": "lokakuu 2025",
+  "commits": 12,
+  "post": "<p>Netissä kerrotaan, että 528 hertsiä korjaa melkein mitä vain. En tiedä siitä, mutta tiedän, miten sävelkorkeus mitataan.</p>\n<p>Angelic Waves kuuntelee, kun hyräilet, laulat tai vihellät, ja kertoo, kuinka lähellä olet viittä säveltä. Mittaus tapahtuu selaimessa, eikä ääni lähde laitteelta.</p>\n<h2>Kunnioitus ilman hyväuskoisuutta</h2>\n<p>Sovelluksessa on taustasivu, jossa uskomukset ja tutkimus ovat erikseen. Moni näistä sävelistä sai merkityksensä vasta 1970-luvulla. Se ei tee hyräilystä turhaa. Pitkä uloshengitys ja yksi sävel rauhoittavat ihan ilman taikaakin.</p>\n<p>Vanhassa versiossa mittari näytti vakuuttavalta mutta mittasi huonosti. Uudessa on oikea mittausmenetelmä ja testit.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "h-angelicwaves"
+    ],
+    "lines": [
+     {
+      "text": "Hyräile yksi sävel.",
+      "o": 0.15,
+      "d": 1.509
+     },
+     {
+      "text": "Angelic Waves kertoo, mihin se osuu.",
+      "o": 1.809,
+      "d": 3.448
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Laulat, hyräilet tai vihellät.",
+      "show": "Hyräile",
+      "o": 5.406,
+      "d": 2.566
+     },
+     {
+      "text": "Selain mittaa sävelkorkeuden.",
+      "show": "Mittaa",
+      "o": 8.122,
+      "d": 2.218
+     },
+     {
+      "text": "Ja näet, kuinka lähellä viittä säveltä olet.",
+      "show": "Osu säveleen",
+      "o": 10.489,
+      "d": 2.949
+     }
+    ],
+    "head": "Ääni sisään, sävel ulos"
+   },
+   {
+    "v": 2,
+    "kind": "number",
+    "value": "YIN",
+    "lines": [
+     {
+      "text": "Sovellus ei etsi kovinta ääntä. Se mittaa yhden värähdyksen pituuden, ja siksi se erottaa hyvin lähekkäiset sävelet.",
+      "o": 13.588,
+      "d": 7.523
+     }
+    ],
+    "head": "on menetelmä, joka kuulee sävelen etkä melua"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "lähde",
+    "lines": [
+     {
+      "text": "Ääni ei lähde laitteeltasi mihinkään.",
+      "o": 21.261,
+      "d": 3.123
+     }
+    ],
+    "head": "Ääni ei lähde laitteeltasi mihinkään"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Kaikki eivät yllä korkeisiin säveliin.",
+      "show": "Laula omalta korkeudelta",
+      "o": 24.533,
+      "d": 2.81
+     },
+     {
+      "text": "Siksi sama sävel oktaavia alempana hyväksytään.",
+      "show": "Oktaavi alempana kelpaa",
+      "o": 27.493,
+      "d": 3.228
+     },
+     {
+      "text": "Ja ruudulla näkyy aina se, mitä oikeasti kuultiin.",
+      "show": "Oikea lukema näkyy aina",
+      "o": 30.87,
+      "d": 3.878
+     }
+    ],
+    "head": "Oktaavi alempana kelpaa"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "528 Hz",
+    "lines": [
+     {
+      "text": "Sävelet ovat tuttuja netin parantavista taajuuksista.",
+      "o": 34.897,
+      "d": 3.843
+     }
+    ],
+    "head": "on yksi viidestä sävelestä"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "h-angelicwaves"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Yksi sivu kertoo, mistä uskomukset tulevat.",
+      "show": "Mitä niistä kerrotaan",
+      "o": 38.89,
+      "d": 3.146
+     },
+     {
+      "text": "Ja toinen, mitä tutkimus niistä tietää.",
+      "show": "Mitä niistä tiedetään",
+      "o": 42.186,
+      "d": 2.554
+     }
+    ],
+    "head": "Uskomus ja tutkimus erikseen"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "vakuuttavalta",
+    "lines": [
+     {
+      "text": "Vanha mittari näytti vakuuttavalta mutta mittasi huonosti. Uusi on testattu, ja se toimii myös ilman verkkoa.",
+      "o": 44.89,
+      "d": 8.15
+     }
+    ],
+    "head": "Vanha mittari näytti vakuuttavalta mutta mittasi huonosti"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "hengitys",
+    "lines": [
+     {
+      "text": "Pitkä uloshengitys ja yksi sävel rauhoittavat minua ihan ilman taikaakin.",
+      "o": 53.189,
+      "d": 5.492
+     }
+    ],
+    "head": "Pitkä hengitys toimii ilman taikaakin"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Mittari on oikea. Loput saat päättää itse.",
+      "show": "Kokeile kuulokkeilla",
+      "o": 58.831,
+      "d": 4.122
+     }
+    ],
+    "head": "Mittari on totta, taika on sinun"
+   }
+  ]
+ },
+ {
+  "id": "resonance",
+  "name": "Resonance",
+  "tag": "Hiekka asettuu, kun lakkaat pakottamasta",
+  "cats": [
+   "hyvinvointi"
+  ],
+  "col": [
+   "#1a1613",
+   "#f8efe2",
+   "#d9a066",
+   "#8fb7b3",
+   "#40352c"
+  ],
+  "motif": "wave",
+  "mood": "lammin",
+  "url": "https://samppafin.github.io/Resonance/",
+  "repo": "Resonance",
+  "alku": "kesäkuu 2026",
+  "commits": 7,
+  "post": "<p>Useimmat sovellukseni yrittävät saada sinut tekemään enemmän. Resonance yrittää saada sinut lopettamaan.</p>\n<p>Ruudulla on levy ja hiekkaa. Liu'utat sormea ja etsit säveltä, jolla levy soi. Lähellä kuulet huojunnan, kun kaksi melkein samaa säveltä sykkii yhdessä. Kun pysähdyt, huojunta hidastuu ja hiekka asettuu kuvioksi.</p>\n<h2>Ei ohjeita, ei pisteitä</h2>\n<p>Kirjoitin pelin kokonaan uudestaan tapaninpäivänä. Kuviot eivät ole kuvia vaan laskettua fysiikkaa: hiekka karkaa sieltä, missä levy värähtelee, ja jää sinne, missä se on paikallaan.</p>\n<p>Sovellus sanoo itse, ettei terveysvaikutuksista ole vahvaa näyttöä. Minulle riittää, että se on hiljainen.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "h-resonance"
+    ],
+    "lines": [
+     {
+      "text": "Levy, hiekkaa ja yksi sormi.",
+      "o": 0.15,
+      "d": 2.984
+     },
+     {
+      "text": "Resonance ei anna ohjeita. Se antaa äänen.",
+      "o": 3.283,
+      "d": 3.622
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Liu'utat sormea ja etsit levyn omaa säveltä.",
+      "show": "Etsi",
+      "o": 7.055,
+      "d": 3.193
+     },
+     {
+      "text": "Kun olet lähellä, kuulet huojunnan.",
+      "show": "Kuuntele",
+      "o": 10.397,
+      "d": 2.334
+     },
+     {
+      "text": "Ja kun pysähdyt, hiekka asettuu kuvioksi.",
+      "show": "Pysähdy",
+      "o": 12.881,
+      "d": 3.634
+     }
+    ],
+    "head": "Etsi, kuuntele, pysähdy"
+   },
+   {
+    "v": 2,
+    "kind": "number",
+    "value": "1787",
+    "lines": [
+     {
+      "text": "Ernst Chladni esitteli hiekkakuviot vuonna tuhatseitsemänsataakahdeksankymmentäseitsemän. Minusta ne näyttävät yhä ihmeeltä.",
+      "o": 16.664,
+      "d": 8.696
+     }
+    ],
+    "head": "on vuosi, jolloin Ernst Chladni esitteli kuviot"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "pakottamasta",
+    "lines": [
+     {
+      "text": "Kuvio syntyy vasta, kun lakkaat pakottamasta.",
+      "o": 25.51,
+      "d": 3.518
+     }
+    ],
+    "head": "Kuvio syntyy vasta, kun lakkaat pakottamasta"
+   },
+   {
+    "v": 1,
+    "kind": "full",
+    "imgs": [
+     "h-resonance"
+    ],
+    "fy": 0.5,
+    "lines": [
+     {
+      "text": "Kuvioita ei ole piirretty etukäteen. Ne lasketaan levyn muodosta.",
+      "o": 29.177,
+      "d": 4.521
+     }
+    ],
+    "head": "Fysiikka piirtää kuvat"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Levy värähtelee joistain kohdista ja pysyy toisista paikallaan.",
+      "show": "Levy värähtelee",
+      "o": 33.848,
+      "d": 4.098
+     },
+     {
+      "text": "Hiekka karkaa sieltä, missä liikutaan.",
+      "show": "Hiekka karkaa",
+      "o": 38.096,
+      "d": 3.03
+     },
+     {
+      "text": "Ja jää sinne, missä on hiljaista.",
+      "show": "Hiljaisuus piirtää",
+      "o": 41.276,
+      "d": 2.949
+     }
+    ],
+    "head": "Miksi hiekka tietää"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "0",
+    "lines": [
+     {
+      "text": "Pisteitä ei ole. Koko matka kestää muutaman minuutin.",
+      "o": 44.374,
+      "d": 3.808
+     }
+    ],
+    "head": "pistettä, tasoa tai tulostaulua"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "lopettamaan",
+    "lines": [
+     {
+      "text": "Useimmat sovellukset yrittävät saada sinut tekemään lisää. Tämä yrittää saada sinut lopettamaan.",
+      "o": 48.332,
+      "d": 6.514
+     }
+    ],
+    "head": "Tämä yrittää saada sinut lopettamaan"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "h-resonance"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Ruudulla on kieli, joka lakkaa heilumasta, kun sävel osuu.",
+      "show": "Näet sävelen, vaikka et kuulisi",
+      "o": 54.996,
+      "d": 5.166
+     },
+     {
+      "text": "Terveysvaikutuksia ei luvata, vain hiljainen hetki.",
+      "show": "Ei katteettomia lupauksia",
+      "o": 60.312,
+      "d": 4.226
+     }
+    ],
+    "head": "Toimii myös äänettömänä"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Aloita hiljaisella, ja käytä kuulokkeita, jos voit.",
+      "show": "Kuulokkeet kannattaa",
+      "o": 64.687,
+      "d": 3.982
+     }
+    ],
+    "head": "Neljä levyä, yksi hengitys kerrallaan"
+   }
+  ]
+ },
+ {
+  "id": "ajanvaraus",
+  "name": "Ajanvarausbotti",
+  "tag": "”Sauna perjantaina kuudelta”",
+  "cats": [
+   "yhteiso",
+   "tyokalut"
+  ],
+  "col": [
+   "#0b2545",
+   "#f4faff",
+   "#59b7ff",
+   "#ffd36b",
+   "#1f4a7a"
+  ],
+  "motif": "grid",
+  "mood": "reipas",
+  "url": "https://samppafin.github.io/Ajanvaraus/",
+  "repo": "Ajanvaraus",
+  "alku": "joulukuu 2026",
+  "commits": 2,
+  "post": "<p>Taloyhtiön saunavuoro on klassinen ongelma: helppo selittää, yllättävän vaikea tehdä oikein. Ajanvarausbotille voi kirjoittaa ”sauna perjantaina kuudelta”, ja se ymmärtää.</p>\n<p>Teksti ei kuitenkaan koskaan varaa mitään yksin. Botti kertoo, mitä ymmärsi, ja odottaa napin painallusta. Se on hyvä sääntö kaikille järjestelmille, jotka tulkitsevat ihmisiä.</p>\n<h2>Tylsät asiat kunnolla</h2>\n<p>Päällekkäiset varaukset estetään kahteen kertaan. Kellojen siirto on testattu. Ulkoisia kirjastoja ei ole yhtään, joten puolen vuoden päästä koodi toimii yhä samalla tavalla.</p>\n<p>Puutteetkin on listattu: ilman kirjautumista palvelinta ei pidä avata kaikille. README sanoo sen ennen kuin joku ehtii kysyä.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "ajanvaraus-m1"
+    ],
+    "lines": [
+     {
+      "text": "Sauna perjantaina kuudelta.",
+      "o": 0.15,
+      "d": 2.276
+     },
+     {
+      "text": "Siinä on koko varaus. Botti hoitaa loput.",
+      "o": 2.575,
+      "d": 3.39
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "phone",
+    "imgs": [
+     "av-keskustelu"
+    ],
+    "lines": [
+     {
+      "text": "Voit kirjoittaa omin sanoin tai valita ajan kalenterista.",
+      "show": "Omin sanoin tai kalenterista",
+      "o": 6.115,
+      "d": 3.715
+     },
+     {
+      "text": "Teksti ei koskaan varaa yksin, vaan botti kysyy vahvistuksen.",
+      "show": "Vahvistus aina napista",
+      "o": 9.98,
+      "d": 4.737
+     }
+    ],
+    "head": "Puhu niin kuin puhut"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Sen, mitä varataan.",
+      "show": "Mitä",
+      "o": 14.866,
+      "d": 1.858
+     },
+     {
+      "text": "Sen, milloin.",
+      "show": "Milloin",
+      "o": 16.873,
+      "d": 1.509
+     },
+     {
+      "text": "Ja sen, ettei se ymmärtänyt, jolloin se kysyy uudestaan.",
+      "show": "Kysy, jos et ymmärrä",
+      "o": 18.532,
+      "d": 4.203
+     }
+    ],
+    "head": "Mitä botti ymmärtää"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "kahteen",
+    "lines": [
+     {
+      "text": "Päällekkäinen varaus estetään kahteen kertaan: ensin säännöissä ja sitten tietokannassa.",
+      "o": 22.885,
+      "d": 6.316
+     }
+    ],
+    "head": "Päällekkäinen varaus estetään kahteen kertaan"
+   },
+   {
+    "v": 2,
+    "kind": "phone",
+    "imgs": [
+     "ajanvaraus-m1",
+     "av-keskustelu"
+    ],
+    "lines": [
+     {
+      "text": "Kokeiluversio toimii kokonaan selaimessa.",
+      "show": "Kokeile selaimessa",
+      "o": 29.35,
+      "d": 3.193
+     },
+     {
+      "text": "Sama koodi toimii myös palvelimella.",
+      "show": "Tai omalla palvelimella",
+      "o": 32.693,
+      "d": 2.601
+     }
+    ],
+    "head": "Sama ydin kahdessa paikassa"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "0",
+    "lines": [
+     {
+      "text": "Koko järjestelmässä ei ole yhtään ulkoista kirjastoa, joten mikään ei vanhene itsestään.",
+      "o": 35.443,
+      "d": 5.677
+     }
+    ],
+    "head": "ulkoista kirjastoa"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "saunavuoro",
+    "lines": [
+     {
+      "text": "Taloyhtiössä mikään ei ole niin vakavaa kuin saunavuoro. Siksi botti ei koskaan arvaa.",
+      "o": 41.27,
+      "d": 6.211
+     }
+    ],
+    "head": "Mikään ei ole niin vakavaa kuin saunavuoro"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "ajanvaraus-d1"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Ylläpitäjä luo, mitä varataan ja millä säännöillä.",
+      "show": "Mikä tahansa yhteinen",
+      "o": 47.631,
+      "d": 3.762
+     },
+     {
+      "text": "Kellojen siirtokin on otettu huomioon.",
+      "show": "Myös kesäaika",
+      "o": 51.542,
+      "d": 2.659
+     }
+    ],
+    "head": "Sauna, pesutupa, peräkärry"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "puutteet",
+    "lines": [
+     {
+      "text": "Myös puutteet on kirjoitettu ohjeeseen. Ilman kirjautumista palvelinta ei pidä avata kaikille, ja se sanotaan ennen kuin kukaan ehtii kysyä.",
+      "o": 54.35,
+      "d": 10.298
+     }
+    ],
+    "head": "Myös puutteet on kirjoitettu ohjeeseen"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Ennen sitä tarvitaan kirjautuminen.",
+      "show": "Kirjautuminen puuttuu vielä",
+      "o": 64.798,
+      "d": 2.717
+     }
+    ],
+    "head": "Seuraavaksi oikea taloyhtiö"
+   }
+  ],
+  "inv": 1
+ },
+ {
+  "id": "soittolista",
+  "name": "Soittolistaterapeutti",
+  "tag": "Kerro mitä kuuntelet",
+  "cats": [
+   "data",
+   "hyvinvointi"
+  ],
+  "col": [
+   "#0d2a1b",
+   "#f1fff5",
+   "#3ddc84",
+   "#ffb3d1",
+   "#1d5236"
+  ],
+  "motif": "wave",
+  "mood": "reipas",
+  "url": "https://samppafin.github.io/SpotifyPlaylistTherapist/",
+  "repo": "SpotifyPlaylistTherapist",
+  "alku": "elokuu 2026",
+  "commits": 43,
+  "post": "<p>Soittolistaterapeutti oli kauan hyvä idea ja huono repo. Siellä oli suunnitelma, testipohja ja hieno README, mutta ei mitään, mitä kokeilla. Joulun välipäivänä se muuttui yhdessä istumassa sivuksi, joka toimii.</p>\n<p>Liität soittolistan, ja terapeutti kertoo, mitä se näkee: vuosikymmenet, toistot, tunnelmat ja yhden artistin, jota et ehkä haluaisi mainita. Pika-analyysi lasketaan selaimessa ilman tekoälyä.</p>\n<h2>Tekoäly on lisä, ei pohja</h2>\n<p>Jos haluat syvemmän analyysin, sen kirjoittaa kielimalli. Silloin kappaleiden nimet lähetetään palveluun, ja sivu sanoo sen ennen kuin painat nappia.</p>\n<p>Analyysi on viihdettä. Mutta soittolista on kyllä epäilyttävän rehellinen päiväkirja.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "soitto-m1"
+    ],
+    "lines": [
+     {
+      "text": "Kerro, mitä kuuntelet, niin kerron, kuka olet.",
+      "o": 0.15,
+      "d": 4.481
+     },
+     {
+      "text": "Näin sanoo Soittolistaterapeutti.",
+      "o": 4.781,
+      "d": 2.682
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Kirjaudu Spotifyhin.",
+      "show": "Oma soittolista",
+      "o": 7.612,
+      "d": 1.788
+     },
+     {
+      "text": "Kokeile esimerkkilistaa.",
+      "show": "Esimerkki",
+      "o": 9.55,
+      "d": 2.032
+     },
+     {
+      "text": "Tai liitä kappaleet tekstinä.",
+      "show": "Pelkkä teksti",
+      "o": 11.731,
+      "d": 2.148
+     }
+    ],
+    "head": "Vastaanotolle kolmella tavalla"
+   },
+   {
+    "v": 2,
+    "kind": "phone",
+    "imgs": [
+     "soitto-m2"
+    ],
+    "lines": [
+     {
+      "text": "Terapeutti laskee vuosikymmenet, toistot ja tunnelmat.",
+      "show": "Vuosikymmenet ja toistot",
+      "o": 14.029,
+      "d": 4.632
+     },
+     {
+      "text": "Ja antaa lukeman hulluusmittarille.",
+      "show": "Hulluusmittari",
+      "o": 18.811,
+      "d": 2.438
+     }
+    ],
+    "head": "Vastaanotolla"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "heti",
+    "lines": [
+     {
+      "text": "Pika-analyysi tulee heti, ilman avaimia ja ilman tekoälyä.",
+      "o": 21.399,
+      "d": 4.331
+     }
+    ],
+    "head": "Pika-analyysi tulee heti, ilman avaimia"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Biisien ja artistien nimistä.",
+      "show": "Nimistä",
+      "o": 25.879,
+      "d": 2.334
+     },
+     {
+      "text": "Julkaisuvuosista.",
+      "show": "Vuosista",
+      "o": 28.362,
+      "d": 1.556
+     },
+     {
+      "text": "Ja siitä, milloin lisäsit ne listalle.",
+      "show": "Lisäysajoista",
+      "o": 30.067,
+      "d": 2.81
+     }
+    ],
+    "head": "Mistä pika-analyysi päättelee"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "soitto-d2"
+    ],
+    "flip": true,
+    "fy": 0.35,
+    "lines": [
+     {
+      "text": "Halutessasi analyysin kirjoittaa kielimalli.",
+      "show": "Silloin biisien nimet lähtevät",
+      "o": 33.027,
+      "d": 3.262
+     },
+     {
+      "text": "Sivu kertoo etukäteen, mitä tietoa lähtee ja minne.",
+      "show": "Ja se kerrotaan etukäteen",
+      "o": 36.439,
+      "d": 4.18
+     }
+    ],
+    "head": "Tekoäly vain, jos haluat"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "päiväkirja",
+    "lines": [
+     {
+      "text": "Soittolista on epäilyttävän rehellinen päiväkirja. Kukaan ei siivoa sitä vieraita varten.",
+      "o": 40.768,
+      "d": 6.803
+     }
+    ],
+    "head": "Soittolista on epäilyttävän rehellinen päiväkirja"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "1",
+    "lines": [
+     {
+      "text": "Projekti oli pitkään suunnitelma. Joulun välipäivänä siitä tuli sivu, joka toimii.",
+      "o": 47.721,
+      "d": 6.118
+     }
+    ],
+    "head": "päivä suunnitelmasta toimivaan sivuun"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "hyvä",
+    "lines": [
+     {
+      "text": "Kauan tämä oli hyvä idea ja huono repo. Oli suunnitelma, testipohja ja hieno esittely, mutta ei mitään, mitä kokeilla. Nyt on.",
+      "o": 53.989,
+      "d": 11.714
+     }
+    ],
+    "head": "Kauan tämä oli hyvä idea ja huono repo"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Analyysi on viihdettä, mutta joskus se osuu.",
+      "show": "Tuo mukaan vaivaannuttavin listasi",
+      "o": 65.853,
+      "d": 3.82
+     }
+    ],
+    "head": "Viihdettä, ei diagnoosi"
+   }
+  ],
+  "inv": 1
+ },
+ {
+  "id": "bandrock",
+  "name": "BandRock",
+  "tag": "Oma sivu bändille ilman tiliä",
+  "cats": [
+   "yhteiso"
+  ],
+  "col": [
+   "#140d05",
+   "#fff0cf",
+   "#ffb01f",
+   "#ff5a3c",
+   "#45300f"
+  ],
+  "motif": "rays",
+  "mood": "reipas",
+  "url": "https://samppafin.github.io/BandRock/",
+  "repo": "BandRock",
+  "alku": "syyskuu 2026",
+  "commits": 33,
+  "post": "<p>Bändin kotisivu on usein joko viiden vuoden takaa tai someprofiili, jota kukaan ei löydä. BandRock on ilmoitustaulu, jossa sivun saa minuutissa eikä tiliä tarvita.</p>\n<p>Sivun luomisen jälkeen saat viisimerkkisen koodin. Sillä muokkaat keikkoja, kuvaa ja yhteystietoja. Koodista talletetaan vain tiiviste, joten en näe sitä itsekään. Kääntöpuoli on, että hukkunutta koodia ei voi lähettää uudestaan.</p>\n<h2>Yksinkertainen kestää</h2>\n<p>Taustalla ei ole tietokantaa, vaan pieniä tiedostoja pilvessä. Sama rakenne kantaa nyt myös Harakkaa ja Vaihtokauppoja. Ensimmäinen bändi lavalla oli Ray Jone &amp; The Nekalabama Thunderstorm.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "h-bandrock"
+    ],
+    "lines": [
+     {
+      "text": "Bändi tarvitsee keikkoja, ei uutta salasanaa.",
+      "o": 0.15,
+      "d": 3.82
+     },
+     {
+      "text": "BandRock antaa sivun ilman tiliä.",
+      "o": 4.119,
+      "d": 2.485
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Paina Luo uusi bändi.",
+      "show": "Luo bändi",
+      "o": 6.753,
+      "d": 2.067
+     },
+     {
+      "text": "Lisää keikat, kuva ja yhteystiedot.",
+      "show": "Kerro itsestäsi",
+      "o": 8.969,
+      "d": 3.599
+     },
+     {
+      "text": "Ja ota talteen viiden merkin koodi.",
+      "show": "Säästä koodi",
+      "o": 12.718,
+      "d": 2.67
+     }
+    ],
+    "head": "Kolme askelta lavalle"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "viiden",
+    "lines": [
+     {
+      "text": "Bändin kotisivu on yleensä viiden vuoden takaa. Tai sitten se on profiili, jota kukaan ei löydä.",
+      "o": 15.538,
+      "d": 7.187
+     }
+    ],
+    "head": "Bändin kotisivu on yleensä viiden vuoden takaa"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "5",
+    "lines": [
+     {
+      "text": "Sillä koodilla sivua muokataan. Muuta kirjautumista ei ole.",
+      "o": 22.874,
+      "d": 4.307
+     }
+    ],
+    "head": "merkkiä riittää avaimeksi omalle sivulle"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Keikat.",
+      "show": "Keikat",
+      "o": 27.331,
+      "d": 0.755
+     },
+     {
+      "text": "Esittely ja kuva.",
+      "show": "Esittely ja kuva",
+      "o": 28.236,
+      "d": 1.811
+     },
+     {
+      "text": "Ja yhteystiedot, joihin joku oikeasti vastaa.",
+      "show": "Yhteystiedot",
+      "o": 30.196,
+      "d": 3.866
+     }
+    ],
+    "head": "Mitä sivulla on"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "ylläpitäjä",
+    "lines": [
+     {
+      "text": "Koodista talletetaan vain tiiviste, joten sitä ei voi lukea edes ylläpitäjä.",
+      "o": 34.212,
+      "d": 5.468
+     }
+    ],
+    "head": "Koodia ei voi lukea edes ylläpitäjä"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "h-bandrock"
+    ],
+    "lines": [
+     {
+      "text": "Hukkunutta koodia ei voi lähettää uudestaan.",
+      "show": "Säilytä koodi",
+      "o": 39.83,
+      "d": 3.39
+     },
+     {
+      "text": "Se on hinta siitä, ettei tiliä tarvita.",
+      "show": "Ei tiliä, ei salasanaa",
+      "o": 43.37,
+      "d": 2.67
+     }
+    ],
+    "head": "Kääntöpuoli on reilu"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "h-bandrock"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Sivu on staattinen, ja tiedot ovat pilvessä pieninä tiedostoina.",
+      "show": "Ei tietokantaa",
+      "o": 46.19,
+      "d": 4.818
+     },
+     {
+      "text": "Siksi se maksaa vain vähän tai ei mitään.",
+      "show": "Ei kuukausimaksua",
+      "o": 51.158,
+      "d": 2.879
+     }
+    ],
+    "head": "Kevyt kuin akustinen keikka"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "kolmessa",
+    "lines": [
+     {
+      "text": "Yksinkertainen rakenne kestää. Sama pohja kantaa nyt BandRockia, Harakkaa ja Vaihtokauppoja, eli se on käytössä kolmessa palvelussa.",
+      "o": 54.187,
+      "d": 9.95
+     }
+    ],
+    "head": "Sama rakenne on nyt kolmessa palvelussa"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Ray Jone & The Nekalabama Thunderstorm avasi illan.",
+      "show": "Seuraava paikka on vapaa",
+      "o": 64.286,
+      "d": 3.727
+     }
+    ],
+    "head": "Ensimmäinen bändi on jo lavalla"
+   }
+  ]
+ },
+ {
+  "id": "harakka",
+  "name": "Harakka",
+  "tag": "Äänestys, joka mahtuu taskuun",
+  "cats": [
+   "yhteiso",
+   "tyokalut"
+  ],
+  "col": [
+   "#101a2b",
+   "#f2f6ff",
+   "#7aa8ff",
+   "#ff8f70",
+   "#2a3f63"
+  ],
+  "motif": "dots",
+  "mood": "reipas",
+  "url": "https://samppafin.github.io/Harakka/",
+  "repo": "Harakka",
+  "alku": "elokuu 2026",
+  "commits": 10,
+  "post": "<p>Harakka syntyi yhdessä elokuun illassa. Se on äänestys, jonka voi luoda ennen kuin joku ehtii sanoa ”tehdäänkö tästä ryhmä”.</p>\n<p>Kirjoitat kysymyksen, piirrät tarvittaessa kuvan ja jaat linkin. Yksi selain antaa yhden äänen, ja mielensä saa muuttaa. Luodessa näet kerran koodin, jolla äänestystä voi muokata.</p>\n<h2>Lomake on useimmiten turha</h2>\n<p>Pidän eniten muokkaustilasta. Se näyttää täsmälleen valmiilta sivulta. Napautat otsikkoa, ja vain otsikko aukeaa.</p>\n<p>Nekapool käyttää jo Harakan äänestyksiä uutisissaan. Seuraavaksi sama ajatus voisi toimia laeille: mitä pykälää sinä muuttaisit?</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "h-harakka"
+    ],
+    "lines": [
+     {
+      "text": "Mihin mennään syömään? Kuka maksaa? Äänestetään.",
+      "o": 0.15,
+      "d": 3.924
+     },
+     {
+      "text": "Harakka on äänestys ilman kirjautumista.",
+      "o": 4.223,
+      "d": 2.961
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Kirjoitat kysymyksen, ja mukaan voi piirtää kuvan.",
+      "show": "Kysy",
+      "o": 7.334,
+      "d": 3.471
+     },
+     {
+      "text": "Jaat linkin.",
+      "show": "Jaa",
+      "o": 10.955,
+      "d": 1.3
+     },
+     {
+      "text": "Ja kaikki näkevät tuloksen heti.",
+      "show": "Katso tulos",
+      "o": 12.405,
+      "d": 2.101
+     }
+    ],
+    "head": "Kysymyksestä tulokseen"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "ryhmä",
+    "lines": [
+     {
+      "text": "Äänestys on valmis ennen kuin joku ehtii sanoa: tehdäänkö tästä ryhmä.",
+      "o": 14.656,
+      "d": 4.841
+     }
+    ],
+    "head": "Ennen kuin joku ehtii sanoa: tehdäänkö tästä ryhmä"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "1",
+    "lines": [
+     {
+      "text": "Yksi selain, yksi ääni. Mieltään saa muuttaa, kunnes äänestys suljetaan.",
+      "o": 19.647,
+      "d": 6.026
+     }
+    ],
+    "head": "ääni per selain, ja mielen saa muuttaa"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Kaksi ihmistä painaa samalla hetkellä.",
+      "show": "Kaksi ääntä yhtä aikaa",
+      "o": 25.822,
+      "d": 2.984
+     },
+     {
+      "text": "Järjestelmä huomaa törmäyksen.",
+      "show": "Törmäys huomataan",
+      "o": 28.955,
+      "d": 2.315
+     },
+     {
+      "text": "Ja molemmat äänet lasketaan.",
+      "show": "Molemmat lasketaan",
+      "o": 31.42,
+      "d": 2.171
+     }
+    ],
+    "head": "Kun kaikki äänestävät yhtä aikaa"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "h-harakka"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Muokkausnäkymä näyttää samalta kuin valmis sivu.",
+      "show": "Napauta ja muuta",
+      "o": 33.741,
+      "d": 3.239
+     },
+     {
+      "text": "Napautat kohtaa, ja vain se avautuu.",
+      "show": "Ei lomakkeita",
+      "o": 37.129,
+      "d": 2.485
+     }
+    ],
+    "head": "Muokkaa siinä, missä luet"
+   },
+   {
+    "v": 2,
+    "kind": "number",
+    "value": "20 000",
+    "lines": [
+     {
+      "text": "Yhteen äänestykseen mahtuu kaksikymmentätuhatta ääntä. Taloyhtiön kokoukseen se riittää hyvin.",
+      "o": 39.763,
+      "d": 6.2
+     }
+    ],
+    "head": "ääntä on yhden äänestyksen yläraja"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "pilvessä",
+    "lines": [
+     {
+      "text": "Koko sovellus on yksi pieni ohjelma pilvessä.",
+      "o": 46.113,
+      "d": 3.599
+     }
+    ],
+    "head": "Koko sovellus on yksi pieni ohjelma pilvessä"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "h-harakka"
+    ],
+    "lines": [
+     {
+      "text": "Nekapool julkaisee äänestyksiä omilla sivuillaan.",
+      "show": "Nekapool äänestää täällä",
+      "o": 49.861,
+      "d": 3.216
+     },
+     {
+      "text": "Äänestäjää ei tunnisteta verkko-osoitteesta.",
+      "show": "Osoitetta ei tallenneta",
+      "o": 53.227,
+      "d": 3.332
+     }
+    ],
+    "head": "Jo käytössä toisessa projektissa"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Sama äänestys sopii myös isompiin kysymyksiin.",
+      "show": "Seuraavaksi: Kysy laista",
+      "o": 56.709,
+      "d": 3.402
+     }
+    ],
+    "head": "Seuraavaksi äänestetään laeista"
+   }
+  ],
+  "inv": 1
+ },
+ {
+  "id": "nutriscan",
+  "name": "NutriScan",
+  "tag": "Skannaa, tiedä, syö turvallisesti",
+  "cats": [
+   "hyvinvointi"
+  ],
+  "col": [
+   "#0f2a1a",
+   "#f4fff0",
+   "#9be15d",
+   "#ffb45a",
+   "#24502f"
+  ],
+  "motif": "dots",
+  "mood": "reipas",
+  "url": "https://samppafin.github.io/NutriScan/",
+  "repo": "NutriScan",
+  "alku": "maaliskuu 2025",
+  "commits": 55,
+  "post": "<p>NutriScan on projekteistani pitkäikäisin. Ensimmäinen versio on maaliskuulta 2025, ajalta, jolloin viivakoodin lukeminen selaimessa tuntui saavutukselta.</p>\n<p>Sovellus kertoo tuotteen allergeenit, E-koodit ja ravintosisällön. Tuotteen voi kuvata, skannata tai kirjoittaa käsin, ja mukana on reseptejä vähähiilihydraattiseen ruokavalioon.</p>\n<h2>Tauolla syystä</h2>\n<p>Kesäkuun jälkeen en ole koskenut siihen, ja syy on tärkeä. Allergeeneissa ”melkein aina oikein” ei riitä, enkä ole mitannut, kuinka usein tunnistus erehtyy.</p>\n<p>Seuraava askel on siis viisikymmentä oikeaa tuotekuvaa ja kylmä luku. Siihen asti pakkauksen teksti on aina oikeassa, ei sovellus.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "h-nutriscan"
+    ],
+    "lines": [
+     {
+      "text": "Mitä tässä purkissa oikeasti on?",
+      "o": 0.15,
+      "d": 2.438
+     },
+     {
+      "text": "NutriScan lukee sen puolestasi.",
+      "o": 2.737,
+      "d": 2.241
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Kuvaa tuote.",
+      "show": "Kamera",
+      "o": 5.128,
+      "d": 1.126
+     },
+     {
+      "text": "Tai valitse kuva galleriasta.",
+      "show": "Kuva",
+      "o": 6.404,
+      "d": 2.45
+     },
+     {
+      "text": "Skannaa viivakoodi.",
+      "show": "Viivakoodi",
+      "o": 9.003,
+      "d": 1.567
+     },
+     {
+      "text": "Tai kirjoita itse.",
+      "show": "Käsin",
+      "o": 10.72,
+      "d": 1.683
+     }
+    ],
+    "head": "Neljä tapaa kysyä"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Millaisia oireita se aiheuttaa.",
+      "show": "Oireet",
+      "o": 12.553,
+      "d": 2.287
+     },
+     {
+      "text": "Mihin muuhun se voi ristiin reagoida.",
+      "show": "Ristireaktiot",
+      "o": 14.99,
+      "d": 2.949
+     },
+     {
+      "text": "Ja missä sitä yleensä piilee.",
+      "show": "Missä se piilee",
+      "o": 18.089,
+      "d": 2.252
+     }
+    ],
+    "head": "Mitä allergeenista kerrotaan"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "12",
+    "lines": [
+     {
+      "text": "Sovellus etsii kahtatoista allergeenia ja selittää E-koodit.",
+      "o": 20.491,
+      "d": 4.563
+     }
+    ],
+    "head": "allergeenia vahditaan"
+   },
+   {
+    "v": 2,
+    "kind": "number",
+    "value": "32",
+    "lines": [
+     {
+      "text": "Mukana on myös kolmekymmentäkaksi reseptiä. Sovellus ehdottaa niitä skannattujen tuotteiden perusteella.",
+      "o": 25.203,
+      "d": 6.896
+     }
+    ],
+    "head": "reseptiä vähillä hiilihydraateilla"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "h-nutriscan"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Ensimmäinen versio on maaliskuulta kaksituhattakaksikymmentäviisi.",
+      "show": "Alku: maaliskuu 2025",
+      "o": 32.249,
+      "d": 4.435
+     },
+     {
+      "text": "Sen jälkeen tekoäly on oppinut katsomaan kuvia paljon paremmin.",
+      "show": "Kuvantunnistus on eri maailmasta",
+      "o": 36.834,
+      "d": 4.423
+     }
+    ],
+    "head": "Pitkäikäisin projekti"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "h-nutriscan"
+    ],
+    "lines": [
+     {
+      "text": "Ainesosaluettelo voi olla suomeksi tai englanniksi.",
+      "show": "Suomi ja englanti",
+      "o": 41.407,
+      "d": 3.61
+     },
+     {
+      "text": "Tuotetiedot täydentyvät avoimesta tietokannasta.",
+      "show": "Open Food Facts mukana",
+      "o": 45.167,
+      "d": 3.692
+     }
+    ],
+    "head": "Kahdella kielellä"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "erehtyy",
+    "lines": [
+     {
+      "text": "Mutta allergiassa pitää tietää, kuinka usein kone erehtyy.",
+      "o": 49.008,
+      "d": 4.365
+     }
+    ],
+    "head": "Allergiassa pitää tietää, kuinka usein kone erehtyy"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "melkein",
+    "lines": [
+     {
+      "text": "Allergeeneissa melkein aina oikein ei riitä. Siksi seuraavaksi tarvitaan viisikymmentä oikeaa tuotekuvaa ja kylmä luku.",
+      "o": 53.523,
+      "d": 8.754
+     }
+    ],
+    "head": "Melkein aina oikein ei riitä"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Siksi seuraava askel on mittaus, ei uusi ominaisuus.",
+      "show": "Lue silti aina pakkaus",
+      "o": 62.427,
+      "d": 4.574
+     }
+    ],
+    "head": "Seuraavaksi mitataan"
+   }
+  ],
+  "inv": 1
+ },
+ {
+  "id": "vaihtokaupat",
+  "name": "Vaihtokaupat",
+  "tag": "Vaihda tavaraa, älä rahaa",
+  "cats": [
+   "yhteiso"
+  ],
+  "col": [
+   "#23150c",
+   "#fff2e2",
+   "#ff8a3d",
+   "#57c4a5",
+   "#553522"
+  ],
+  "motif": "topo",
+  "mood": "lammin",
+  "url": "https://samppafin.github.io/Vaihtokaupat/",
+  "repo": "Vaihtokaupat",
+  "alku": "lokakuu 2026",
+  "commits": 18,
+  "post": "<p>Vaihtokaupat lähti ajatuksesta, että kaapeissa on enemmän tavaraa kuin rahaa. Kerrot, mitä tarjoat ja mitä toivot tilalle. Loput sovitaan kasvokkain.</p>\n<p>Palvelu on rakennettu samalle pohjalle kuin BandRock: staattinen sivu, pieni ohjelma pilvessä, ei tietokantaa. Kuvista poistetaan sijaintitieto ennen tallennusta, ja yhteystiedot aukeavat vasta napista.</p>\n<h2>Viimeiset kymmenen prosenttia</h2>\n<p>Selaaminen ja ilmoittaminen toimivat. Silti palvelua ei voi avata, koska ilmoitusta ei voi vielä muokata eikä poistaa, ja tietosuojaseloste puuttuu. Nämä ovat juuri ne tylsät asiat, joiden takia hyvät projektit jäävät koneelle.</p>\n<p>Listalla on seitsemän kohtaa. Yksi hyvä viikonloppu.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "vaihto-d1"
+    ],
+    "lines": [
+     {
+      "text": "Sinulla on pora, jota et käytä.",
+      "o": 0.15,
+      "d": 2.67
+     },
+     {
+      "text": "Jollakulla on polkupyörä, jota hän ei käytä.",
+      "o": 2.97,
+      "d": 3.576
+     }
+    ]
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "kaapeissa",
+    "lines": [
+     {
+      "text": "Suomen kaapeissa on enemmän tavaraa kuin rahaa. Näin ainakin minun kaapissani.",
+      "o": 6.695,
+      "d": 5.433
+     }
+    ],
+    "head": "Suomen kaapeissa on enemmän tavaraa kuin rahaa"
+   },
+   {
+    "v": 1,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Kerrot, mitä tarjoat.",
+      "show": "Tarjoa",
+      "o": 12.278,
+      "d": 2.322
+     },
+     {
+      "text": "Kerrot, mitä toivot tilalle.",
+      "show": "Toivo",
+      "o": 14.75,
+      "d": 2.519
+     },
+     {
+      "text": "Ja sovitte vaihdon kasvokkain.",
+      "show": "Tavatkaa",
+      "o": 17.419,
+      "d": 2.508
+     }
+    ],
+    "head": "Vaihto ilman rahaa"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "rahaa",
+    "lines": [
+     {
+      "text": "Rahaa ei liiku, joten kukaan ei ota siivua.",
+      "o": 20.076,
+      "d": 3.947
+     }
+    ],
+    "head": "Rahaa ei liiku, joten kukaan ei ota siivua"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "vaihto-d1"
+    ],
+    "lines": [
+     {
+      "text": "Merkitset ilmoituksen vaihdetuksi.",
+      "show": "Merkitse vaihdetuksi",
+      "o": 24.173,
+      "d": 2.566
+     },
+     {
+      "text": "Silloin yhteystiedot poistetaan saman tien.",
+      "show": "Yhteystiedot poistuvat",
+      "o": 26.889,
+      "d": 3.111
+     }
+    ],
+    "head": "Kun vaihto on tehty"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "7",
+    "lines": [
+     {
+      "text": "Selaaminen ja ilmoituksen luonti toimivat. Muokkaus, poisto ja tietosuojaseloste puuttuvat vielä.",
+      "o": 30.15,
+      "d": 6.966
+     }
+    ],
+    "head": "asiaa puuttuu ennen avajaisia"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Ilmoitusta pitää voida muokata.",
+      "show": "Muokkaus",
+      "o": 37.266,
+      "d": 2.078
+     },
+     {
+      "text": "Sen pitää voida poistaa.",
+      "show": "Poisto",
+      "o": 39.494,
+      "d": 1.73
+     },
+     {
+      "text": "Ja tietosuojaselosteen pitää olla luettavissa.",
+      "show": "Tietosuoja",
+      "o": 41.373,
+      "d": 3.599
+     }
+    ],
+    "head": "Kolme tylsää ja tärkeää"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "vaihto-d1"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Yhteystiedot eivät näy suoraan sivulla.",
+      "show": "Suoja roskapostilta",
+      "o": 45.122,
+      "d": 3.135
+     },
+     {
+      "text": "Kuvista poistetaan paikkatiedot.",
+      "show": "Kuvan sijainti ei vuoda",
+      "o": 48.406,
+      "d": 2.183
+     }
+    ],
+    "head": "Yhteystieto vasta napista"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "kymmenen",
+    "lines": [
+     {
+      "text": "Viimeiset kymmenen prosenttia ratkaisevat. Juuri tylsien asioiden takia hyvät projektit jäävät koneelle.",
+      "o": 50.739,
+      "d": 6.757
+     }
+    ],
+    "head": "Viimeiset kymmenen prosenttia ratkaisevat"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Seuraavaksi viimeiset puutteet kuntoon, ja sitten ovet auki.",
+      "show": "Seitsemän asiaa ja avajaiset",
+      "o": 57.645,
+      "d": 4.644
+     }
+    ],
+    "head": "Pieni loppukiri vielä"
+   }
+  ],
+  "inv": 1
+ },
+ {
+  "id": "spatial",
+  "name": "Spatial 3D UI",
+  "tag": "26 komponenttia, joilla on syvyyttä",
+  "cats": [
+   "tyokalut"
+  ],
+  "col": [
+   "#0b0f2a",
+   "#f0f4ff",
+   "#8c9bff",
+   "#ff8fd0",
+   "#262d63"
+  ],
+  "motif": "loop",
+  "mood": "yo",
+  "url": "https://samppafin.github.io/Spatial-3D-UI-framework/",
+  "repo": "Spatial-3D-UI-framework",
+  "alku": "tammikuu 2026",
+  "commits": 42,
+  "post": "<p>Spatial 3D UI oli vuoden 2026 ensimmäinen iso projektini ja ainoa, joka on saanut GitHub-tähtiä. Niitä on kaksi, ja olen ylpeä molemmista.</p>\n<p>Kirjastossa on yli 26 kolmiulotteista komponenttia: kytkimiä, kortteja, mittareita ja muita esineitä, joita voi pyörittää. Jokaisella on ohje ja esimerkki.</p>\n<h2>Kirjasto etsi ongelmaa</h2>\n<p>Tein ensin osat ja mietin vasta sitten, mihin niitä tarvitaan. Käli 2030 lähti toisesta päästä: ensin kysymys siitä, miltä työ tuntuu, ja sitten vasta muoto. Järjestys oli parempi.</p>\n<p>Siksi Spatial saa nyt antaa parhaat osansa eteenpäin.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "h-spatial"
+    ],
+    "lines": [
+     {
+      "text": "Entä jos nappi olisi esine?",
+      "o": 0.15,
+      "d": 2.028
+     },
+     {
+      "text": "Spatial 3D UI on kirjasto kolmiulotteisia käyttöliittymiä varten.",
+      "o": 2.328,
+      "d": 5.085
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "26",
+    "lines": [
+     {
+      "text": "Mukana on yli kaksikymmentäkuusi komponenttia kytkimistä kortteihin.",
+      "o": 7.562,
+      "d": 4.714
+     }
+    ],
+    "head": "komponenttia, joita voi pyörittää"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "tähteä",
+    "lines": [
+     {
+      "text": "Kaksi tähteä on enemmän kuin nolla. Vuoden ensimmäinen iso projektini sai molemmat, ja olen niistä ylpeä.",
+      "o": 12.426,
+      "d": 7.349
+     }
+    ],
+    "head": "Kaksi tähteä on enemmän kuin nolla"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "h-spatial"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Jokaisella komponentilla on ohje ja kokeiltava esimerkki.",
+      "show": "Esimerkki joka osasta",
+      "o": 19.925,
+      "d": 4.481
+     },
+     {
+      "text": "Ja se on ainoa projekti, joka on saanut GitHub-tähtiä.",
+      "show": "Kaksi tähteä, molemmat aitoja",
+      "o": 24.556,
+      "d": 4.505
+     }
+    ],
+    "head": "Dokumentoitu kunnolla"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Tein ensin osat.",
+      "show": "Ensin osat",
+      "o": 29.21,
+      "d": 1.382
+     },
+     {
+      "text": "Sitten mietin, mihin niitä tarvitaan.",
+      "show": "Sitten tarve",
+      "o": 30.741,
+      "d": 2.81
+     },
+     {
+      "text": "Seuraavalla kerralla aloitin kysymyksestä.",
+      "show": "Oikein päin: ensin kysymys",
+      "o": 33.701,
+      "d": 3.46
+     }
+    ],
+    "head": "Mitä opin väärästä järjestyksestä"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "h-spatial"
+    ],
+    "lines": [
+     {
+      "text": "Ohjeissa on oma luku tekoälylle, joka jatkaa työtä.",
+      "show": "Oma ohje tekoälylle",
+      "o": 37.31,
+      "d": 4.4
+     },
+     {
+      "text": "Se kertoo, mitä pitää lukea ennen kuin koskee koodiin.",
+      "show": "Lue ensin, koodaa sitten",
+      "o": 41.86,
+      "d": 4.098
+     }
+    ],
+    "head": "Ohje myös tekoälylle"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "jatkuu",
+    "lines": [
+     {
+      "text": "Ajatus jatkuu nyt nimellä Käli kaksituhattakolmekymmentä.",
+      "o": 46.108,
+      "d": 3.901
+     }
+    ],
+    "head": "Ajatus jatkuu nyt nimellä Käli 2030"
+   },
+   {
+    "v": 2,
+    "kind": "number",
+    "value": "1 126",
+    "lines": [
+     {
+      "text": "Kaikki osat perivät saman pohjan, jossa on yli tuhat riviä. Nykyään pitäisin sen neljässäsadassa.",
+      "o": 50.158,
+      "d": 6.686
+     }
+    ],
+    "head": "riviä on yhdessä perusluokassa"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Parhaat komponentit poimitaan sinne mukaan.",
+      "show": "Kokeile showcasea",
+      "o": 56.994,
+      "d": 3.053
+     }
+    ],
+    "head": "Seuraavaksi parhaat osat talteen"
+   }
+  ]
+ },
+ {
+  "id": "seina",
+  "name": "Seinä",
+  "tag": "Kukaan ei tiedä, kuka kirjoitti",
+  "cats": [
+   "yhteiso"
+  ],
+  "col": [
+   "#1a1a22",
+   "#f7f5ee",
+   "#ffe14d",
+   "#ff5fa8",
+   "#3a3a4a"
+  ],
+  "motif": "grid",
+  "mood": "reipas",
+  "url": "https://samppafin.github.io/Sein-/",
+  "repo": "Sein-",
+  "alku": "kesäkuu 2026",
+  "commits": 31,
+  "post": "<p>Seinä syntyi yhdessä kesäkuun päivässä, ja sen idea mahtuu lauseeseen: paikka, johon kuka tahansa voi jättää ajatuksen, eikä kukaan tiedä, kuka se oli.</p>\n<p>Voit liimata keltaisen lapun tai tarttua spraypurkkiin. Pinta on ääretön, ja muiden viestit ilmestyvät samalla hetkellä.</p>\n<h2>Hyvä päivä ja avoin kysymys</h2>\n<p>Tekninen puoli oli yhden päivän työ. Vaikeampi kysymys jäi auki: mitä tehdä, kun nimettömyys houkuttelee esiin myös sen huonomman puolen? Ennen kuin siihen on hyvä vastaus, Seinä saa olla kokeilu eikä palvelu.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "imgs": [
+     "h-sein"
+    ],
+    "lines": [
+     {
+      "text": "Seinä on ääretön, eikä kukaan tiedä, kuka siihen kirjoitti.",
+      "o": 0.15,
+      "d": 3.924
+     },
+     {
+      "text": "Vain ajatus jää.",
+      "o": 4.223,
+      "d": 1.3
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Jätät keltaisen lapun.",
+      "show": "Tarralappu",
+      "o": 5.673,
+      "d": 1.672
+     },
+     {
+      "text": "Tai otat spraypurkin.",
+      "show": "Graffiti",
+      "o": 7.495,
+      "d": 2.02
+     },
+     {
+      "text": "Ja muut näkevät sen samalla hetkellä.",
+      "show": "Kaikki näkevät heti",
+      "o": 9.665,
+      "d": 2.682
+     }
+    ],
+    "head": "Lappu vai maali"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "nimi",
+    "lines": [
+     {
+      "text": "Ihminen kirjoittaa eri tavalla, kun nimi puuttuu. Joskus rohkeammin, joskus kauniimmin.",
+      "o": 12.496,
+      "d": 6.757
+     }
+    ],
+    "head": "Sanotko eri asian, kun nimi puuttuu?"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "31",
+    "lines": [
+     {
+      "text": "Koko seinä syntyi yhdessä kesäpäivässä.",
+      "o": 19.403,
+      "d": 2.937
+     }
+    ],
+    "head": "muutosta yhdessä päivässä"
+   },
+   {
+    "v": 2,
+    "kind": "shot",
+    "imgs": [
+     "h-sein"
+    ],
+    "lines": [
+     {
+      "text": "Seinä ei ole seinä vaan ääretön pinta.",
+      "show": "Ei keskustaa, ei reunaa",
+      "o": 22.49,
+      "d": 2.496
+     },
+     {
+      "text": "Löydät muiden ajatukset vain kulkemalla.",
+      "show": "Vaella ja löydä",
+      "o": 25.136,
+      "d": 2.67
+     }
+    ],
+    "head": "Laput kelluvat avaruudessa"
+   },
+   {
+    "v": 1,
+    "kind": "shot",
+    "imgs": [
+     "h-sein"
+    ],
+    "flip": true,
+    "lines": [
+     {
+      "text": "Voit zoomata ja vaeltaa loputtomiin.",
+      "show": "Ääretön pinta",
+      "o": 27.956,
+      "d": 2.508
+     },
+     {
+      "text": "Kirjautumista ei ole, eikä kävijöitä seurata.",
+      "show": "Täysi nimettömyys",
+      "o": 30.613,
+      "d": 3.481
+     }
+    ],
+    "head": "Ei reunoja, ei profiileja"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Puoli neljältä iltapäivällä tehtiin ensimmäinen tallennus.",
+      "show": "15.25: alku",
+      "o": 34.243,
+      "d": 4.087
+     },
+     {
+      "text": "Vähän yli neljältä lapun sai syntymään sormella.",
+      "show": "16.18: lappu sormella",
+      "o": 38.48,
+      "d": 3.123
+     },
+     {
+      "text": "Ja kymmeneltä illalla seinä oli valmis.",
+      "show": "22.10: valmis",
+      "o": 41.753,
+      "d": 3.193
+     }
+    ],
+    "head": "Yhden päivän aikataulu"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "vastuu",
+    "lines": [
+     {
+      "text": "Nimettömyys on lahja, ja siinä on vastuu.",
+      "o": 45.095,
+      "d": 3.622
+     }
+    ],
+    "head": "Nimettömyys on lahja, ja siinä on vastuu"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "huonomman",
+    "lines": [
+     {
+      "text": "Vaikein kysymys ei ole tekninen. Nimettömyys houkuttelee esiin myös huonomman puolen, ja siihen tarvitaan hyvä vastaus ennen kuin ovet avataan kaikille.",
+      "o": 48.867,
+      "d": 10.844
+     }
+    ],
+    "head": "Nimettömyys houkuttelee esiin myös huonomman puolen"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Sinun vuorosi.",
+      "show": "Mitä kirjoittaisit, jos kukaan ei tietäisi?",
+      "o": 59.86,
+      "d": 1.405
+     }
+    ],
+    "head": "Seinä odottaa seuraavaa lausetta"
+   }
+  ],
+  "inv": 1
+ },
+ {
+  "id": "tiivistin",
+  "name": "YouTube-tiivistin",
+  "tag": "Pitkä video, viisi minuuttia",
+  "cats": [
+   "tyokalut"
+  ],
+  "col": [
+   "#0b0b0b",
+   "#ffffff",
+   "#ff3b46",
+   "#ffb3b7",
+   "#3a3a3a"
+  ],
+  "motif": "loop",
+  "mood": "reipas",
+  "url": "",
+  "repo": "",
+  "alku": "joulukuu 2026",
+  "commits": 0,
+  "post": "<p>Katson paljon videoita, joissa on kaksi tuntia puhetta ja yksi hyvä ajatus. Tiivistin on Windows-sovellus, jonka tein omaan käyttöön: annat linkin, se hakee puheen, kirjoittaa siitä tarinan ja lukee sen ääneen alle viidessä minuutissa.</p>\n<p>Tärkein ominaisuus on tarkistettavuus. Jokaisesta kappaleesta aukeaa se kohta puheesta, josta se on tiivistetty. Tiivistelmä, jota ei voi tarkistaa, on vain itsevarma huhu.</p>\n<h2>Moottorista tuli käsikirjoittaja</h2>\n<p>Tämän blogin videot ovat tiivistimen sukulaisia. Niissä ei ole lähdevideota, vaan käsikirjoitus on kirjoitettu projektin omista tiedoista. Selostaja on sama Harri, ja taustamusiikin kantele soi koodista.</p>",
+  "scenes": [
+   {
+    "v": 1,
+    "kind": "open",
+    "lines": [
+     {
+      "text": "Videossa on kaksi tuntia puhetta ja yksi hyvä ajatus.",
+      "o": 0.15,
+      "d": 4.191
+     },
+     {
+      "text": "Tiivistin etsii sen ajatuksen.",
+      "o": 4.491,
+      "d": 2.159
+     }
+    ]
+   },
+   {
+    "v": 1,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Annat linkin.",
+      "show": "Linkki",
+      "o": 6.8,
+      "d": 1.277
+     },
+     {
+      "text": "Sovellus hakee puheen.",
+      "show": "Puhe",
+      "o": 8.226,
+      "d": 1.637
+     },
+     {
+      "text": "Claude kirjoittaa siitä tarinan.",
+      "show": "Tarina",
+      "o": 10.013,
+      "d": 2.229
+     },
+     {
+      "text": "Ja selostaja lukee sen ääneen.",
+      "show": "Uusi video",
+      "o": 12.392,
+      "d": 2.368
+     }
+    ],
+    "head": "Linkistä lyhennelmäksi"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "huhu",
+    "lines": [
+     {
+      "text": "Tiivistelmä ilman lähdettä on vain itsevarma huhu. Siksi jokainen kappale muistaa, mistä se tuli.",
+      "o": 14.91,
+      "d": 7.593
+     }
+    ],
+    "head": "Tiivistelmä ilman lähdettä on vain itsevarma huhu"
+   },
+   {
+    "v": 1,
+    "kind": "number",
+    "value": "5 min",
+    "lines": [
+     {
+      "text": "Tulos on aina alle viisi minuuttia, oli alkuperäinen kuinka pitkä tahansa.",
+      "o": 22.653,
+      "d": 5.503
+     }
+    ],
+    "head": "on enimmäispituus, oli alkuperäinen mikä tahansa"
+   },
+   {
+    "v": 2,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Minuutissa ehtii kertoa, mikä se on.",
+      "show": "1 min: mikä se on",
+      "o": 28.305,
+      "d": 2.926
+     },
+     {
+      "text": "Kahdessa, miksi se tehtiin.",
+      "show": "2 min: miksi",
+      "o": 31.381,
+      "d": 2.194
+     },
+     {
+      "text": "Ja viidessä, miten se oikeasti meni.",
+      "show": "5 min: miten se meni",
+      "o": 33.725,
+      "d": 2.984
+     }
+    ],
+    "head": "Kolme pituutta samasta tarinasta"
+   },
+   {
+    "v": 1,
+    "kind": "say",
+    "hot": "kohta",
+    "lines": [
+     {
+      "text": "Jokaisesta kappaleesta aukeaa alkuperäinen kohta, joten tiivistelmän voi tarkistaa.",
+      "o": 36.858,
+      "d": 6.188
+     }
+    ],
+    "head": "Jokaisesta kappaleesta aukeaa alkuperäinen kohta"
+   },
+   {
+    "v": 2,
+    "kind": "number",
+    "value": "0",
+    "lines": [
+     {
+      "text": "Jokainen kuva piirretään koodilla, kun katsot. Jos teksti muuttuu, video muuttuu saman tien.",
+      "o": 43.196,
+      "d": 7.918
+     }
+    ],
+    "head": "valmista videoklippiä on käytetty"
+   },
+   {
+    "v": 1,
+    "kind": "steps",
+    "lines": [
+     {
+      "text": "Samasta moottorista syntyi ajatus: entä jos lähdettä ei ole?",
+      "show": "Ei lähdevideota",
+      "o": 51.263,
+      "d": 5.05
+     },
+     {
+      "text": "Silloin käsikirjoitus tehdään itse.",
+      "show": "Oma käsikirjoitus",
+      "o": 56.463,
+      "d": 2.531
+     },
+     {
+      "text": "Ja syntyy tämä video.",
+      "show": "Tämä video",
+      "o": 59.144,
+      "d": 1.602
+     }
+    ],
+    "head": "Ja mitä sitten tapahtui"
+   },
+   {
+    "v": 2,
+    "kind": "say",
+    "hot": "koodista",
+    "lines": [
+     {
+      "text": "Myös kantele tulee koodista. Yksikään jousi tai kieli ei ole oikea, mutta tunnelma on.",
+      "o": 60.896,
+      "d": 6.188
+     }
+    ],
+    "head": "Myös kantele tulee koodista"
+   },
+   {
+    "v": 1,
+    "kind": "end",
+    "lines": [
+     {
+      "text": "Tätäkin videota selostaa sama ääni.",
+      "show": "Selostaja Harri, hei vaan",
+      "o": 67.234,
+      "d": 2.879
+     }
+    ],
+    "head": "Tämä video on sen sukulainen"
+   }
+  ],
+  "inv": 1
+ }
+]

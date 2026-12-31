@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Infinite-blogi</title>
+<meta name="description" content="Pelejä, työkaluja ja kaikkea, mitä kukaan ei ole pyytänyt. 30 projektia, joista jokaisella on video ja tarina.">
+<meta property="og:title" content="Infinite-blogi">
+<meta property="og:description" content="30 projektia, joista jokaisella on video ja tarina.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://samppafin.github.io/InfiniteBlog/">
+<meta property="og:image" content="https://samppafin.github.io/InfiniteBlog/img/k-eldritch.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="kuvake.svg" type="image/svg+xml">
+<link rel="preload" href="fontit/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Archivo;src:url(fontit/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Literata;src:url(fontit/literata.woff2) format("woff2");font-weight:200 900;font-display:swap}
+@font-face{font-family:Literata;font-style:italic;src:url(fontit/literata-kursiivi.woff2) format("woff2");font-weight:200 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15171a);--ink:light-dark(#111417,#f1f3f4);--dim:light-dark(#535b62,#a8b0b7);--line:light-dark(#d9dde0,#33383d);--sun:#ffd21f;--soft:light-dark(#f1f3f4,#202327)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.62 Literata,Georgia,serif;overflow-x:clip}
+h1,h2,h3,button,nav,.ui,dt,figcaption{font-family:Archivo,"Arial Black",Arial,sans-serif}
+h1,h2,h3{font-weight:850;font-stretch:120%;line-height:1.06;margin:0;text-wrap:balance;letter-spacing:-.01em}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:2px}
+button{font-size:16px;font-weight:650;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.w{width:min(1240px,100% - 40px);margin-inline:auto}
+[hidden]{display:none!important}
+
+header{border-bottom:2px solid var(--ink)}
+header .w{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;min-height:68px;padding-block:8px}
+header a{text-decoration:none}
+header .n{font:850 24px/1.1 Archivo,Arial,sans-serif;font-stretch:122%;margin-right:auto}
+nav{display:flex;gap:24px;font-size:16px;font-weight:600}
+nav a{padding:10px 0}nav a:hover{text-decoration:underline}
+
+.story{background:var(--sun);color:#111417;overflow:hidden}
+.story .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px 56px;align-items:center;padding-block:56px}
+.story h2{font-size:clamp(32px,4.4vw,56px)}
+.story p{font-size:20px;line-height:1.5;margin:22px 0 28px;max-width:34em}
+.story svg{display:block;width:100%;height:auto;overflow:visible}
+.go{display:inline-block;background:#111417;color:#fff;border:0;padding:15px 24px;font:700 17px/1.2 Archivo,Arial,sans-serif;text-decoration:none;translate:-2px 0;transition:translate .12s}
+.go:hover{translate:0 0}
+
+.top{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:end;padding:56px 0 24px}
+.top h1{font-size:clamp(30px,3.6vw,44px);flex:1 1 440px}
+.top p{flex:1 1 320px;margin:0;color:var(--dim);max-width:34em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:28px}
+.chips button{background:none;border:2px solid var(--line);padding:9px 16px;min-height:44px}
+.chips button:hover{border-color:var(--ink)}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px;padding-bottom:80px}
+.card{display:block;text-decoration:none}
+.card img{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.card p{margin:14px 0 0;font-size:17px;line-height:1.5}
+.card small{display:block;margin-top:6px;color:var(--dim);font:500 15px/1.4 Archivo,Arial,sans-serif}
+.card:hover p{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+.grid .big{grid-column:span 2;grid-row:span 2}
+.big p{font-size:21px}.big p+p{margin-top:.7em}
+
+.stage{background:var(--b);color:var(--f)}
+.stage .w{width:min(1120px,100% - 40px);padding-block:28px 20px}
+.screen{position:relative;background:#000}
+.screen canvas{display:block;width:100%;aspect-ratio:16/9;cursor:pointer}
+.start{position:absolute;left:6.25%;bottom:10%;width:88px;height:88px;border:0;border-radius:50%;background:var(--a);color:#0b0f16;display:grid;place-items:center}
+.start svg{width:38px;margin-left:6px}
+.start:hover{scale:1.06}
+.subs{position:absolute;left:0;right:0;bottom:3.4%;text-align:center;pointer-events:none;padding:0 5%}
+.subs span{display:inline-block;background:rgba(6,9,14,.88);color:#fff;font:600 clamp(16px,2vw,24px)/1.35 Archivo,Arial,sans-serif;padding:7px 16px;text-wrap:balance;max-width:44em}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding-top:14px}
+.ctl button{background:none;border:2px solid color-mix(in srgb,var(--f) 34%,transparent);min-height:44px;padding:0 15px}
+.ctl button:hover{border-color:var(--f)}
+.ctl button[aria-pressed=true]{background:var(--f);color:var(--b);border-color:var(--f)}
+.ctl .pp{width:52px;padding:0;display:grid;place-items:center;background:var(--a);border-color:var(--a);color:#0b0f16}
+.ctl .pp svg{width:20px}
+.ctl input{flex:1 1 200px;height:44px;margin:0;accent-color:var(--a);background:none;cursor:pointer}
+.ctl .t{font:600 16px/1 Archivo,Arial,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.seg{display:flex}.seg button+button{border-left:0}
+.msg{font:500 16px/1.4 Archivo,Arial,sans-serif;margin:10px 0 0;min-height:1.4em}
+
+.post{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px 72px;padding-block:52px 40px;width:min(1120px,100% - 40px)}
+.post h1{font-size:clamp(34px,5vw,58px)}
+.lead{font-size:23px;line-height:1.4;margin:14px 0 30px;color:var(--dim)}
+.txt{max-width:38em;font-size:19px}
+.txt p{margin:0 0 1.05em}.txt h2{font-size:26px;margin:1.7em 0 .6em}.txt li{margin-bottom:.5em}
+aside dl{margin:0;border-top:2px solid var(--ink)}
+aside dl div{padding:13px 0;border-bottom:1px solid var(--line)}
+dt{font-size:15px;color:var(--dim);line-height:1.3}dd{margin:3px 0 0;font:650 18px/1.35 Archivo,Arial,sans-serif;overflow-wrap:anywhere}
+details{margin-top:40px;border-top:2px solid var(--ink);max-width:38em}
+summary{padding:14px 0;font:700 18px/1.3 Archivo,Arial,sans-serif;cursor:pointer}
+details button{display:block;width:100%;text-align:left;background:none;border:0;padding:9px 0;font:400 17px/1.5 Literata,Georgia,serif}
+details button:hover{background:var(--soft)}
+.next{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding-block:32px 72px;width:min(1120px,100% - 40px)}
+.next a{text-decoration:none}.next img{width:100%;height:auto;display:block}
+.next span{display:block;margin-top:10px;font:600 16px/1.4 Archivo,Arial,sans-serif}
+.solo{grid-template-columns:minmax(0,1fr)}.solo .txt{margin-inline:auto;font-size:20px}.solo h1{max-width:15em}.solo h1{margin-bottom:.7em}.solo h1+p{font-size:1.25em;line-height:1.45}
+footer{border-top:2px solid var(--ink)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 40px;padding-block:28px 48px;color:var(--dim);font-size:16px}
+footer p{margin:0;flex:1 1 420px;max-width:46em}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.post{grid-template-columns:minmax(0,1fr)}aside{order:2}}
+@media(max-width:700px){
+ .story .w{grid-template-columns:minmax(0,1fr);padding-block:36px}.story svg{order:-1;clip-path:inset(-60px -40px 0)}
+ .grid{grid-template-columns:minmax(0,1fr);gap:32px}.grid .big{grid-column:auto;grid-row:auto}.big p{font-size:18px}
+ .top{padding-top:40px}.next{gap:16px}
+ .stage .w{width:100%;padding:0 0 14px}.ctl,.msg{padding-inline:16px}.start{width:60px;height:60px;bottom:8%}.start svg{width:24px;margin-left:4px}
+ .subs{position:static;padding:10px 16px 0;min-height:76px}.subs span{background:none;color:var(--f);padding:0;font-size:17px}
+ .ctl input{order:-1;flex-basis:100%}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header><div class="w"><a class="n" href="#alku">Infinite-blogi</a><nav aria-label="Sivut"><a href="#alku">Projektit</a><a href="#tarina">Tarina</a><a href="https://github.com/SamppaFIN">GitHub</a></nav></div></header>
+
+<main id="home" hidden>
+ <section class="story"><div class="w">
+  <div><h2>Koodari, joka vahingossa rikkoi todellisuuden</h2>
+   <p>Kaikki alkoi siitä, että koodarilla oli pieni ongelma ja iso kahvikuppi. Ongelma oli nappi. Se oli kaksi pikseliä liian vasemmalla.</p>
+   <a class="go" href="#tarina">Lue tarina</a></div>
+  <svg viewBox="0 0 560 330" role="img" aria-label="Iso nappi on hieman vinossa apuviivoista, ja sen kulmasta lähtee halkeamia">
+   <g fill="none" stroke="#111417" stroke-width="5" stroke-linejoin="bevel"><path d="M452 118l26-34-6-22 30-28-4-26 34-46"/><path d="M478 84l38 4 22-20 46 6"/><path d="M452 222l34 22 2 30 30 14 6 38 40 34"/><path d="M488 274l-26 26 8 30-22 40"/><path d="M108 222l-30 26 6 28-34 20-4 60"/><path d="M84 276l-44-10-60 24"/><path d="M516 288l44-14 40 12"/></g>
+   <g stroke="#111417" stroke-width="2" stroke-dasharray="7 7"><path d="M120-60V400M464-60V400M-40 108H640M-40 232H640"/></g>
+   <rect x="96" y="108" width="344" height="124" fill="#111417"/><text x="268" y="190" fill="#fff" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-weight="850" font-size="58" style="font-stretch:120%">Tallenna</text>
+   <g fill="none" stroke="#111417" stroke-width="4"><path d="M96 60v32M120 60v32M62 76h30M154 76h-30"/><path d="M82 68l10 8-10 8M134 68l-10 8 10 8"/></g>
+   <text x="168" y="85" font-family="Archivo,Arial,sans-serif" font-weight="700" font-size="25" fill="#111417">2 px</text>
+  </svg></div></section>
+ <div class="w"><div class="top"><h1>30 projektia, joista jokaisella on video ja tarina</h1><p>Olen Sami Tampereelta. Rakennan tekoälyn kanssa pelejä, työkaluja ja kaikkea, mitä kukaan ei ole pyytänyt.</p></div>
+ <div class="chips" role="group" aria-label="Suodata aiheen mukaan"></div><div class="grid"></div></div>
+</main>
+
+<main id="post" hidden>
+ <section class="stage"><div class="w">
+  <div class="screen"><canvas width="1280" height="720" role="img"></canvas><button class="start" aria-label="Toista video"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 2l18 10L4 22z"/></svg></button></div>
+  <div class="subs" aria-hidden="true"></div>
+  <div class="ctl"><button class="pp" aria-label="Toista"></button><input id="kelaus" type="range" min="0" max="1000" value="0" aria-label="Kohta videossa"><span class="t"></span><span class="seg" role="group" aria-label="Videon pituus"></span><button class="cc" aria-pressed="true">Tekstitys</button><button class="fs">Koko ruutu</button><button class="dl" hidden>Tallenna MP4</button></div>
+  <p class="msg" role="status"></p></div></section>
+ <div class="w post"><article><h1></h1><p class="lead"></p><div class="txt"></div><details><summary>Lue, mitä videossa sanotaan</summary><div class="said"></div></details></article><aside><dl></dl></aside></div>
+ <nav class="w next" aria-label="Lisää projekteja"></nav>
+</main>
+
+<main id="tale" hidden><div class="w post solo"><article><div class="txt"></div></article></div></main>
+
+<footer><div class="w"><p>Videoiden käsikirjoitukset on tehty projektien omista tiedoista. Selostaja Harri on puhesynteesi, ja taustalla soiva kantele syntyy koodista.</p><p>Luvut ovat repoista 31.12.2026.</p></div></footer>
+
+<script src="filmi.js"></script>
+<script src="sivu.js"></script>
+</body></html>
