@@ -32,7 +32,7 @@ header .w{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;min-height
 header a{text-decoration:none}
 header .n{font:850 24px/1.1 Archivo,Arial,sans-serif;font-stretch:122%;margin-right:auto}
 nav{display:flex;gap:24px;font-size:16px;font-weight:600}
-nav a{padding:10px 0}nav a:hover{text-decoration:underline}
+nav a{padding:10px 0;white-space:nowrap}nav a:hover{text-decoration:underline}
 
 .story{background:var(--sun);color:#111417;overflow:hidden}
 .story .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px 56px;align-items:center;padding-block:56px}
@@ -41,6 +41,9 @@ nav a{padding:10px 0}nav a:hover{text-decoration:underline}
 .story svg{display:block;width:100%;height:auto;overflow:visible}
 .go{display:inline-block;background:#111417;color:#fff;border:0;padding:15px 24px;font:700 17px/1.2 Archivo,Arial,sans-serif;text-decoration:none;translate:-2px 0;transition:translate .12s}
 .go:hover{translate:0 0}
+
+.day{background:var(--v)}.day .w{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.day img{display:block;width:100%;height:auto}
+.day h2{font-size:clamp(22px,3.3vw,44px)}#day h1{font-size:clamp(22px,7vw,54px)}
 
 .top{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:end;padding:56px 0 24px}
 .top h1{font-size:clamp(30px,3.6vw,44px);flex:1 1 440px}
@@ -93,7 +96,19 @@ details button:hover{background:var(--soft)}
 .next{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding-block:32px 72px;width:min(1120px,100% - 40px)}
 .next a{text-decoration:none}.next img{width:100%;height:auto;display:block}
 .next span{display:block;margin-top:10px;font:600 16px/1.4 Archivo,Arial,sans-serif}
-.solo{grid-template-columns:minmax(0,1fr)}.solo .txt{margin-inline:auto;font-size:20px}.solo h1{max-width:15em}.solo h1{margin-bottom:.7em}.solo h1+p{font-size:1.25em;line-height:1.45}
+.txt figure{margin:28px 0 30px}.txt figure img{display:block;width:100%;height:auto}
+figcaption{margin-top:10px;font-size:16px;font-weight:500;line-height:1.4;color:var(--dim)}
+.pari,.kolme{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.kolme{grid-template-columns:repeat(3,minmax(0,1fr))}.kannu{grid-template-columns:660fr 860fr}.pari figcaption{grid-column:1/-1;margin-top:-2px}
+.txt .sivussa{float:right;width:200px;margin:6px 0 20px 32px}.txt h2{clear:both}
+.txt pre{margin:26px 0 30px;padding:20px 22px;background:var(--soft);overflow-x:auto;font:500 16px/1.6 ui-monospace,"SF Mono",Menlo,Consolas,monospace;tab-size:2}.txt code{font:inherit}
+.txt .go{background:var(--ink);color:var(--bg)}
+.robotti{--lattia:light-dark(#dcedf8,#1d3a4a);--ruutu:light-dark(#b9d6e9,#2e5468);--seina:light-dark(#4b5563,#9fb2bf);--v:light-dark(#1f3fd6,#9db0ff);--o:light-dark(#e04a0c,#ff9a66)}
+.robotti svg{display:block;width:100%;height:auto}.lattia{fill:var(--lattia)}.ruudut{stroke:var(--ruutu);stroke-width:.25}.maali{fill:none;stroke:var(--ink);stroke-width:2}.seina{fill:var(--seina)}
+.jalki{fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.jalki.v{stroke:var(--v)}.jalki.o{stroke:var(--o)}rect.v{fill:#1f3fd6}rect.o{fill:#e04a0c}
+.robotti figcaption{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin-top:14px;color:var(--ink)}.txt .robotti p{margin:0;font-size:17px;font-weight:600;font-variant-numeric:tabular-nums}
+.robotti button{background:var(--ink);color:var(--bg);border:0;min-height:48px;padding:0 20px}
+.pvm{font:600 18px/1.3 Archivo,Arial,sans-serif;color:var(--dim)}
+.solo{grid-template-columns:minmax(0,1fr)}.solo .txt{margin-inline:auto;font-size:20px}.solo h1{max-width:15em}.solo h1{margin-bottom:.7em}.solo h1+p:not(.pvm),.pvm+p{font-size:1.25em;line-height:1.45}
 footer{border-top:2px solid var(--ink)}
 footer .w{display:flex;flex-wrap:wrap;gap:8px 40px;padding-block:28px 48px;color:var(--dim);font-size:16px}
 footer p{margin:0;flex:1 1 420px;max-width:46em}
@@ -101,16 +116,18 @@ footer p{margin:0;flex:1 1 420px;max-width:46em}
 @media(max-width:700px){
  .story .w{grid-template-columns:minmax(0,1fr);padding-block:36px}.story svg{order:-1;clip-path:inset(-60px -40px 0)}
  .grid{grid-template-columns:minmax(0,1fr);gap:32px}.grid .big{grid-column:auto;grid-row:auto}.big p{font-size:18px}
- .top{padding-top:40px}.next{gap:16px}
+ .day img{order:-1}.day h2{font-size:clamp(22px,7vw,40px)}.kolme{gap:8px}.txt .sivussa{width:38%;margin-left:20px}.txt pre{margin-inline:-20px;padding-inline:20px;font-size:15px}.top{padding-top:40px}.next{gap:16px}
  .stage .w{width:100%;padding:0 0 14px}.ctl,.msg{padding-inline:16px}.start{width:60px;height:60px;bottom:8%}.start svg{width:24px;margin-left:4px}
  .subs{position:static;padding:10px 16px 0;min-height:76px}.subs span{background:none;color:var(--f);padding:0;font-size:17px}
  .ctl input{order:-1;flex-basis:100%}
 }
+@media(max-width:380px){nav{gap:14px;font-size:15px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
-<header><div class="w"><a class="n" href="#alku">Infinite-blogi</a><nav aria-label="Sivut"><a href="#alku">Projektit</a><a href="#tarina">Tarina</a><a href="https://github.com/SamppaFIN">GitHub</a></nav></div></header>
+<header><div class="w"><a class="n" href="#alku">Infinite-blogi</a><nav aria-label="Sivut"><a href="#alku">Projektit</a><a id="uusin" href="#alku" hidden>Päivän työt</a><a href="#tarina">Tarina</a><a href="https://github.com/SamppaFIN">GitHub</a></nav></div></header>
 
 <main id="home" hidden>
+ <section class="story day" hidden></section>
  <section class="story"><div class="w">
   <div><h2>Koodari, joka vahingossa rikkoi todellisuuden</h2>
    <p>Kaikki alkoi siitä, että koodarilla oli pieni ongelma ja iso kahvikuppi. Ongelma oli nappi. Se oli kaksi pikseliä liian vasemmalla.</p>
@@ -138,8 +155,11 @@ footer p{margin:0;flex:1 1 420px;max-width:46em}
 
 <main id="tale" hidden><div class="w post solo"><article><div class="txt"></div></article></div></main>
 
-<footer><div class="w"><p>Videoiden käsikirjoitukset on tehty projektien omista tiedoista. Selostaja Harri on puhesynteesi, ja taustalla soiva kantele syntyy koodista.</p><p>Luvut ovat repoista 31.12.2026.</p></div></footer>
+<main id="day" hidden><div class="w post solo"><article><div class="txt"></div></article></div></main>
 
+<footer><div class="w"><p>Videoiden käsikirjoitukset on tehty projektien omista tiedoista. Selostaja Harri on puhesynteesi, ja taustalla soiva kantele syntyy koodista.</p><p>Projektien luvut ovat repoista 31.12.2026.</p></div></footer>
+
+<script src="robotti.js" defer></script>
 <script src="filmi.js"></script>
 <script src="sivu.js"></script>
 </body></html>

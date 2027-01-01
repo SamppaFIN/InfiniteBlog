@@ -1,15 +1,19 @@
-/* Infinite-blogi: etusivu, kirjoitukset ja soitin. Sisältö on tiedostossa data/projektit.json. */
+/* Infinite-blogi: etusivu, kirjoitukset ja soitin. Projektit ovat tiedostossa data/projektit.json, päivien työt tiedostossa data/paivat.json (uusin ensin). */
 {
   const $ = (s, r = document) => r.querySelector(s), esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
   const CATS = { pelit: 'Pelit', tyokalut: 'Työkalut', oppiminen: 'Oppiminen', yhteiso: 'Yhteisö', hyvinvointi: 'Hyvinvointi', data: 'Data' };
   const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 2l18 10L4 22z"/></svg>', STOP = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h6v18H4zM14 3h6v18h-6z"/></svg>';
   const mmss = t => Math.floor(t / 60) + '.' + String(Math.floor(t % 60)).padStart(2, '0');
-  let F = [], tale, cat = '', homeY = 0;
+  let F = [], D = [], tale, cat = '', homeY = 0;
   const lens = f => [1, 2, 5].filter(m => f.scenes.some(s => s.v === m));
   const dur = f => { const L = lens(f).map(m => mmss(Filmi.timeline(f, m).total)); return L.length > 1 ? L.slice(0, -1).join(', ') + ' ja ' + L.at(-1) : L[0]; };
   const first = f => f.post.match(/<p>(.*?)<\/p>/s)[1].split(/(?<=[.?!])\s/).reduce((a, s) => a.length < 70 ? (a + ' ' + s).trim() : a, '');
 
   /* ---------- Etusivu ---------- */
+  function newest() {
+    const d = D[0], s = $('.day'); if (!d) return; $('#uusin').href = '#' + d.id; $('#uusin').hidden = s.hidden = false; s.style.setProperty('--v', d.vari);
+    s.innerHTML = `<div class="w"><div><h2>${esc(d.name)}</h2><p>${esc(d.ote)}</p><a class="go" href="#${d.id}">Lue päivän työt</a></div><img src="${d.kuva}" alt="${esc(d.kuvateksti)}" width="640" height="400"></div>`;
+  }
   function home() {
     $('.chips').innerHTML = ['', ...Object.keys(CATS)].map(c => `<button data-c="${c}" aria-pressed="${c === cat}">${CATS[c] || 'Kaikki'}</button>`).join('');
     const L = F.filter(f => !cat || f.cats.includes(cat));
@@ -72,10 +76,15 @@
     const link = (u, s) => `<a href="${esc(u)}">${esc(s)}</a>`; $('aside dl').innerHTML = [['Alkoi', f.alku], f.commits > 1 && ['Muutoksia koodiin', f.commits.toLocaleString('fi')], ['Aihe', f.cats.map(c => CATS[c]).join(', ')], f.url && ['Kokeile', link(f.url, f.url.replace(/^https:\/\/|\/$/g, ''))], f.repo && ['Koodi', link('https://github.com/SamppaFIN/' + f.repo, 'GitHub: ' + f.repo)]].filter(Boolean).map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
     const i = F.indexOf(f); $('.next').innerHTML = [F[(i + 1) % F.length], F[(i + 2) % F.length]].map(n => `<a href="#${n.id}"><img src="img/k-${n.id}.jpg" alt="" width="960" height="540"><span>${esc(n.name)}: ${esc(n.tag)}</span></a>`).join('');
   }
-  function route() {
-    const h = decodeURIComponent(location.hash.slice(1)), f = F.find(x => x.id === h), v = f ? 'post' : h === 'tarina' ? 'tale' : 'home', was = ['home', 'post', 'tale'].find(k => !$('#' + k).hidden);
-    if (was === 'home') homeY = scrollY; P.job?.abort(); stop(); for (const k of ['home', 'post', 'tale']) $('#' + k).hidden = k !== v;
-    if (f) post(f); if (v === 'tale') $('#tale .txt').innerHTML = `<h1>${esc(tale.name)}</h1>${tale.post}`; document.title = f ? `${f.name} – Infinite-blogi` : v === 'tale' ? `${tale.name} – Infinite-blogi` : 'Infinite-blogi'; scrollTo({ top: v === 'home' && was && was !== 'home' ? homeY : 0, behavior: 'instant' });
+  function day(d) {
+    const more = D.filter(x => x !== d); $('#day .txt').innerHTML = `<h1>${esc(d.name)}</h1><p class="pvm">${d.paiva}</p>${d.post}${more.length ? `<h2>Muut päivät</h2><ul>${more.map(x => `<li><a href="#${x.id}">${esc(x.name)}</a></li>`).join('')}</ul>` : ''}`;
+    for (const r of document.querySelectorAll('#day .robotti')) Robotti.mount(r);
   }
-  Promise.all(['data/projektit.json', 'data/tarina.json'].map(u => fetch(u).then(r => r.json()))).then(async ([a, b]) => { F = a; tale = b; home(); route(); addEventListener('hashchange', route); await Filmi.fonts(); if (!$('#post').hidden && !P.on) paint(); });
+  const VIEWS = ['home', 'post', 'tale', 'day'];
+  function route() {
+    const h = decodeURIComponent(location.hash.slice(1)), f = F.find(x => x.id === h), d = D.find(x => x.id === h), v = f ? 'post' : d ? 'day' : h === 'tarina' ? 'tale' : 'home', was = VIEWS.find(k => !$('#' + k).hidden);
+    if (was === 'home') homeY = scrollY; P.job?.abort(); stop(); for (const k of VIEWS) $('#' + k).hidden = k !== v;
+    if (f) post(f); if (d) day(d); else $('#day .txt').replaceChildren(); if (v === 'tale') $('#tale .txt').innerHTML = `<h1>${esc(tale.name)}</h1>${tale.post}`; document.title = f || d ? `${(f || d).name} – Infinite-blogi` : v === 'tale' ? `${tale.name} – Infinite-blogi` : 'Infinite-blogi'; scrollTo({ top: v === 'home' && was && was !== 'home' ? homeY : 0, behavior: 'instant' });
+  }
+  Promise.all(['data/projektit.json', 'data/tarina.json', 'data/paivat.json'].map(u => fetch(u).then(r => r.json()))).then(async ([a, b, c]) => { F = a; tale = b; D = c; newest(); home(); route(); addEventListener('hashchange', route); await Filmi.fonts(); if (!$('#post').hidden && !P.on) paint(); });
 }
